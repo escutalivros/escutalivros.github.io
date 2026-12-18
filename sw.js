@@ -1,7 +1,9 @@
-// Audiobooks service worker — build 20261218.2
-const CACHE = "audiobooks-20261218.2";
+// Audiobooks service worker — build 20261218.3
+const CACHE = "audiobooks-20261218.3";
 const CORE = ["./", "./index.html", "./manifest.json", "./version.json", "./cordels.js", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png", "./og-image.png"];
-const COVERS = ["boi-misterioso", "cachorro-dos-mortos", "juvenal-e-o-dragao", "batalha-de-oliveiros", "mulher-roubada", "donzela-teodora", "seca-do-ceara", "princesa-da-pedra-fina", "sofrimentos-de-alzira", "viagem-ao-ceu", "antonio-silvino-leandro", "cavalo-que-defecava-dinheiro", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha"].map((id) => "./cover-" + id + ".png");
+const COVERS = ["boi-misterioso", "cachorro-dos-mortos", "juvenal-e-o-dragao", "batalha-de-oliveiros", "mulher-roubada", "donzela-teodora", "seca-do-ceara", "princesa-da-pedra-fina", "sofrimentos-de-alzira", "viagem-ao-ceu", "antonio-silvino-leandro", "cavalo-que-defecava-dinheiro", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha", "a-vida-de-pedro-cem", "peleja-de-leandro-com-uma-velha-de-sergipe", "as-proezas-de-um-namorado-mofino", "o-imposto-de-honra", "a-ave-maria-da-eleicao", "o-homem-que-subiu-em-aeroplano-ate-a-lua", "e-tudo-vem-a-ser-nada", "historia-de-crispim-e-raimundo", "necrologio-de-francisco-romano", "peleja-da-alma"].map((id) => "./cover-" + id + ".png");
+// NOTE: MP3 narration files under ./audio/ are NOT precached (they are large);
+// the fetch handler below caches each one at runtime after it is played.
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

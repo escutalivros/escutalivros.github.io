@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.2">
+<meta name="build" content="20261218.3">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -170,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.2</footer>
+  <footer class="build">Audiobooks · build 20261218.3</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +259,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.2</footer>
+      <footer class="build">Audiobooks · build 20261218.3</footer>
     </section>
 
     <!-- DETAIL -->
@@ -335,7 +335,7 @@ select.coverPick{width:100%}
 <script src="cordels.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.2";
+const BUILD = "20261218.3";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -355,7 +355,9 @@ function cordelBooks(){
     color: "wine", coverImg: c.cover || "", published: true,
     description: c.description || "", source: c.source || "", sourceUrl: c.sourceUrl || "",
     emPreparacao: !!c.emPreparacao,
-    chapters: [], ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
+    audioDuration: c.audioDuration || 0,
+    chapters: (Array.isArray(c.audioChapters) ? c.audioChapters : []).map(p => ({ title: p.title || "Parte", audio: c.audioFile || "", start: p.start || 0, dur: p.duration || 0 })),
+    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
   }));
 }
 let session = LS.get("session", null);
@@ -376,7 +378,7 @@ function loadBooks(){
       base.published = s.published !== false;
       if (s.description) base.description = s.description;
       if (s.color) base.color = s.color;
-      if (Array.isArray(s.chapters) && s.chapters.length) base.chapters = s.chapters;
+      if (base.category !== "Cordel" && Array.isArray(s.chapters) && s.chapters.length) base.chapters = s.chapters;
       if (s.ebookUrl) base.ebookUrl = s.ebookUrl;
       if (base.category !== "Cordel" && Array.isArray(s.ebookPages) && s.ebookPages.length) base.ebookPages = s.ebookPages;
     } else {
@@ -426,6 +428,8 @@ function toggleFavorite(bookId){
 }
 function bookProgressPct(b){
   const p = getProgress()[b.id]; if (!p) return 0;
+  if (p.type === "audio" && b.audioDuration && p.duration && Math.abs(p.duration - b.audioDuration) <= 2 && p.seconds != null)
+    return Math.min(100, Math.round((p.seconds / p.duration) * 100));
   if (b.chapters && b.chapters.length && p.chapter != null){
     const per = 100 / b.chapters.length;
     const within = p.duration ? Math.min(1, (p.seconds || 0) / p.duration) : 0;
@@ -563,8 +567,8 @@ function openDetail(id){
     (b.source ? '<p style="text-align:center"><span class="chip">' + esc(b.source) + '</span></p>' : "") +
     (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
-    (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir audiobook</button>' : "") +
-    (hasText ? '<button class="btn gold" id="dNarrate">Ouvir</button><p class="small" style="text-align:center;margin-top:6px">Narração artificial · voz grave de narrador clássico</p>' : "") +
+    (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir com voz de IA</button><p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>' : "") +
+    (hasText ? '<button class="btn gold" id="dNarrate">Ouvir</button><p class="small" style="text-align:center;margin-top:6px">Narração do aparelho · usa a voz instalada no seu celular (' + (b.category === "Cordel" ? "ritmo de contador de causo" : "voz grave e pausada") + ')</p>' : "") +
     (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
     '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
@@ -579,24 +583,71 @@ function openDetail(id){
   showTab("detail");
 }
 /* ---------- PLAYER ---------- */
+let loadedAudioKey = null; // "bookId|file" currently loaded in the audio element
+function isSingleFile(b){ return !!(b && b.chapters && b.chapters.length && typeof b.chapters[0].start === "number"); }
+function chapterStart(b, idx){ const ch = b.chapters[idx]; return ch ? (ch.start || 0) : 0; }
+function chapterIndexAt(b, t){
+  if (!isSingleFile(b)) return currentChapter;
+  let idx = 0;
+  for (let i = 0; i < b.chapters.length; i++){ if ((b.chapters[i].start || 0) <= t + 0.25) idx = i; else break; }
+  return idx;
+}
+function resumeAbsolute(b, p){
+  // Converts saved progress into an absolute position (seconds) in the single file.
+  // New format: p.seconds is already absolute and p.duration is the book total.
+  // Old per-part format: p.chapter is the part, p.seconds the offset inside that
+  // part and p.duration that part's duration -> start of that part + offset.
+  if (!isSingleFile(b)) return 0;
+  const total = b.audioDuration || 0;
+  if (p.duration && total && Math.abs(p.duration - total) <= 2) return Math.min(Math.max(0, p.seconds || 0), total);
+  const ci = Math.min(Math.max(0, p.chapter || 0), b.chapters.length - 1);
+  return chapterStart(b, ci) + (p.seconds || 0);
+}
 function openPlayer(id, chapIdx){
   stopNarration();
   currentBook = books.find(b => b.id === id); if (!currentBook || !currentBook.chapters.length) return;
-  const p = getProgress()[id] || {};
-  loadChapter(Math.min(chapIdx || 0, currentBook.chapters.length - 1), (chapIdx === (p.chapter || 0)) ? (p.seconds || 0) : 0);
+  const b = currentBook; const p = getProgress()[id] || {};
+  if (isSingleFile(b)){
+    const savedChap = Math.min(Math.max(0, p.chapter || 0), b.chapters.length - 1);
+    let target;
+    if (chapIdx == null || chapIdx === savedChap) target = resumeAbsolute(b, p);
+    else target = chapterStart(b, Math.min(Math.max(0, chapIdx), b.chapters.length - 1));
+    const ci = chapterIndexAt(b, target);
+    loadChapter(ci, Math.max(0, target - chapterStart(b, ci)));
+  } else {
+    loadChapter(Math.min(chapIdx || 0, b.chapters.length - 1), (chapIdx === (p.chapter || 0)) ? (p.seconds || 0) : 0);
+  }
   showTab("player");
+}
+function renderPlayerHead(){
+  const b = currentBook; if (!b) return;
+  document.getElementById("playerCover").innerHTML = '<div style="width:150px;margin:0 auto">' + coverHTML(b) + '</div>';
+  document.getElementById("pBookTitle").textContent = b.title;
+  document.getElementById("pChapTitle").textContent = b.chapters[currentChapter] ? b.chapters[currentChapter].title : "";
+  document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) =>
+    '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span>' + (i === currentChapter ? "Tocando" : "Ouvir ›") + '</span></button>').join("");
+  document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
 }
 function loadChapter(idx, startAt){
   currentChapter = idx; const b = currentBook; const ch = b.chapters[idx]; if (!ch) return;
-  document.getElementById("playerCover").innerHTML = '<div style="width:150px;margin:0 auto">' + coverHTML(b) + '</div>';
-  document.getElementById("pBookTitle").textContent = b.title;
-  document.getElementById("pChapTitle").textContent = ch.title;
-  document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) =>
-    '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span>' + (i === idx ? "Tocando" : "Ouvir ›") + '</span></button>').join("");
-  document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
-  audio.src = ch.audio || ""; audio.playbackRate = parseFloat(document.querySelector("#speedRow button.on").dataset.speed || "1");
-  audio.onloadedmetadata = () => { if (startAt) audio.currentTime = startAt; document.getElementById("tDur").textContent = fmt(audio.duration); };
-  setProgress(b.id, { chapter: idx, type: "audio" });
+  renderPlayerHead();
+  const file = ch.audio || "";
+  const target = (ch.start || 0) + (startAt || 0);
+  audio.playbackRate = parseFloat(document.querySelector("#speedRow button.on").dataset.speed || "1");
+  const key = b.id + "|" + file;
+  if (file && loadedAudioKey !== key){
+    loadedAudioKey = key;
+    audio.src = file;
+    audio.onloadedmetadata = () => { audio.currentTime = target; document.getElementById("tDur").textContent = fmt(audio.duration); };
+  } else if (file) {
+    audio.onloadedmetadata = null;
+    try { audio.currentTime = target; } catch(e) {}
+  } else {
+    loadedAudioKey = null;
+    audio.removeAttribute("src"); audio.load();
+  }
+  if (isSingleFile(b)) setProgress(b.id, { chapter: idx, seconds: target, duration: b.audioDuration || 0, type: "audio" });
+  else setProgress(b.id, { chapter: idx, type: "audio" });
 }
 document.getElementById("btnPlay").onclick = () => { if (!audio.src){ toast("Este capítulo ainda não tem áudio."); return; } if (audio.paused) audio.play(); else audio.pause(); };
 audio.addEventListener("play", () => document.getElementById("btnPlay").textContent = "❚❚");
@@ -606,12 +657,17 @@ audio.addEventListener("timeupdate", () => {
   if (audio.duration){ seek.value = (audio.currentTime / audio.duration) * 100; }
   document.getElementById("tCur").textContent = fmt(audio.currentTime);
   document.getElementById("tDur").textContent = fmt(audio.duration);
+  if (currentBook && isSingleFile(currentBook)){
+    const ci = chapterIndexAt(currentBook, audio.currentTime);
+    if (ci !== currentChapter){ currentChapter = ci; renderPlayerHead(); }
+  }
   if (currentBook && Math.floor(audio.currentTime) % 5 === 0)
     setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.currentTime, duration: audio.duration || 0, type: "audio" });
 });
 audio.addEventListener("ended", () => {
-  if (currentBook && currentChapter < currentBook.chapters.length - 1){ loadChapter(currentChapter + 1, 0); audio.play(); }
-  else if (currentBook) setProgress(currentBook.id, { chapter: currentChapter, seconds: 0, pct: 100, type: "audio" });
+  if (!currentBook) return;
+  if (!isSingleFile(currentBook) && currentChapter < currentBook.chapters.length - 1){ loadChapter(currentChapter + 1, 0); audio.play(); }
+  else setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" });
 });
 document.getElementById("seek").addEventListener("input", e => { if (audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
 document.getElementById("btnBack15").onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
@@ -643,16 +699,67 @@ document.getElementById("btnPageNext").onclick = () => { currentPage++; renderPa
 document.getElementById("btnFontMinus").onclick = () => { fontSize = Math.max(13, fontSize - 1); renderPage(); };
 document.getElementById("btnFontPlus").onclick = () => { fontSize = Math.min(24, fontSize + 1); renderPage(); };
 document.getElementById("btnReaderBack").onclick = () => { stopNarration(); if (currentBook) openDetail(currentBook.id); else showTab("home"); };
-/* ---------- NARRATION (artificial voice, classic narrator style) ---------- */
-let narr = { active: false, paused: false, bookId: null, page: -1 };
+/* ---------- NARRATION (device voice, humanized per-area profiles) ----------
+   Two honest listening modes in this app:
+   - "Áudio com voz de IA": pre-rendered neural MP3 files (player, chapters).
+   - "Narração do aparelho": this section — speechSynthesis of the device,
+     improved with best-voice selection, stanza/sentence chunking and real
+     pauses between chunks. Per-area profiles:
+     Cordel = contador de causo (slower, longer pauses between stanzas);
+     other areas = grave, paused narrator. No regional accent is promised:
+     free voices are neutral pt-BR. */
+let narr = { active: false, paused: false, bookId: null, page: -1, chunks: [], ci: 0, timer: null, prof: null };
+let voiceCache = [];
+function refreshVoices(){ try{ voiceCache = speechSynthesis.getVoices() || []; }catch(e){ voiceCache = []; } }
+if ("speechSynthesis" in window){ try{ refreshVoices(); speechSynthesis.onvoiceschanged = refreshVoices; }catch(e){} }
 function pickNarratorVoice(){
   try{
-    const voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
-    return voices.find(v => /^pt[-_]BR/i.test(v.lang || "")) || voices.find(v => /^pt/i.test(v.lang || "")) || null;
+    const vs = (voiceCache && voiceCache.length) ? voiceCache : (speechSynthesis.getVoices() || []);
+    const ptBR = vs.filter(v => /^pt[-_]BR/i.test(v.lang || ""));
+    const pool = ptBR.length ? ptBR : vs.filter(v => /^pt/i.test(v.lang || ""));
+    if (!pool.length) return null;
+    const score = v => {
+      const n = (v.name || "").toLowerCase(); let s = 0;
+      if (n.indexOf("google") >= 0) s += 50;
+      if (/neural|natural|premium|enhanced|plus/.test(n)) s += 30;
+      if (n.indexOf("microsoft") >= 0) s += 20;
+      if (v.localService === false) s += 5;
+      return s;
+    };
+    return pool.slice().sort((a, b) => score(b) - score(a))[0];
   }catch(e){ return null; }
 }
-if ("speechSynthesis" in window){ try{ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }catch(e){} }
+function narrProfile(b){
+  if (b && b.category === "Cordel")
+    return { rate: 0.85, pitch: 0.95, pauseSentence: 450, pauseStanza: 1250, label: "ritmo de contador de causo, pausado entre as estrofes" };
+  return { rate: 0.92, pitch: 0.6, pauseSentence: 400, pauseStanza: 850, label: "voz grave e pausada" };
+}
+function buildChunks(text, prof){
+  const chunks = [];
+  const stanzas = String(text || "").split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+  for (const st of stanzas){
+    const lines = st.split(/\n/).map(s => s.trim()).filter(Boolean);
+    if (lines.length >= 3){
+      chunks.push({ text: lines.join("\n"), pause: prof.pauseStanza });
+    } else {
+      const flat = st.replace(/\s+/g, " ");
+      const sents = flat.match(/[^.!?…]+[.!?…]+["”'»)]?\s*|[^.!?…]+$/g) || [flat];
+      let buf = "";
+      for (const s of sents){
+        if (buf && (buf + s).length > 220){ chunks.push({ text: buf.trim(), pause: prof.pauseSentence }); buf = s; }
+        else buf += s;
+      }
+      if (buf.trim()) chunks.push({ text: buf.trim(), pause: prof.pauseStanza });
+    }
+  }
+  return chunks.length ? chunks : [{ text: String(text || ""), pause: prof.pauseStanza }];
+}
 function narrStatus(msg){ const el = document.getElementById("narrStatus"); if (el) el.textContent = msg; }
+function narrStatusNow(){
+  const b = currentBook; if (!b) return;
+  const pages = b.ebookPages || [];
+  narrStatus("Narrando a página " + (narr.page + 1) + " de " + pages.length + " · Narração do aparelho · " + (narr.prof ? narr.prof.label : ""));
+}
 function startNarration(){
   if (!("speechSynthesis" in window)){ toast("Este aparelho não tem narração por voz."); return; }
   if (!currentBook || !(currentBook.ebookPages || []).length){ toast("Este livro ainda não tem texto para narrar."); return; }
@@ -662,39 +769,69 @@ function narratePage(idx){
   const b = currentBook; if (!b) return;
   const pages = b.ebookPages || [];
   if (idx < 0 || idx >= pages.length){ stopNarration(); return; }
-  speechSynthesis.cancel();
+  if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
+  try{ speechSynthesis.cancel(); }catch(e){}
   currentPage = idx; renderPage();
-  const text = pages[idx].replace(/\s+/g, " ").trim();
-  const u = new SpeechSynthesisUtterance(text);
-  const voice = pickNarratorVoice();
-  if (voice) u.voice = voice;
-  u.lang = "pt-BR"; u.pitch = 0.6; u.rate = 0.92;
-  narr = { active: true, paused: false, bookId: b.id, page: idx };
+  const prof = narrProfile(b);
+  narr = { active: true, paused: false, bookId: b.id, page: idx, chunks: buildChunks(pages[idx], prof), ci: 0, timer: null, prof: prof };
   document.getElementById("readerText").classList.add("narrating");
-  narrStatus("Narrando a página " + (idx + 1) + " de " + pages.length + " · Narração artificial · voz grave de narrador clássico");
   document.getElementById("btnNarrPlay").textContent = "Ouvindo…";
-  u.onend = () => {
-    if (!narr.active || narr.bookId !== b.id) return;
-    if (idx + 1 < pages.length){ narratePage(idx + 1); }
-    else { setProgress(b.id, { page: idx, type: "narracao", pct: 100 }); stopNarration(); narrStatus("Narração concluída."); toast("Você terminou de ouvir este livro."); }
-  };
-  u.onerror = () => { if (narr.active) narrStatus("A narração foi interrompida neste aparelho."); };
+  narrStatusNow();
   setProgress(b.id, { page: idx, type: "narracao" });
-  speechSynthesis.speak(u);
+  speakChunk();
+}
+function speakChunk(){
+  if (!narr.active || narr.paused) return;
+  const b = currentBook; if (!b || narr.bookId !== b.id) return;
+  if (narr.ci >= narr.chunks.length){
+    const pages = b.ebookPages || [];
+    if (narr.page + 1 < pages.length){ narratePage(narr.page + 1); }
+    else { setProgress(b.id, { page: narr.page, type: "narracao", pct: 100 }); stopNarration(); narrStatus("Narração concluída."); toast("Você terminou de ouvir este livro."); }
+    return;
+  }
+  const c = narr.chunks[narr.ci];
+  const u = new SpeechSynthesisUtterance(c.text);
+  const voice = pickNarratorVoice();
+  if (voice){ u.voice = voice; u.lang = voice.lang || "pt-BR"; } else u.lang = "pt-BR";
+  u.pitch = narr.prof.pitch; u.rate = narr.prof.rate;
+  u.onend = () => {
+    if (!narr.active || narr.paused) return;
+    narr.ci++;
+    narr.timer = setTimeout(speakChunk, c.pause);
+  };
+  u.onerror = (ev) => {
+    if (!narr.active) return;
+    if (ev && (ev.error === "interrupted" || ev.error === "canceled")) return;
+    narr.ci++;
+    narr.timer = setTimeout(speakChunk, 250);
+  };
+  try{ speechSynthesis.speak(u); }catch(e){ narrStatus("A narração foi interrompida neste aparelho."); }
 }
 function stopNarration(){
-  narr.active = false; narr.paused = false; narr.page = -1;
+  narr.active = false; narr.paused = false; narr.page = -1; narr.chunks = []; narr.ci = 0;
+  if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
   if ("speechSynthesis" in window){ try{ speechSynthesis.cancel(); }catch(e){} }
   const rt = document.getElementById("readerText"); if (rt) rt.classList.remove("narrating");
   const bp = document.getElementById("btnNarrPlay"); if (bp) bp.textContent = "Ouvir";
   narrStatus("");
 }
 document.getElementById("btnNarrPlay").onclick = () => {
-  if (narr.active && narr.paused && "speechSynthesis" in window){ speechSynthesis.resume(); narr.paused = false; narrStatus("Narrando a página " + (narr.page + 1) + " · Narração artificial · voz grave de narrador clássico"); return; }
+  if (narr.active && narr.paused && "speechSynthesis" in window){
+    narr.paused = false;
+    try{ speechSynthesis.resume(); }catch(e){}
+    if (!speechSynthesis.speaking && !speechSynthesis.pending) speakChunk();
+    narrStatusNow();
+    return;
+  }
   startNarration();
 };
 document.getElementById("btnNarrPause").onclick = () => {
-  if (narr.active && "speechSynthesis" in window){ speechSynthesis.pause(); narr.paused = true; narrStatus("Narração pausada na página " + (narr.page + 1) + ". Toque em Ouvir para continuar daqui."); }
+  if (narr.active && "speechSynthesis" in window){
+    narr.paused = true;
+    if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
+    try{ speechSynthesis.pause(); }catch(e){}
+    narrStatus("Narração pausada na página " + (narr.page + 1) + ". Toque em Ouvir para continuar daqui.");
+  }
 };
 document.getElementById("btnNarrStop").onclick = () => { stopNarration(); narrStatus("Narração parada. Seu lugar ficou salvo."); };
 /* ---------- HISTORY ---------- */
