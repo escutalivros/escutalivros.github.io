@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.1">
+<meta name="build" content="20261218.2">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -125,6 +125,20 @@ footer.build{text-align:center;color:#5c5344;font-size:11px;padding:18px 0 4px}
 .searchBox input{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:16px;color:var(--text)}
 select.coverPick{width:100%}
 .chip{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:5px 11px;font-size:12px;color:var(--muted);margin-top:8px}
+.themeChips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.themeChips::-webkit-scrollbar{display:none}
+.themeChip{flex:none;padding:9px 16px;border-radius:22px;background:var(--panel2);border:1px solid var(--line);color:var(--text);font-size:14px;font-weight:700}
+.themeChip.on{background:var(--gold);color:#171106;border-color:var(--gold)}
+.coverImg{padding:0!important;border:1px solid rgba(255,255,255,.08);background:#efe3c2}
+.coverImg img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
+.narrBar{background:var(--panel);border:1px solid var(--gold);border-radius:var(--radius);padding:14px;margin:12px 0}
+.narrBar .nlabel{font-size:13px;font-weight:800;color:var(--gold2);letter-spacing:.4px}
+.narrBtns{display:flex;gap:8px;margin-top:10px}
+.narrBtns .btn{flex:1}
+.readerText.narrating{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,162,75,.35)}
+.cloudStats{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
+.cloudStats div b{display:block;font-size:20px;color:var(--gold2)}
+.cloudStats div span{font-size:12px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -156,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.1</footer>
+  <footer class="build">Audiobooks · build 20261218.2</footer>
 </section>
 
 <!-- APP -->
@@ -169,6 +183,7 @@ select.coverPick{width:100%}
   <main class="wrap">
     <!-- HOME -->
     <section id="tab-home">
+      <div class="themeChips" id="themeChips"></div>
       <div id="heroSlot"></div>
       <div id="continueSlot"></div>
       <div id="rowsSlot"></div>
@@ -196,7 +211,7 @@ select.coverPick{width:100%}
       <input type="hidden" id="bId">
       <div class="field"><label for="bTitle">Título</label><input id="bTitle" type="text"></div>
       <div class="field"><label for="bAuthor">Autor</label><input id="bAuthor" type="text"></div>
-      <div class="field"><label for="bCategory">Categoria</label><input id="bCategory" type="text" placeholder="Desenvolvimento"></div>
+      <div class="field"><label for="bCategory">Categoria</label><input id="bCategory" type="text" placeholder="Cordel, Marketing ou Desenvolvimento Pessoal"></div>
       <div class="field"><label for="bColor">Cor da capa</label>
         <select id="bColor" class="coverPick">
           <option value="wine">Vinho e dourado</option><option value="navy">Azul noite</option>
@@ -231,8 +246,20 @@ select.coverPick{width:100%}
         <p class="small" id="pEmail" style="margin-top:4px"></p>
         <p class="small" id="pRole" style="margin-top:4px"></p>
       </div>
+      <div class="card">
+        <h3 style="font-size:17px">Minha nuvem</h3>
+        <p class="small" style="margin-top:4px">Tudo o que você ouviu, leu e favoritou, salvo na sua conta.</p>
+        <div class="cloudStats" id="cloudStats"></div>
+        <p class="small" id="cloudLast"></p>
+        <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+          <button class="btn gold sm" id="btnExportCloud">Exportar backup</button>
+          <label class="btn ghost sm" for="importFile" style="cursor:pointer">Importar backup</label>
+          <input type="file" id="importFile" accept=".json,application/json" class="hidden">
+        </div>
+        <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
+      </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.1</footer>
+      <footer class="build">Audiobooks · build 20261218.2</footer>
     </section>
 
     <!-- DETAIL -->
@@ -272,6 +299,16 @@ select.coverPick{width:100%}
       <button class="backBtn" id="btnReaderBack">‹ Voltar</button>
       <h2 id="rTitle" style="font-size:20px;margin:4px 0 2px"></h2>
       <p class="small" id="rPageInfo"></p>
+      <div class="narrBar" id="narrBar">
+        <div class="nlabel">Narração artificial · voz grave de narrador clássico</div>
+        <p class="small" style="margin-top:4px">Ouça este livro narrado página por página, na página em que você está.</p>
+        <div class="narrBtns">
+          <button class="btn gold" id="btnNarrPlay">Ouvir</button>
+          <button class="btn ghost" id="btnNarrPause">Pausar</button>
+          <button class="btn ghost" id="btnNarrStop">Parar</button>
+        </div>
+        <p class="small" id="narrStatus" style="margin-top:8px"></p>
+      </div>
       <div style="display:flex;gap:8px;margin:12px 0">
         <button class="btn ghost sm" id="btnFontMinus">A-</button>
         <button class="btn ghost sm" id="btnFontPlus">A+</button>
@@ -295,9 +332,10 @@ select.coverPick{width:100%}
 
 <div id="toast" class="toast hidden"></div>
 
+<script src="cordels.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.1";
+const BUILD = "20261218.2";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -305,20 +343,47 @@ const LS = {
   del(k){ localStorage.removeItem("ab_" + k); }
 };
 const SEED = [{
-  id: "antimedo", title: "Antimedo", author: "Pablo Marçal", category: "Desenvolvimento",
+  id: "antimedo", title: "Antimedo", author: "Pablo Marçal", category: "Desenvolvimento Pessoal",
   color: "wine", published: true,
   description: "Um livro sobre encarar o medo de frente e agir apesar dele. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
   chapters: [], ebookPages: [], ebookUrl: ""
 }];
+function cordelBooks(){
+  const list = (typeof window !== "undefined" && Array.isArray(window.CORDELS)) ? window.CORDELS : [];
+  return list.map(c => ({
+    id: c.id, title: c.title, author: c.author, category: "Cordel",
+    color: "wine", coverImg: c.cover || "", published: true,
+    description: c.description || "", source: c.source || "", sourceUrl: c.sourceUrl || "",
+    emPreparacao: !!c.emPreparacao,
+    chapters: [], ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
+  }));
+}
 let session = LS.get("session", null);
 let books = loadBooks();
 let currentBook = null, currentChapter = 0, currentPage = 0, fontSize = 17;
 const audio = document.getElementById("audioEl");
 
 function loadBooks(){
+  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks());
   const stored = LS.get("books", null);
-  if (Array.isArray(stored) && stored.length) return stored;
-  return JSON.parse(JSON.stringify(SEED));
+  if (!Array.isArray(stored) || !stored.length) return builtins;
+  const byId = {};
+  builtins.forEach(b => byId[b.id] = b);
+  stored.forEach(s => {
+    if (byId[s.id]){
+      const base = byId[s.id];
+      // Admin overrides from this device: visibility, description, color, added audio/ebook.
+      base.published = s.published !== false;
+      if (s.description) base.description = s.description;
+      if (s.color) base.color = s.color;
+      if (Array.isArray(s.chapters) && s.chapters.length) base.chapters = s.chapters;
+      if (s.ebookUrl) base.ebookUrl = s.ebookUrl;
+      if (base.category !== "Cordel" && Array.isArray(s.ebookPages) && s.ebookPages.length) base.ebookPages = s.ebookPages;
+    } else {
+      byId[s.id] = s; // book added by the admin on this device
+    }
+  });
+  return Object.values(byId);
 }
 function saveBooks(){ LS.set("books", books); }
 function isAdmin(){ return session && (session.email || "").toLowerCase() === ADMIN_EMAIL; }
@@ -328,11 +393,36 @@ function toast(msg, ms){
   clearTimeout(t._h); t._h = setTimeout(() => t.classList.add("hidden"), ms || 2600);
 }
 function fmt(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
-function getProgress(){ return LS.get("progress", {}); }
+/* ---------- PER-USER CLOUD (this device, separated by account) ---------- */
+function userKey(k){ const em = session && session.email ? String(session.email).toLowerCase() : "anon"; return "data_" + em + "_" + k; }
+function uget(k, d){ return session ? LS.get(userKey(k), d) : d; }
+function uset(k, v){ if (session) LS.set(userKey(k), v); }
+function migrateUserData(){
+  if (!session) return;
+  // One-time migration from the old global (pre-20261218.2) keys to this account's cloud.
+  if (LS.get(userKey("migrated"), false)) return;
+  const oldProgress = LS.get("progress", null);
+  if (oldProgress && !LS.get(userKey("progress"), null)) LS.set(userKey("progress"), oldProgress);
+  const oldFavs = LS.get("favorites", null);
+  if (Array.isArray(oldFavs) && !LS.get(userKey("favorites"), null)) LS.set(userKey("favorites"), oldFavs);
+  LS.set(userKey("migrated"), true);
+}
+function getProgress(){ return uget("progress", {}); }
 function setProgress(bookId, patch){
   const all = getProgress(); const prev = all[bookId] || {};
   all[bookId] = Object.assign({}, prev, patch, { lastAt: new Date().toISOString() });
-  LS.set("progress", all);
+  uset("progress", all);
+  const hist = uget("history", {});
+  hist[bookId] = { lastAt: all[bookId].lastAt, type: all[bookId].type || patch.type || "" };
+  uset("history", hist);
+}
+function getFavorites(){ return uget("favorites", []); }
+function toggleFavorite(bookId){
+  let favs = getFavorites();
+  if (favs.includes(bookId)) favs = favs.filter(f => f !== bookId);
+  else favs.push(bookId);
+  uset("favorites", favs);
+  return favs.includes(bookId);
 }
 function bookProgressPct(b){
   const p = getProgress()[b.id]; if (!p) return 0;
@@ -345,6 +435,7 @@ function bookProgressPct(b){
   return p.pct || 0;
 }
 function coverHTML(b, cls){
+  if (b.coverImg) return '<div class="cover coverImg' + (cls ? " " + cls : "") + '"><img src="' + esc(b.coverImg) + '" alt="Capa de ' + esc(b.title) + '"></div>';
   return '<div class="cover ' + esc(b.color || "wine") + (cls ? " " + cls : "") + '"><div><div class="cbar"></div><div class="ct" style="margin-top:10px">' + esc(b.title) + '</div></div><div class="ca">' + esc(b.author) + '</div></div>';
 }
 function visibleBooks(){ return books.filter(b => b.published || isAdmin()); }
@@ -391,6 +482,7 @@ function showTab(tab){
   document.querySelectorAll("#bottomNav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
   if (tab === "home") renderHome();
   if (tab === "history") renderHistory();
+  if (tab === "profile") renderCloud();
   if (tab === "admin") renderAdmin();
   if (tab === "search") setTimeout(() => document.getElementById("searchInput").focus(), 60);
   window.scrollTo(0, 0);
@@ -407,21 +499,47 @@ function bookCard(b){
 function bindCards(root){
   root.querySelectorAll("[data-book]").forEach(el => el.onclick = () => openDetail(el.dataset.book));
 }
+const THEMES = ["Todos", "Cordel", "Marketing", "Desenvolvimento Pessoal"];
+let currentTheme = LS.get("theme", "Todos");
+if (!THEMES.includes(currentTheme)) currentTheme = "Todos";
+function renderThemeChips(){
+  const slot = document.getElementById("themeChips");
+  slot.innerHTML = THEMES.map(t => '<button class="themeChip' + (t === currentTheme ? " on" : "") + '" data-theme="' + esc(t) + '">' + esc(t) + '</button>').join("");
+  slot.querySelectorAll("[data-theme]").forEach(el => el.onclick = () => { currentTheme = el.dataset.theme; LS.set("theme", currentTheme); renderHome(); });
+}
+function catRow(c, list){
+  const inCat = list.filter(b => (b.category || "Biblioteca") === c);
+  if (c === "Marketing" && !inCat.length)
+    return '<h3 class="rowTitle">Marketing</h3><div class="card"><p class="small" style="font-size:14px">Novos títulos em breve — adicionados pelo administrador.</p></div>';
+  if (!inCat.length) return "";
+  return '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + inCat.map(bookCard).join("") + '</div>';
+}
 function renderHome(){
-  const list = visibleBooks();
-  const hero = list[0];
+  renderThemeChips();
+  const all = visibleBooks();
+  const list = currentTheme === "Todos" ? all : all.filter(b => (b.category || "") === currentTheme);
+  const hero = currentTheme === "Todos" ? (all.find(b => b.id === "antimedo") || all[0]) : list[0];
   document.getElementById("heroSlot").innerHTML = hero ?
-    '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>' : '<p class="empty">Nenhum livro publicado ainda.</p>';
+    '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>' : '<p class="empty">Nenhum livro publicado ainda neste tema.</p>';
   if (hero) document.getElementById("heroOpen").onclick = () => openDetail(hero.id);
   const prog = getProgress();
   const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100);
   document.getElementById("continueSlot").innerHTML = cont.length ?
     '<h3 class="rowTitle">Continuar de onde parou</h3><div class="scroller">' + cont.map(bookCard).join("") + '</div>' : "";
-  const cats = [];
-  list.forEach(b => { const c = b.category || "Biblioteca"; if (!cats.includes(c)) cats.push(c); });
-  document.getElementById("rowsSlot").innerHTML =
-    (list.length ? '<h3 class="rowTitle">Biblioteca</h3><div class="scroller">' + list.map(bookCard).join("") + '</div>' : "") +
-    cats.map(c => '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + list.filter(b => (b.category || "Biblioteca") === c).map(bookCard).join("") + '</div>').join("");
+  let rows = "";
+  if (currentTheme === "Todos"){
+    const favIds = getFavorites();
+    const favs = all.filter(b => favIds.includes(b.id));
+    if (favs.length) rows += '<h3 class="rowTitle">Meus favoritos</h3><div class="scroller">' + favs.map(bookCard).join("") + '</div>';
+    rows += catRow("Cordel", all) + catRow("Desenvolvimento Pessoal", all) + catRow("Marketing", all);
+    const known = ["Cordel", "Desenvolvimento Pessoal", "Marketing", "Biblioteca"];
+    const extra = [];
+    all.forEach(b => { const c = b.category || "Biblioteca"; if (!known.includes(c) && !extra.includes(c)) extra.push(c); });
+    rows += extra.map(c => catRow(c, all)).join("");
+  } else {
+    rows = catRow(currentTheme, all);
+  }
+  document.getElementById("rowsSlot").innerHTML = rows;
   bindCards(document.getElementById("tab-home"));
 }
 /* ---------- SEARCH ---------- */
@@ -436,24 +554,33 @@ document.getElementById("searchInput").addEventListener("input", e => {
 function openDetail(id){
   currentBook = books.find(b => b.id === id); if (!currentBook) return;
   const b = currentBook; const pct = bookProgressPct(b);
-  const hasAudio = b.chapters && b.chapters.length; const hasEbook = (b.ebookPages && b.ebookPages.length) || b.ebookUrl;
+  const hasAudio = b.chapters && b.chapters.length; const hasText = b.ebookPages && b.ebookPages.length; const hasEbook = hasText || b.ebookUrl;
+  const isFav = getFavorites().includes(b.id);
   document.getElementById("detailSlot").innerHTML =
     '<div class="detailCover">' + coverHTML(b) + '</div>' +
     '<h2 style="text-align:center;font-size:24px">' + esc(b.title) + '</h2>' +
     '<p class="small" style="text-align:center;margin-top:4px">' + esc(b.author) + ' · ' + esc(b.category || "") + (b.published ? "" : " · Oculto") + '</p>' +
+    (b.source ? '<p style="text-align:center"><span class="chip">' + esc(b.source) + '</span></p>' : "") +
     (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
     (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir audiobook</button>' : "") +
+    (hasText ? '<button class="btn gold" id="dNarrate">Ouvir</button><p class="small" style="text-align:center;margin-top:6px">Narração artificial · voz grave de narrador clássico</p>' : "") +
     (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
-    (!hasAudio && !hasEbook ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
+    '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
+    (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
+    (!hasAudio && !hasEbook && !b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
+    (hasText ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler e ouvir</p>' : "") +
     (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span>Ouvir ›</span></button>').join("") : "");
   const play = document.getElementById("dPlay"); if (play) play.onclick = () => openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0);
+  const narr = document.getElementById("dNarrate"); if (narr) narr.onclick = () => { openReader(b.id); startNarration(); };
   const read = document.getElementById("dRead"); if (read) read.onclick = () => openReader(b.id);
+  const fav = document.getElementById("dFav"); if (fav) fav.onclick = () => { const on = toggleFavorite(b.id); fav.textContent = on ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos"; toast(on ? "Adicionado aos seus favoritos." : "Removido dos favoritos."); };
   document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = () => openPlayer(b.id, parseInt(el.dataset.chap, 10)));
   showTab("detail");
 }
 /* ---------- PLAYER ---------- */
 function openPlayer(id, chapIdx){
+  stopNarration();
   currentBook = books.find(b => b.id === id); if (!currentBook || !currentBook.chapters.length) return;
   const p = getProgress()[id] || {};
   loadChapter(Math.min(chapIdx || 0, currentBook.chapters.length - 1), (chapIdx === (p.chapter || 0)) ? (p.seconds || 0) : 0);
@@ -515,7 +642,61 @@ document.getElementById("btnPagePrev").onclick = () => { currentPage--; renderPa
 document.getElementById("btnPageNext").onclick = () => { currentPage++; renderPage(); };
 document.getElementById("btnFontMinus").onclick = () => { fontSize = Math.max(13, fontSize - 1); renderPage(); };
 document.getElementById("btnFontPlus").onclick = () => { fontSize = Math.min(24, fontSize + 1); renderPage(); };
-document.getElementById("btnReaderBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
+document.getElementById("btnReaderBack").onclick = () => { stopNarration(); if (currentBook) openDetail(currentBook.id); else showTab("home"); };
+/* ---------- NARRATION (artificial voice, classic narrator style) ---------- */
+let narr = { active: false, paused: false, bookId: null, page: -1 };
+function pickNarratorVoice(){
+  try{
+    const voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+    return voices.find(v => /^pt[-_]BR/i.test(v.lang || "")) || voices.find(v => /^pt/i.test(v.lang || "")) || null;
+  }catch(e){ return null; }
+}
+if ("speechSynthesis" in window){ try{ speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => {}; }catch(e){} }
+function narrStatus(msg){ const el = document.getElementById("narrStatus"); if (el) el.textContent = msg; }
+function startNarration(){
+  if (!("speechSynthesis" in window)){ toast("Este aparelho não tem narração por voz."); return; }
+  if (!currentBook || !(currentBook.ebookPages || []).length){ toast("Este livro ainda não tem texto para narrar."); return; }
+  narratePage(currentPage);
+}
+function narratePage(idx){
+  const b = currentBook; if (!b) return;
+  const pages = b.ebookPages || [];
+  if (idx < 0 || idx >= pages.length){ stopNarration(); return; }
+  speechSynthesis.cancel();
+  currentPage = idx; renderPage();
+  const text = pages[idx].replace(/\s+/g, " ").trim();
+  const u = new SpeechSynthesisUtterance(text);
+  const voice = pickNarratorVoice();
+  if (voice) u.voice = voice;
+  u.lang = "pt-BR"; u.pitch = 0.6; u.rate = 0.92;
+  narr = { active: true, paused: false, bookId: b.id, page: idx };
+  document.getElementById("readerText").classList.add("narrating");
+  narrStatus("Narrando a página " + (idx + 1) + " de " + pages.length + " · Narração artificial · voz grave de narrador clássico");
+  document.getElementById("btnNarrPlay").textContent = "Ouvindo…";
+  u.onend = () => {
+    if (!narr.active || narr.bookId !== b.id) return;
+    if (idx + 1 < pages.length){ narratePage(idx + 1); }
+    else { setProgress(b.id, { page: idx, type: "narracao", pct: 100 }); stopNarration(); narrStatus("Narração concluída."); toast("Você terminou de ouvir este livro."); }
+  };
+  u.onerror = () => { if (narr.active) narrStatus("A narração foi interrompida neste aparelho."); };
+  setProgress(b.id, { page: idx, type: "narracao" });
+  speechSynthesis.speak(u);
+}
+function stopNarration(){
+  narr.active = false; narr.paused = false; narr.page = -1;
+  if ("speechSynthesis" in window){ try{ speechSynthesis.cancel(); }catch(e){} }
+  const rt = document.getElementById("readerText"); if (rt) rt.classList.remove("narrating");
+  const bp = document.getElementById("btnNarrPlay"); if (bp) bp.textContent = "Ouvir";
+  narrStatus("");
+}
+document.getElementById("btnNarrPlay").onclick = () => {
+  if (narr.active && narr.paused && "speechSynthesis" in window){ speechSynthesis.resume(); narr.paused = false; narrStatus("Narrando a página " + (narr.page + 1) + " · Narração artificial · voz grave de narrador clássico"); return; }
+  startNarration();
+};
+document.getElementById("btnNarrPause").onclick = () => {
+  if (narr.active && "speechSynthesis" in window){ speechSynthesis.pause(); narr.paused = true; narrStatus("Narração pausada na página " + (narr.page + 1) + ". Toque em Ouvir para continuar daqui."); }
+};
+document.getElementById("btnNarrStop").onclick = () => { stopNarration(); narrStatus("Narração parada. Seu lugar ficou salvo."); };
 /* ---------- HISTORY ---------- */
 function renderHistory(){
   const prog = getProgress(); const slot = document.getElementById("historySlot");
@@ -587,8 +768,54 @@ document.getElementById("btnSaveEbook").onclick = () => {
   if (!text.trim() && !url){ toast("Cole o texto do ebook ou informe a URL do arquivo."); return; }
   saveBooks(); renderAdmin(); toast("Ebook salvo.");
 };
+/* ---------- MY CLOUD: BACKUP EXPORT / IMPORT ---------- */
+function renderCloud(){
+  const prog = getProgress(); const hist = uget("history", {}); const favs = getFavorites();
+  const started = Object.keys(prog).length;
+  const done = books.filter(b => prog[b.id] && bookProgressPct(b) >= 100).length;
+  let last = null;
+  Object.values(hist).forEach(h => { if (h && h.lastAt && (!last || h.lastAt > last)) last = h.lastAt; });
+  Object.values(prog).forEach(p => { if (p && p.lastAt && (!last || p.lastAt > last)) last = p.lastAt; });
+  document.getElementById("cloudStats").innerHTML =
+    '<div><b>' + started + '</b><span>livros na sua nuvem</span></div>' +
+    '<div><b>' + done + '</b><span>concluídos</span></div>' +
+    '<div><b>' + favs.length + '</b><span>favoritos</span></div>';
+  document.getElementById("cloudLast").textContent = last ? "Última vez que algo foi salvo: " + new Date(last).toLocaleDateString("pt-BR") + " às " + new Date(last).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) + "." : "Nada salvo ainda. Quando você ouvir ou ler um livro, fica tudo guardado aqui.";
+}
+document.getElementById("btnExportCloud").onclick = () => {
+  const data = {
+    app: "Audiobooks", build: BUILD, email: session ? session.email : "", name: session ? session.name : "",
+    exportedAt: new Date().toISOString(),
+    progress: getProgress(), history: uget("history", {}), favorites: getFavorites()
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "audiobooks-minha-nuvem.json";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast("Backup da sua nuvem exportado.");
+};
+document.getElementById("importFile").addEventListener("change", e => {
+  const file = e.target.files[0]; if (!file) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try{
+      const data = JSON.parse(r.result);
+      if (!data || typeof data !== "object" || (!data.progress && !data.favorites && !data.history)) throw new Error("formato");
+      if (data.progress) uset("progress", data.progress);
+      if (data.history) uset("history", data.history);
+      if (Array.isArray(data.favorites)) uset("favorites", data.favorites);
+      toast("Backup importado para a sua conta neste aparelho.");
+      renderCloud(); renderHome();
+    }catch(err){ toast("Arquivo de backup não reconhecido."); }
+    e.target.value = "";
+  };
+  r.readAsText(file);
+});
 /* ---------- ENTER ---------- */
 function enterApp(){
+  migrateUserData();
   document.getElementById("view-login").classList.add("hidden");
   document.getElementById("view-app").classList.remove("hidden");
   document.getElementById("admBadge").classList.toggle("hidden", !isAdmin());

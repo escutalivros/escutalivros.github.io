@@ -1,10 +1,13 @@
-// Audiobooks service worker — build 20261218.1
-const CACHE = "audiobooks-20261218.1";
-const CORE = ["./", "./index.html", "./manifest.json", "./version.json", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png", "./og-image.png"];
+// Audiobooks service worker — build 20261218.2
+const CACHE = "audiobooks-20261218.2";
+const CORE = ["./", "./index.html", "./manifest.json", "./version.json", "./cordels.js", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png", "./og-image.png"];
+const COVERS = ["boi-misterioso", "cachorro-dos-mortos", "juvenal-e-o-dragao", "batalha-de-oliveiros", "mulher-roubada", "donzela-teodora", "seca-do-ceara", "princesa-da-pedra-fina", "sofrimentos-de-alzira", "viagem-ao-ceu", "antonio-silvino-leandro", "cavalo-que-defecava-dinheiro", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha"].map((id) => "./cover-" + id + ".png");
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting())
+    caches.open(CACHE)
+      .then((cache) => cache.addAll(CORE).then(() => cache.addAll(COVERS).catch(() => {})))
+      .then(() => self.skipWaiting())
   );
 });
 
