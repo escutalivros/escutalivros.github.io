@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Audiobooks</title>
+<meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
+<meta name="theme-color" content="#0d0a0f">
+<meta name="build" content="20261218.1">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Audiobooks">
+<meta property="og:description" content="Sua biblioteca de audiobooks e ebooks.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-image.png">
+<style>
+:root{--bg:#0d0a0f;--panel:#17121c;--panel2:#1f1828;--wine:#6d1220;--wine2:#8f1d2e;--gold:#c9a24b;--gold2:#e6c87a;--text:#f4efe8;--muted:#b8ad9d;--line:#2c2335;--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none}
+a{color:var(--gold2)}
+.hidden{display:none!important}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 110px}
+h1,h2,h3{font-weight:700;letter-spacing:.2px}
+.small{font-size:12px;color:var(--muted);line-height:1.5}
+.btn{display:block;width:100%;padding:14px 18px;border-radius:12px;background:var(--wine);color:#fff;font-weight:700;text-align:center;font-size:16px}
+.btn:active{background:var(--wine2)}
+.btn.gold{background:var(--gold);color:#171106}
+.btn.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.btn.sm{width:auto;display:inline-block;padding:9px 14px;font-size:14px;border-radius:10px}
+.field{margin:12px 0}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.8px;color:var(--muted);margin-bottom:6px;text-transform:uppercase}
+.field input,.field textarea,.field select{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px;color:var(--text)}
+.field textarea{min-height:90px;resize:vertical}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+/* LOGIN */
+#view-login{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:28px 20px;max-width:480px;margin:0 auto}
+.logoMark{width:76px;height:76px;border-radius:20px;background:linear-gradient(145deg,var(--wine),#3d0a13);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.logoMark svg{width:44px;height:44px}
+#view-login h1{font-size:34px;line-height:1.15}
+#view-login h1 span{color:var(--gold)}
+.tagline{color:var(--muted);margin:10px 0 26px;font-size:16px;line-height:1.5}
+.btnGoogle{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:14px;border-radius:12px;background:#fff;color:#1f1f1f;font-weight:700;font-size:16px}
+.btnGoogle svg{width:20px;height:20px;flex:none}
+.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12px;margin:22px 0 4px}
+.divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--line)}
+.savedAcct{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--wine);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:none}
+.savedAcct b{display:block;font-size:15px}
+.savedAcct span{font-size:13px;color:var(--muted)}
+/* HEADER */
+header.app{position:sticky;top:0;z-index:20;background:rgba(13,10,15,.92);backdrop-filter:blur(8px);padding:14px 16px 10px;max-width:560px;margin:0 auto}
+header.app .row{display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:20px;font-weight:800;letter-spacing:1px}
+.brand span{color:var(--gold)}
+.admBadge{background:var(--gold);color:#171106;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:8px;vertical-align:2px}
+/* HERO */
+.hero{border-radius:20px;padding:22px;background:linear-gradient(150deg,var(--wine) 0%,#2a0710 70%);border:1px solid #57202e;margin:8px 0 6px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-30px;top:-30px;width:150px;height:150px;border-radius:50%;border:22px solid rgba(201,162,75,.25)}
+.hero .cat{color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+.hero h2{font-size:28px;margin:8px 0 6px;position:relative;z-index:1}
+.hero p{color:#e8dcc8;font-size:14px;line-height:1.5;max-width:85%;position:relative;z-index:1}
+.hero .btn{margin-top:16px;position:relative;z-index:1}
+/* ROWS */
+.rowTitle{font-size:17px;margin:22px 0 10px}
+.scroller{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.bookCard{flex:0 0 128px;cursor:pointer}
+.cover{width:128px;height:184px;border-radius:12px;display:flex;flex-direction:column;justify-content:space-between;padding:12px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.cover .ct{font-size:17px;font-weight:800;line-height:1.25}
+.cover .ca{font-size:11px;color:rgba(255,255,255,.85);letter-spacing:.6px;text-transform:uppercase}
+.cover .cbar{width:34px;height:4px;background:var(--gold);border-radius:2px}
+.cover.wine{background:linear-gradient(160deg,var(--wine2),#38060f)}
+.cover.navy{background:linear-gradient(160deg,#1d2f52,#0a1224)}
+.cover.forest{background:linear-gradient(160deg,#1e4d38,#081c12)}
+.cover.slate{background:linear-gradient(160deg,#3c3a4a,#14121c)}
+.cover.rust{background:linear-gradient(160deg,#8a4a1d,#2e1503)}
+.bookCard .bt{font-size:13px;font-weight:700;margin-top:8px;line-height:1.3}
+.bookCard .ba{font-size:12px;color:var(--muted)}
+.progBar{height:5px;background:var(--panel2);border-radius:3px;margin-top:7px;overflow:hidden}
+.progBar i{display:block;height:100%;background:var(--gold);border-radius:3px}
+.empty{color:var(--muted);font-size:14px;line-height:1.6;padding:14px 0}
+/* DETAIL / PLAYER / READER */
+.backBtn{color:var(--gold2);font-weight:700;font-size:15px;padding:10px 0}
+.detailCover{margin:6px auto 14px;width:170px}
+.detailCover .cover{width:170px;height:244px}
+.chapRow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:8px 0}
+.chapRow b{flex:1;font-size:15px}
+.chapRow span{color:var(--muted);font-size:12px}
+.playerBox{text-align:center;padding-top:8px}
+.playerBox .cover{margin:0 auto}
+.pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
+.pChap{color:var(--muted);font-size:14px}
+input[type=range]{width:100%;accent-color:var(--gold);margin:16px 0 4px}
+.timeRow{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.pControls{display:flex;align-items:center;justify-content:center;gap:14px;margin:16px 0}
+.pControls button{background:var(--panel2);border:1px solid var(--line);border-radius:50%;width:52px;height:52px;font-size:15px;font-weight:700}
+.pControls .mainPlay{width:70px;height:70px;background:var(--gold);color:#171106;font-size:24px;border:none}
+.speedRow{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.speedRow button{padding:7px 12px;border-radius:20px;background:var(--panel2);border:1px solid var(--line);font-size:13px;font-weight:700}
+.speedRow button.on{background:var(--gold);color:#171106;border-color:var(--gold)}
+.readerText{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;line-height:1.75;white-space:pre-wrap;min-height:300px}
+.readerNav{display:flex;gap:10px;margin-top:14px}
+.readerNav .btn{flex:1}
+/* HISTORY */
+.histRow{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;align-items:center}
+.histRow .cover{width:54px;height:78px;padding:7px}
+.histRow .cover .ct{font-size:9px}
+.histRow .cover .ca{display:none}
+.histInfo{flex:1;min-width:0}
+.histInfo b{font-size:15px}
+.histInfo .small{margin-top:2px}
+/* NAV */
+nav.bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(18,13,22,.97);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.bottom .inner{max-width:560px;margin:0 auto;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+nav.bottom button{padding:10px 2px 12px;color:var(--muted);font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav.bottom button svg{width:22px;height:22px}
+nav.bottom button.on{color:var(--gold)}
+/* ADMIN */
+.sectTitle{font-size:18px;margin:20px 0 4px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:60;background:var(--gold);color:#171106;font-weight:700;font-size:14px;padding:12px 18px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.5);max-width:92vw;text-align:center}
+footer.build{text-align:center;color:#5c5344;font-size:11px;padding:18px 0 4px}
+.searchBox input{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:16px;color:var(--text)}
+select.coverPick{width:100%}
+.chip{display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:20px;padding:5px 11px;font-size:12px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<section id="view-login">
+  <div class="logoMark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 30v-6a16 16 0 0 1 32 0v6" stroke="#c9a24b" stroke-width="3.4" stroke-linecap="round"/><rect x="5" y="28" width="8" height="13" rx="3.5" fill="#c9a24b"/><rect x="35" y="28" width="8" height="13" rx="3.5" fill="#c9a24b"/><path d="M24 20c-2.4-2-5.6-2.8-9-2.4v13c3.4-.4 6.6.4 9 2.4 2.4-2 5.6-2.8 9-2.4v-13c-3.4-.4-6.6.4-9 2.4Z" fill="#f4efe8"/></svg></div>
+  <h1>Ouça. Leia.<br><span>Sem parar.</span></h1>
+  <p class="tagline">Sua biblioteca de audiobooks e ebooks, com tudo salvo onde você parou.</p>
+
+  <button class="btnGoogle" id="btnGoogleOpen">
+    <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.2 3.7-8.8Z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.2-6.9-5.1L1.3 17.2C3.3 21.2 7.3 24 12 24Z"/><path fill="#FBBC05" d="M5.1 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3L1.3 6.8C.5 8.4 0 10.1 0 12s.5 3.6 1.3 5.2l3.8-2.9Z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.8 1.3 6.8l3.8 2.9c1-2.9 3.7-5 6.9-5Z"/></svg>
+    Entrar com Google
+  </button>
+
+  <div id="googlePanel" class="card hidden">
+    <h3 style="font-size:17px">Escolha uma conta</h3>
+    <p class="small" style="margin-top:4px">para continuar no Audiobooks</p>
+    <div id="savedAccounts"></div>
+    <div class="field"><label for="gName">Seu nome</label><input id="gName" type="text" autocomplete="name" placeholder="Seu nome"></div>
+    <div class="field"><label for="gEmail">E-mail da conta do Google</label><input id="gEmail" type="email" autocomplete="email" placeholder="voce@gmail.com"></div>
+    <button class="btn gold" id="btnGoogleEnter">Entrar na biblioteca</button>
+    <p class="small" style="margin-top:12px">Nesta versão publicada e estática, a entrada com Google confirma seu nome e e-mail neste aparelho. Nenhuma senha do Google é pedida aqui.</p>
+  </div>
+
+  <div class="divider">ou com e-mail e senha</div>
+  <div class="field"><label for="lName">Nome (só no primeiro cadastro)</label><input id="lName" type="text" autocomplete="name" placeholder="Seu nome"></div>
+  <div class="field"><label for="lEmail">E-mail</label><input id="lEmail" type="email" autocomplete="email" placeholder="voce@email.com"></div>
+  <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
+  <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
+  <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
+  <footer class="build">Audiobooks · build 20261218.1</footer>
+</section>
+
+<!-- APP -->
+<div id="view-app" class="hidden">
+  <header class="app"><div class="row">
+    <div class="brand">AUDIO<span>BOOKS</span><span id="admBadge" class="admBadge hidden">ADMIN</span></div>
+    <button id="btnHeaderProfile" aria-label="Perfil"><span class="avatar" id="headerAvatar">?</span></button>
+  </div></header>
+
+  <main class="wrap">
+    <!-- HOME -->
+    <section id="tab-home">
+      <div id="heroSlot"></div>
+      <div id="continueSlot"></div>
+      <div id="rowsSlot"></div>
+    </section>
+
+    <!-- SEARCH -->
+    <section id="tab-search" class="hidden">
+      <h2 class="rowTitle" style="margin-top:10px">Buscar</h2>
+      <div class="searchBox"><input id="searchInput" type="search" placeholder="Título ou autor"></div>
+      <div id="searchResults"></div>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="tab-history" class="hidden">
+      <h2 class="rowTitle" style="margin-top:10px">Histórico</h2>
+      <div id="historySlot"></div>
+    </section>
+
+    <!-- ADMIN -->
+    <section id="tab-admin" class="hidden">
+      <h2 class="rowTitle" style="margin-top:10px">Área do administrador</h2>
+      <p class="small">Só a sua conta administradora vê esta aba. Tudo o que você salvar aparece na biblioteca deste aparelho.</p>
+
+      <h3 class="sectTitle" id="bookFormTitle">Adicionar livro</h3>
+      <input type="hidden" id="bId">
+      <div class="field"><label for="bTitle">Título</label><input id="bTitle" type="text"></div>
+      <div class="field"><label for="bAuthor">Autor</label><input id="bAuthor" type="text"></div>
+      <div class="field"><label for="bCategory">Categoria</label><input id="bCategory" type="text" placeholder="Desenvolvimento"></div>
+      <div class="field"><label for="bColor">Cor da capa</label>
+        <select id="bColor" class="coverPick">
+          <option value="wine">Vinho e dourado</option><option value="navy">Azul noite</option>
+          <option value="forest">Verde</option><option value="slate">Grafite</option><option value="rust">Ferrugem</option>
+        </select></div>
+      <div class="field"><label for="bDesc">Descrição</label><textarea id="bDesc"></textarea></div>
+      <label class="small" style="display:flex;gap:8px;align-items:center;margin:6px 0 12px"><input type="checkbox" id="bPublished" checked style="width:18px;height:18px"> Publicado na biblioteca</label>
+      <button class="btn gold" id="btnSaveBook">Salvar livro</button>
+      <button class="btn ghost hidden" id="btnCancelEdit" style="margin-top:10px">Cancelar edição</button>
+      <div id="adminBookList"></div>
+
+      <h3 class="sectTitle">Adicionar capítulo de áudio</h3>
+      <div class="field"><label for="cBook">Livro</label><select id="cBook"></select></div>
+      <div class="field"><label for="cTitle">Título do capítulo</label><input id="cTitle" type="text" placeholder="Capítulo 1"></div>
+      <div class="field"><label for="cUrl">URL do áudio</label><input id="cUrl" type="url" placeholder="https://..."></div>
+      <div class="field"><label for="cFile">ou arquivo de áudio do aparelho</label><input id="cFile" type="file" accept="audio/*"></div>
+      <p class="small">Arquivo só é guardado se for pequeno (até cerca de 2,5 MB). Para capítulos longos, use a URL do áudio.</p>
+      <button class="btn" id="btnSaveChapter" style="margin-top:10px">Salvar capítulo</button>
+
+      <h3 class="sectTitle">Adicionar e-book</h3>
+      <div class="field"><label for="eBook">Livro</label><select id="eBookSel"></select></div>
+      <div class="field"><label for="eText">Texto do e-book</label><textarea id="eText" style="min-height:150px" placeholder="Cole o texto aqui. Separe as páginas com uma linha contendo apenas ---"></textarea></div>
+      <div class="field"><label for="eUrl">ou URL do arquivo do e-book</label><input id="eUrl" type="url" placeholder="https://..."></div>
+      <button class="btn" id="btnSaveEbook">Salvar e-book</button>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="tab-profile" class="hidden">
+      <h2 class="rowTitle" style="margin-top:10px">Perfil</h2>
+      <div class="card">
+        <p><b id="pName"></b></p>
+        <p class="small" id="pEmail" style="margin-top:4px"></p>
+        <p class="small" id="pRole" style="margin-top:4px"></p>
+      </div>
+      <button class="btn ghost" id="btnLogout">Sair da conta</button>
+      <footer class="build">Audiobooks · build 20261218.1</footer>
+    </section>
+
+    <!-- DETAIL -->
+    <section id="tab-detail" class="hidden">
+      <button class="backBtn" data-back>‹ Voltar</button>
+      <div id="detailSlot"></div>
+    </section>
+
+    <!-- PLAYER -->
+    <section id="tab-player" class="hidden">
+      <button class="backBtn" id="btnPlayerBack">‹ Voltar</button>
+      <div class="playerBox">
+        <div id="playerCover"></div>
+        <div class="pTitle" id="pBookTitle"></div>
+        <div class="pChap" id="pChapTitle"></div>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1">
+        <div class="timeRow"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+        <div class="pControls">
+          <button id="btnPrevChap" aria-label="Capítulo anterior">‹‹</button>
+          <button id="btnBack15" aria-label="Voltar 15 segundos">-15</button>
+          <button class="mainPlay" id="btnPlay" aria-label="Ouvir ou pausar">▶</button>
+          <button id="btnFwd15" aria-label="Avançar 15 segundos">+15</button>
+          <button id="btnNextChap" aria-label="Próximo capítulo">››</button>
+        </div>
+        <div class="speedRow" id="speedRow">
+          <button data-speed="0.75">0.75x</button><button data-speed="1" class="on">1x</button>
+          <button data-speed="1.25">1.25x</button><button data-speed="1.5">1.5x</button><button data-speed="2">2x</button>
+        </div>
+      </div>
+      <h3 class="sectTitle">Capítulos</h3>
+      <div id="playerChapters"></div>
+      <audio id="audioEl" preload="metadata"></audio>
+    </section>
+
+    <!-- READER -->
+    <section id="tab-reader" class="hidden">
+      <button class="backBtn" id="btnReaderBack">‹ Voltar</button>
+      <h2 id="rTitle" style="font-size:20px;margin:4px 0 2px"></h2>
+      <p class="small" id="rPageInfo"></p>
+      <div style="display:flex;gap:8px;margin:12px 0">
+        <button class="btn ghost sm" id="btnFontMinus">A-</button>
+        <button class="btn ghost sm" id="btnFontPlus">A+</button>
+      </div>
+      <div class="readerText" id="readerText"></div>
+      <div class="readerNav">
+        <button class="btn ghost" id="btnPagePrev">Página anterior</button>
+        <button class="btn" id="btnPageNext">Próxima página</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom"><div class="inner" id="bottomNav">
+    <button data-tab="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Início</button>
+    <button data-tab="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Buscar</button>
+    <button data-tab="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 7v5l3 3"/></svg>Histórico</button>
+    <button data-tab="admin" id="navAdmin" class="hidden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>Admin</button>
+    <button data-tab="profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg>Perfil</button>
+  </div></nav>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script>
+"use strict";
+const BUILD = "20261218.1";
+const ADMIN_EMAIL = "olourenco1m@gmail.com";
+const LS = {
+  get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("ab_" + k, JSON.stringify(v)); }catch(e){ toast("Espaço do aparelho cheio para salvar isso."); } },
+  del(k){ localStorage.removeItem("ab_" + k); }
+};
+const SEED = [{
+  id: "antimedo", title: "Antimedo", author: "Pablo Marçal", category: "Desenvolvimento",
+  color: "wine", published: true,
+  description: "Um livro sobre encarar o medo de frente e agir apesar dele. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
+  chapters: [], ebookPages: [], ebookUrl: ""
+}];
+let session = LS.get("session", null);
+let books = loadBooks();
+let currentBook = null, currentChapter = 0, currentPage = 0, fontSize = 17;
+const audio = document.getElementById("audioEl");
+
+function loadBooks(){
+  const stored = LS.get("books", null);
+  if (Array.isArray(stored) && stored.length) return stored;
+  return JSON.parse(JSON.stringify(SEED));
+}
+function saveBooks(){ LS.set("books", books); }
+function isAdmin(){ return session && (session.email || "").toLowerCase() === ADMIN_EMAIL; }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function toast(msg, ms){
+  const t = document.getElementById("toast"); t.textContent = msg; t.classList.remove("hidden");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.add("hidden"), ms || 2600);
+}
+function fmt(s){ s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+function getProgress(){ return LS.get("progress", {}); }
+function setProgress(bookId, patch){
+  const all = getProgress(); const prev = all[bookId] || {};
+  all[bookId] = Object.assign({}, prev, patch, { lastAt: new Date().toISOString() });
+  LS.set("progress", all);
+}
+function bookProgressPct(b){
+  const p = getProgress()[b.id]; if (!p) return 0;
+  if (b.chapters && b.chapters.length && p.chapter != null){
+    const per = 100 / b.chapters.length;
+    const within = p.duration ? Math.min(1, (p.seconds || 0) / p.duration) : 0;
+    return Math.min(100, Math.round(p.chapter * per + within * per));
+  }
+  if (b.ebookPages && b.ebookPages.length && p.page != null) return Math.round(((p.page + 1) / b.ebookPages.length) * 100);
+  return p.pct || 0;
+}
+function coverHTML(b, cls){
+  return '<div class="cover ' + esc(b.color || "wine") + (cls ? " " + cls : "") + '"><div><div class="cbar"></div><div class="ct" style="margin-top:10px">' + esc(b.title) + '</div></div><div class="ca">' + esc(b.author) + '</div></div>';
+}
+function visibleBooks(){ return books.filter(b => b.published || isAdmin()); }
+
+/* ---------- LOGIN ---------- */
+function renderSavedAccounts(){
+  const list = LS.get("saved_accounts", []);
+  const slot = document.getElementById("savedAccounts"); slot.innerHTML = "";
+  list.forEach(a => {
+    const btn = document.createElement("button"); btn.className = "savedAcct";
+    btn.innerHTML = '<span class="avatar">' + esc((a.name || a.email || "?").trim().charAt(0).toUpperCase()) + '</span><span><b>' + esc(a.name || "") + '</b><span>' + esc(a.email) + '</span></span>';
+    btn.onclick = () => doLogin(a.name, a.email, "google");
+    slot.appendChild(btn);
+  });
+}
+function doLogin(name, email, provider){
+  email = (email || "").trim().toLowerCase();
+  if (!email || email.indexOf("@") < 1){ toast("Digite um e-mail válido."); return; }
+  name = (name || "").trim() || email.split("@")[0];
+  session = { name: name, email: email, provider: provider, at: new Date().toISOString() };
+  LS.set("session", session);
+  const saved = LS.get("saved_accounts", []).filter(a => a.email !== email);
+  saved.unshift({ name: name, email: email }); LS.set("saved_accounts", saved.slice(0, 5));
+  enterApp();
+}
+document.getElementById("btnGoogleOpen").onclick = () => { document.getElementById("googlePanel").classList.toggle("hidden"); renderSavedAccounts(); };
+document.getElementById("btnGoogleEnter").onclick = () => doLogin(document.getElementById("gName").value, document.getElementById("gEmail").value, "google");
+document.getElementById("btnLocalEnter").onclick = () => {
+  const name = document.getElementById("lName").value.trim();
+  const email = document.getElementById("lEmail").value.trim().toLowerCase();
+  const pass = document.getElementById("lPass").value;
+  if (!email || email.indexOf("@") < 1){ toast("Digite um e-mail válido."); return; }
+  if (pass.length < 4){ toast("A senha precisa de ao menos 4 caracteres."); return; }
+  const users = LS.get("users", {}); const u = users[email];
+  if (u){ if (u.pass !== pass){ toast("Senha diferente da cadastrada neste aparelho."); return; } doLogin(u.name, email, "local"); }
+  else { if (!name){ toast("No primeiro cadastro, digite seu nome."); return; } users[email] = { name: name, pass: pass }; LS.set("users", users); doLogin(name, email, "local"); }
+};
+document.getElementById("btnLogout").onclick = () => { audio.pause(); session = null; LS.del("session"); location.reload(); };
+
+/* ---------- NAV ---------- */
+const TABS = ["home", "search", "history", "admin", "profile", "detail", "player", "reader"];
+function showTab(tab){
+  TABS.forEach(t => { const el = document.getElementById("tab-" + t); if (el) el.classList.toggle("hidden", t !== tab); });
+  document.querySelectorAll("#bottomNav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
+  if (tab === "home") renderHome();
+  if (tab === "history") renderHistory();
+  if (tab === "admin") renderAdmin();
+  if (tab === "search") setTimeout(() => document.getElementById("searchInput").focus(), 60);
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll("#bottomNav button").forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.getElementById("btnHeaderProfile").onclick = () => showTab("profile");
+document.querySelectorAll("[data-back]").forEach(b => b.onclick = () => showTab("home"));
+
+/* ---------- HOME ---------- */
+function bookCard(b){
+  const pct = bookProgressPct(b);
+  return '<div class="bookCard" data-book="' + esc(b.id) + '">' + coverHTML(b) + '<div class="bt">' + esc(b.title) + '</div><div class="ba">' + esc(b.author) + '</div>' + (pct ? '<div class="progBar"><i style="width:' + pct + '%"></i></div>' : '') + '</div>';
+}
+function bindCards(root){
+  root.querySelectorAll("[data-book]").forEach(el => el.onclick = () => openDetail(el.dataset.book));
+}
+function renderHome(){
+  const list = visibleBooks();
+  const hero = list[0];
+  document.getElementById("heroSlot").innerHTML = hero ?
+    '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>' : '<p class="empty">Nenhum livro publicado ainda.</p>';
+  if (hero) document.getElementById("heroOpen").onclick = () => openDetail(hero.id);
+  const prog = getProgress();
+  const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100);
+  document.getElementById("continueSlot").innerHTML = cont.length ?
+    '<h3 class="rowTitle">Continuar de onde parou</h3><div class="scroller">' + cont.map(bookCard).join("") + '</div>' : "";
+  const cats = [];
+  list.forEach(b => { const c = b.category || "Biblioteca"; if (!cats.includes(c)) cats.push(c); });
+  document.getElementById("rowsSlot").innerHTML =
+    (list.length ? '<h3 class="rowTitle">Biblioteca</h3><div class="scroller">' + list.map(bookCard).join("") + '</div>' : "") +
+    cats.map(c => '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + list.filter(b => (b.category || "Biblioteca") === c).map(bookCard).join("") + '</div>').join("");
+  bindCards(document.getElementById("tab-home"));
+}
+/* ---------- SEARCH ---------- */
+document.getElementById("searchInput").addEventListener("input", e => {
+  const q = e.target.value.trim().toLowerCase(); const slot = document.getElementById("searchResults");
+  if (!q){ slot.innerHTML = ""; return; }
+  const hits = visibleBooks().filter(b => (b.title + " " + b.author + " " + (b.category || "")).toLowerCase().includes(q));
+  slot.innerHTML = hits.length ? '<div class="scroller" style="margin-top:14px">' + hits.map(bookCard).join("") + '</div>' : '<p class="empty">Nada encontrado para essa busca.</p>';
+  bindCards(slot);
+});
+/* ---------- DETAIL ---------- */
+function openDetail(id){
+  currentBook = books.find(b => b.id === id); if (!currentBook) return;
+  const b = currentBook; const pct = bookProgressPct(b);
+  const hasAudio = b.chapters && b.chapters.length; const hasEbook = (b.ebookPages && b.ebookPages.length) || b.ebookUrl;
+  document.getElementById("detailSlot").innerHTML =
+    '<div class="detailCover">' + coverHTML(b) + '</div>' +
+    '<h2 style="text-align:center;font-size:24px">' + esc(b.title) + '</h2>' +
+    '<p class="small" style="text-align:center;margin-top:4px">' + esc(b.author) + ' · ' + esc(b.category || "") + (b.published ? "" : " · Oculto") + '</p>' +
+    (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
+    '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
+    (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir audiobook</button>' : "") +
+    (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
+    (!hasAudio && !hasEbook ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
+    (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span>Ouvir ›</span></button>').join("") : "");
+  const play = document.getElementById("dPlay"); if (play) play.onclick = () => openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0);
+  const read = document.getElementById("dRead"); if (read) read.onclick = () => openReader(b.id);
+  document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = () => openPlayer(b.id, parseInt(el.dataset.chap, 10)));
+  showTab("detail");
+}
+/* ---------- PLAYER ---------- */
+function openPlayer(id, chapIdx){
+  currentBook = books.find(b => b.id === id); if (!currentBook || !currentBook.chapters.length) return;
+  const p = getProgress()[id] || {};
+  loadChapter(Math.min(chapIdx || 0, currentBook.chapters.length - 1), (chapIdx === (p.chapter || 0)) ? (p.seconds || 0) : 0);
+  showTab("player");
+}
+function loadChapter(idx, startAt){
+  currentChapter = idx; const b = currentBook; const ch = b.chapters[idx]; if (!ch) return;
+  document.getElementById("playerCover").innerHTML = '<div style="width:150px;margin:0 auto">' + coverHTML(b) + '</div>';
+  document.getElementById("pBookTitle").textContent = b.title;
+  document.getElementById("pChapTitle").textContent = ch.title;
+  document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) =>
+    '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span>' + (i === idx ? "Tocando" : "Ouvir ›") + '</span></button>').join("");
+  document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
+  audio.src = ch.audio || ""; audio.playbackRate = parseFloat(document.querySelector("#speedRow button.on").dataset.speed || "1");
+  audio.onloadedmetadata = () => { if (startAt) audio.currentTime = startAt; document.getElementById("tDur").textContent = fmt(audio.duration); };
+  setProgress(b.id, { chapter: idx, type: "audio" });
+}
+document.getElementById("btnPlay").onclick = () => { if (!audio.src){ toast("Este capítulo ainda não tem áudio."); return; } if (audio.paused) audio.play(); else audio.pause(); };
+audio.addEventListener("play", () => document.getElementById("btnPlay").textContent = "❚❚");
+audio.addEventListener("pause", () => document.getElementById("btnPlay").textContent = "▶");
+audio.addEventListener("timeupdate", () => {
+  const seek = document.getElementById("seek");
+  if (audio.duration){ seek.value = (audio.currentTime / audio.duration) * 100; }
+  document.getElementById("tCur").textContent = fmt(audio.currentTime);
+  document.getElementById("tDur").textContent = fmt(audio.duration);
+  if (currentBook && Math.floor(audio.currentTime) % 5 === 0)
+    setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.currentTime, duration: audio.duration || 0, type: "audio" });
+});
+audio.addEventListener("ended", () => {
+  if (currentBook && currentChapter < currentBook.chapters.length - 1){ loadChapter(currentChapter + 1, 0); audio.play(); }
+  else if (currentBook) setProgress(currentBook.id, { chapter: currentChapter, seconds: 0, pct: 100, type: "audio" });
+});
+document.getElementById("seek").addEventListener("input", e => { if (audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
+document.getElementById("btnBack15").onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
+document.getElementById("btnFwd15").onclick = () => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 15); };
+document.getElementById("btnPrevChap").onclick = () => { if (currentChapter > 0) loadChapter(currentChapter - 1, 0); };
+document.getElementById("btnNextChap").onclick = () => { if (currentBook && currentChapter < currentBook.chapters.length - 1) loadChapter(currentChapter + 1, 0); };
+document.querySelectorAll("#speedRow button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#speedRow button").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  audio.playbackRate = parseFloat(b.dataset.speed);
+});
+document.getElementById("btnPlayerBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
+/* ---------- READER ---------- */
+function openReader(id){
+  currentBook = books.find(b => b.id === id); if (!currentBook) return;
+  if (currentBook.ebookUrl && !(currentBook.ebookPages && currentBook.ebookPages.length)){ window.open(currentBook.ebookUrl, "_blank"); return; }
+  currentPage = (getProgress()[id] || {}).page || 0; renderPage(); showTab("reader");
+}
+function renderPage(){
+  const b = currentBook; const pages = b.ebookPages || [];
+  document.getElementById("rTitle").textContent = b.title;
+  if (!pages.length){ document.getElementById("readerText").textContent = "Conteúdo será adicionado pelo administrador."; document.getElementById("rPageInfo").textContent = ""; return; }
+  currentPage = Math.max(0, Math.min(currentPage, pages.length - 1));
+  const el = document.getElementById("readerText"); el.style.fontSize = fontSize + "px"; el.textContent = pages[currentPage];
+  document.getElementById("rPageInfo").textContent = "Página " + (currentPage + 1) + " de " + pages.length;
+  setProgress(b.id, { page: currentPage, type: "ebook" });
+}
+document.getElementById("btnPagePrev").onclick = () => { currentPage--; renderPage(); };
+document.getElementById("btnPageNext").onclick = () => { currentPage++; renderPage(); };
+document.getElementById("btnFontMinus").onclick = () => { fontSize = Math.max(13, fontSize - 1); renderPage(); };
+document.getElementById("btnFontPlus").onclick = () => { fontSize = Math.min(24, fontSize + 1); renderPage(); };
+document.getElementById("btnReaderBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
+/* ---------- HISTORY ---------- */
+function renderHistory(){
+  const prog = getProgress(); const slot = document.getElementById("historySlot");
+  const items = books.filter(b => prog[b.id]).sort((a, b) => new Date(prog[b.id].lastAt) - new Date(prog[a.id].lastAt));
+  if (!items.length){ slot.innerHTML = '<p class="empty">Nada por aqui ainda. Quando você ouvir ou ler um livro, ele aparece nesta lista com o seu progresso.</p>'; return; }
+  slot.innerHTML = items.map(b => {
+    const p = prog[b.id]; const pct = bookProgressPct(b);
+    const when = p.lastAt ? new Date(p.lastAt).toLocaleDateString("pt-BR") : "";
+    return '<div class="histRow">' + coverHTML(b) + '<div class="histInfo"><b>' + esc(b.title) + '</b><div class="small">' + esc(b.author) + (when ? " · " + when : "") + '</div><div class="progBar"><i style="width:' + pct + '%"></i></div><div class="small">' + pct + '% concluído</div></div><button class="btn gold sm" data-resume="' + esc(b.id) + '">Continuar</button></div>';
+  }).join("");
+  slot.querySelectorAll("[data-resume]").forEach(el => el.onclick = () => openDetail(el.dataset.resume));
+}
+/* ---------- ADMIN ---------- */
+function fillBookSelects(){
+  const opts = books.map(b => '<option value="' + esc(b.id) + '">' + esc(b.title) + '</option>').join("");
+  document.getElementById("cBook").innerHTML = opts; document.getElementById("eBookSel").innerHTML = opts;
+}
+function renderAdmin(){
+  if (!isAdmin()){ showTab("home"); return; }
+  fillBookSelects();
+  document.getElementById("adminBookList").innerHTML = books.map(b =>
+    '<div class="card" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:140px"><b>' + esc(b.title) + '</b><div class="small">' + esc(b.author) + " · " + (b.chapters || []).length + " capítulos · " + ((b.ebookPages || []).length) + " páginas" + (b.published ? "" : " · Oculto") + '</div></div>' +
+    '<button class="btn ghost sm" data-edit="' + esc(b.id) + '">Editar</button>' +
+    '<button class="btn ghost sm" data-toggle="' + esc(b.id) + '">' + (b.published ? "Ocultar" : "Publicar") + '</button>' +
+    '<button class="btn ghost sm" data-del="' + esc(b.id) + '">Excluir</button></div>').join("");
+  document.querySelectorAll("[data-edit]").forEach(el => el.onclick = () => editBook(el.dataset.edit));
+  document.querySelectorAll("[data-toggle]").forEach(el => el.onclick = () => { const b = books.find(x => x.id === el.dataset.toggle); b.published = !b.published; saveBooks(); renderAdmin(); toast(b.published ? "Livro publicado." : "Livro ocultado."); });
+  document.querySelectorAll("[data-del]").forEach(el => el.onclick = () => { if (confirm("Excluir este livro da biblioteca deste aparelho?")){ books = books.filter(x => x.id !== el.dataset.del); saveBooks(); renderAdmin(); toast("Livro excluído."); } });
+}
+function editBook(id){
+  const b = books.find(x => x.id === id); if (!b) return;
+  document.getElementById("bookFormTitle").textContent = "Editar livro";
+  document.getElementById("bId").value = b.id; document.getElementById("bTitle").value = b.title;
+  document.getElementById("bAuthor").value = b.author; document.getElementById("bCategory").value = b.category || "";
+  document.getElementById("bColor").value = b.color || "wine"; document.getElementById("bDesc").value = b.description || "";
+  document.getElementById("bPublished").checked = !!b.published;
+  document.getElementById("btnCancelEdit").classList.remove("hidden"); window.scrollTo(0, 0);
+}
+document.getElementById("btnCancelEdit").onclick = () => {
+  document.getElementById("bookFormTitle").textContent = "Adicionar livro";
+  ["bId","bTitle","bAuthor","bCategory","bDesc"].forEach(i => document.getElementById(i).value = "");
+  document.getElementById("btnCancelEdit").classList.add("hidden");
+};
+document.getElementById("btnSaveBook").onclick = () => {
+  const title = document.getElementById("bTitle").value.trim(); const author = document.getElementById("bAuthor").value.trim();
+  if (!title || !author){ toast("Preencha título e autor."); return; }
+  const id = document.getElementById("bId").value;
+  const data = { title: title, author: author, category: document.getElementById("bCategory").value.trim() || "Biblioteca", color: document.getElementById("bColor").value, description: document.getElementById("bDesc").value.trim(), published: document.getElementById("bPublished").checked };
+  if (id){ Object.assign(books.find(b => b.id === id), data); toast("Livro atualizado."); }
+  else { books.push(Object.assign({ id: "livro" + Date.now(), chapters: [], ebookPages: [], ebookUrl: "" }, data)); toast("Livro adicionado à biblioteca."); }
+  saveBooks(); document.getElementById("btnCancelEdit").onclick(); renderAdmin();
+};
+document.getElementById("btnSaveChapter").onclick = () => {
+  const book = books.find(b => b.id === document.getElementById("cBook").value); if (!book){ toast("Escolha um livro."); return; }
+  const title = document.getElementById("cTitle").value.trim() || ("Capítulo " + ((book.chapters || []).length + 1));
+  const url = document.getElementById("cUrl").value.trim(); const file = document.getElementById("cFile").files[0];
+  const push = src => { book.chapters = book.chapters || []; book.chapters.push({ title: title, audio: src }); saveBooks(); renderAdmin(); toast("Capítulo salvo."); };
+  if (file){
+    if (file.size > 2621440){ toast("Arquivo grande demais para guardar no aparelho. Use a URL do áudio."); return; }
+    const r = new FileReader(); r.onload = () => push(r.result); r.readAsDataURL(file);
+  } else if (url) push(url);
+  else toast("Informe a URL do áudio ou escolha um arquivo.");
+};
+document.getElementById("btnSaveEbook").onclick = () => {
+  const book = books.find(b => b.id === document.getElementById("eBookSel").value); if (!book){ toast("Escolha um livro."); return; }
+  const text = document.getElementById("eText").value; const url = document.getElementById("eUrl").value.trim();
+  if (text.trim()){ book.ebookPages = text.split(/^\s*---\s*$/m).map(p => p.trim()).filter(Boolean); }
+  if (url) book.ebookUrl = url;
+  if (!text.trim() && !url){ toast("Cole o texto do ebook ou informe a URL do arquivo."); return; }
+  saveBooks(); renderAdmin(); toast("Ebook salvo.");
+};
+/* ---------- ENTER ---------- */
+function enterApp(){
+  document.getElementById("view-login").classList.add("hidden");
+  document.getElementById("view-app").classList.remove("hidden");
+  document.getElementById("admBadge").classList.toggle("hidden", !isAdmin());
+  document.getElementById("navAdmin").classList.toggle("hidden", !isAdmin());
+  document.getElementById("headerAvatar").textContent = (session.name || session.email || "?").trim().charAt(0).toUpperCase();
+  document.getElementById("pName").textContent = session.name || "";
+  document.getElementById("pEmail").textContent = session.email || "";
+  document.getElementById("pRole").textContent = isAdmin() ? "Conta administradora: você pode adicionar e gerenciar os livros." : "Conta de ouvinte e leitor.";
+  showTab("home");
+}
+if (session && session.email) enterApp();
+
+/* ---------- UPDATE WATCHER ---------- */
+function checkUpdate(){
+  fetch("version.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+    if (v && v.build && v.build !== BUILD){
+      toast("Nova atualização disponível. Atualizando…", 5000);
+      setTimeout(() => location.reload(), 4000);
+    }
+  }).catch(() => {});
+}
+setInterval(checkUpdate, 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkUpdate(); });
+window.addEventListener("focus", checkUpdate);
+window.addEventListener("online", checkUpdate);
+
+/* ---------- SERVICE WORKER ---------- */
+if ("serviceWorker" in navigator){ window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {})); }
+</script>
+</body>
+</html>
