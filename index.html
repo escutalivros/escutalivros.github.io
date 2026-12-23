@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.3">
+<meta name="build" content="20261218.4">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -170,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.3</footer>
+  <footer class="build">Audiobooks · build 20261218.4</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +259,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.3</footer>
+      <footer class="build">Audiobooks · build 20261218.4</footer>
     </section>
 
     <!-- DETAIL -->
@@ -335,7 +335,7 @@ select.coverPick{width:100%}
 <script src="cordels.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.3";
+const BUILD = "20261218.4";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -347,7 +347,17 @@ const SEED = [{
   color: "wine", published: true,
   description: "Um livro sobre encarar o medo de frente e agir apesar dele. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
   chapters: [], ebookPages: [], ebookUrl: ""
+}, {
+  id: "essencialismo", title: "Essencialismo", author: "Greg McKeown", category: "Desenvolvimento Pessoal",
+  color: "wine", coverImg: "cover-essencialismo.jpg", published: true,
+  description: "A disciplinada busca por menos. O essencialista não faz mais coisas em menos tempo: ele faz apenas as coisas certas. Neste livro, Greg McKeown apresenta um método para identificar o que é vital, eliminar todo o resto e dar a maior contribuição possível àquilo que realmente importa, recuperando o poder de escolha sobre o próprio tempo e a própria energia. Edição brasileira da Editora Sextante (2015), 272 páginas, tradução de Beatriz Medina. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
+  chapters: [], ebookPages: [], ebookUrl: ""
 }];
+// Catalog cleanup (build 20261218.4): titles with no real file (text or audio)
+// were removed from the visible catalog. They stay filtered out even when an
+// older copy of the catalog is still saved on this device; the full backup of
+// the removed entries lives outside the app package for a future restore.
+const REMOVED_IDS = ["juvenal-e-o-dragao", "mulher-roubada", "sofrimentos-de-alzira", "viagem-ao-ceu", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha"];
 function cordelBooks(){
   const list = (typeof window !== "undefined" && Array.isArray(window.CORDELS)) ? window.CORDELS : [];
   return list.map(c => ({
@@ -366,7 +376,7 @@ let currentBook = null, currentChapter = 0, currentPage = 0, fontSize = 17;
 const audio = document.getElementById("audioEl");
 
 function loadBooks(){
-  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks());
+  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks()).filter(b => !REMOVED_IDS.includes(b.id));
   const stored = LS.get("books", null);
   if (!Array.isArray(stored) || !stored.length) return builtins;
   const byId = {};
@@ -385,7 +395,7 @@ function loadBooks(){
       byId[s.id] = s; // book added by the admin on this device
     }
   });
-  return Object.values(byId);
+  return Object.values(byId).filter(b => !REMOVED_IDS.includes(b.id));
 }
 function saveBooks(){ LS.set("books", books); }
 function isAdmin(){ return session && (session.email || "").toLowerCase() === ADMIN_EMAIL; }
@@ -503,18 +513,24 @@ function bookCard(b){
 function bindCards(root){
   root.querySelectorAll("[data-book]").forEach(el => el.onclick = () => openDetail(el.dataset.book));
 }
-const THEMES = ["Todos", "Cordel", "Marketing", "Desenvolvimento Pessoal"];
+const THEME_ORDER = ["Cordel", "Marketing", "Desenvolvimento Pessoal"];
+function availableThemes(){
+  // Only themes that actually have at least one visible book get a chip/row:
+  // an empty theme never appears on the home screen.
+  const cats = [];
+  visibleBooks().forEach(b => { const c = b.category || "Biblioteca"; if (!cats.includes(c)) cats.push(c); });
+  return ["Todos"].concat(THEME_ORDER.filter(c => cats.includes(c))).concat(cats.filter(c => !THEME_ORDER.includes(c)));
+}
 let currentTheme = LS.get("theme", "Todos");
-if (!THEMES.includes(currentTheme)) currentTheme = "Todos";
 function renderThemeChips(){
+  const THEMES = availableThemes();
+  if (!THEMES.includes(currentTheme)) currentTheme = "Todos";
   const slot = document.getElementById("themeChips");
   slot.innerHTML = THEMES.map(t => '<button class="themeChip' + (t === currentTheme ? " on" : "") + '" data-theme="' + esc(t) + '">' + esc(t) + '</button>').join("");
   slot.querySelectorAll("[data-theme]").forEach(el => el.onclick = () => { currentTheme = el.dataset.theme; LS.set("theme", currentTheme); renderHome(); });
 }
 function catRow(c, list){
   const inCat = list.filter(b => (b.category || "Biblioteca") === c);
-  if (c === "Marketing" && !inCat.length)
-    return '<h3 class="rowTitle">Marketing</h3><div class="card"><p class="small" style="font-size:14px">Novos títulos em breve — adicionados pelo administrador.</p></div>';
   if (!inCat.length) return "";
   return '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + inCat.map(bookCard).join("") + '</div>';
 }

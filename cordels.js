@@ -43,151 +43,151 @@ window.CORDELS = [
   "audioFile": "audio/boi-misterioso.mp3",
   "audioDuration": 3421.512,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 110.928
-     },
-     {
-        "title": "Parte 2",
-        "start": 110.928,
-        "duration": 121.92
-     },
-     {
-        "title": "Parte 3",
-        "start": 232.848,
-        "duration": 123.576
-     },
-     {
-        "title": "Parte 4",
-        "start": 356.424,
-        "duration": 122.52
-     },
-     {
-        "title": "Parte 5",
-        "start": 478.944,
-        "duration": 123.264
-     },
-     {
-        "title": "Parte 6",
-        "start": 602.208,
-        "duration": 120.912
-     },
-     {
-        "title": "Parte 7",
-        "start": 723.12,
-        "duration": 106.584
-     },
-     {
-        "title": "Parte 8",
-        "start": 829.704,
-        "duration": 108.576
-     },
-     {
-        "title": "Parte 9",
-        "start": 938.28,
-        "duration": 121.848
-     },
-     {
-        "title": "Parte 10",
-        "start": 1060.128,
-        "duration": 109.296
-     },
-     {
-        "title": "Parte 11",
-        "start": 1169.424,
-        "duration": 121.728
-     },
-     {
-        "title": "Parte 12",
-        "start": 1291.152,
-        "duration": 108.744
-     },
-     {
-        "title": "Parte 13",
-        "start": 1399.896,
-        "duration": 121.248
-     },
-     {
-        "title": "Parte 14",
-        "start": 1521.144,
-        "duration": 122.256
-     },
-     {
-        "title": "Parte 15",
-        "start": 1643.4,
-        "duration": 123.24
-     },
-     {
-        "title": "Parte 16",
-        "start": 1766.64,
-        "duration": 124.224
-     },
-     {
-        "title": "Parte 17",
-        "start": 1890.864,
-        "duration": 124.248
-     },
-     {
-        "title": "Parte 18",
-        "start": 2015.112,
-        "duration": 124.344
-     },
-     {
-        "title": "Parte 19",
-        "start": 2139.456,
-        "duration": 106.848
-     },
-     {
-        "title": "Parte 20",
-        "start": 2246.304,
-        "duration": 118.704
-     },
-     {
-        "title": "Parte 21",
-        "start": 2365.008,
-        "duration": 121.392
-     },
-     {
-        "title": "Parte 22",
-        "start": 2486.4,
-        "duration": 123.864
-     },
-     {
-        "title": "Parte 23",
-        "start": 2610.264,
-        "duration": 122.04
-     },
-     {
-        "title": "Parte 24",
-        "start": 2732.304,
-        "duration": 121.224
-     },
-     {
-        "title": "Parte 25",
-        "start": 2853.528,
-        "duration": 121.368
-     },
-     {
-        "title": "Parte 26",
-        "start": 2974.896,
-        "duration": 107.28
-     },
-     {
-        "title": "Parte 27",
-        "start": 3082.176,
-        "duration": 123.192
-     },
-     {
-        "title": "Parte 28",
-        "start": 3205.368,
-        "duration": 121.992
-     },
-     {
-        "title": "Parte 29",
-        "start": 3327.36,
-        "duration": 94.152
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 110.928
+   },
+   {
+    "title": "Parte 2",
+    "start": 110.928,
+    "duration": 121.92
+   },
+   {
+    "title": "Parte 3",
+    "start": 232.848,
+    "duration": 123.576
+   },
+   {
+    "title": "Parte 4",
+    "start": 356.424,
+    "duration": 122.52
+   },
+   {
+    "title": "Parte 5",
+    "start": 478.944,
+    "duration": 123.264
+   },
+   {
+    "title": "Parte 6",
+    "start": 602.208,
+    "duration": 120.912
+   },
+   {
+    "title": "Parte 7",
+    "start": 723.12,
+    "duration": 106.584
+   },
+   {
+    "title": "Parte 8",
+    "start": 829.704,
+    "duration": 108.576
+   },
+   {
+    "title": "Parte 9",
+    "start": 938.28,
+    "duration": 121.848
+   },
+   {
+    "title": "Parte 10",
+    "start": 1060.128,
+    "duration": 109.296
+   },
+   {
+    "title": "Parte 11",
+    "start": 1169.424,
+    "duration": 121.728
+   },
+   {
+    "title": "Parte 12",
+    "start": 1291.152,
+    "duration": 108.744
+   },
+   {
+    "title": "Parte 13",
+    "start": 1399.896,
+    "duration": 121.248
+   },
+   {
+    "title": "Parte 14",
+    "start": 1521.144,
+    "duration": 122.256
+   },
+   {
+    "title": "Parte 15",
+    "start": 1643.4,
+    "duration": 123.24
+   },
+   {
+    "title": "Parte 16",
+    "start": 1766.64,
+    "duration": 124.224
+   },
+   {
+    "title": "Parte 17",
+    "start": 1890.864,
+    "duration": 124.248
+   },
+   {
+    "title": "Parte 18",
+    "start": 2015.112,
+    "duration": 124.344
+   },
+   {
+    "title": "Parte 19",
+    "start": 2139.456,
+    "duration": 106.848
+   },
+   {
+    "title": "Parte 20",
+    "start": 2246.304,
+    "duration": 118.704
+   },
+   {
+    "title": "Parte 21",
+    "start": 2365.008,
+    "duration": 121.392
+   },
+   {
+    "title": "Parte 22",
+    "start": 2486.4,
+    "duration": 123.864
+   },
+   {
+    "title": "Parte 23",
+    "start": 2610.264,
+    "duration": 122.04
+   },
+   {
+    "title": "Parte 24",
+    "start": 2732.304,
+    "duration": 121.224
+   },
+   {
+    "title": "Parte 25",
+    "start": 2853.528,
+    "duration": 121.368
+   },
+   {
+    "title": "Parte 26",
+    "start": 2974.896,
+    "duration": 107.28
+   },
+   {
+    "title": "Parte 27",
+    "start": 3082.176,
+    "duration": 123.192
+   },
+   {
+    "title": "Parte 28",
+    "start": 3205.368,
+    "duration": 121.992
+   },
+   {
+    "title": "Parte 29",
+    "start": 3327.36,
+    "duration": 94.152
+   }
   ]
  },
  {
@@ -229,139 +229,127 @@ window.CORDELS = [
   "audioFile": "audio/cachorro-dos-mortos.mp3",
   "audioDuration": 2885.712,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 124.656
-     },
-     {
-        "title": "Parte 2",
-        "start": 124.656,
-        "duration": 122.856
-     },
-     {
-        "title": "Parte 3",
-        "start": 247.512,
-        "duration": 119.04
-     },
-     {
-        "title": "Parte 4",
-        "start": 366.552,
-        "duration": 124.584
-     },
-     {
-        "title": "Parte 5",
-        "start": 491.136,
-        "duration": 123.528
-     },
-     {
-        "title": "Parte 6",
-        "start": 614.664,
-        "duration": 122.904
-     },
-     {
-        "title": "Parte 7",
-        "start": 737.568,
-        "duration": 123.024
-     },
-     {
-        "title": "Parte 8",
-        "start": 860.592,
-        "duration": 122.952
-     },
-     {
-        "title": "Parte 9",
-        "start": 983.544,
-        "duration": 121.416
-     },
-     {
-        "title": "Parte 10",
-        "start": 1104.96,
-        "duration": 120.216
-     },
-     {
-        "title": "Parte 11",
-        "start": 1225.176,
-        "duration": 122.016
-     },
-     {
-        "title": "Parte 12",
-        "start": 1347.192,
-        "duration": 110.592
-     },
-     {
-        "title": "Parte 13",
-        "start": 1457.784,
-        "duration": 122.832
-     },
-     {
-        "title": "Parte 14",
-        "start": 1580.616,
-        "duration": 120.336
-     },
-     {
-        "title": "Parte 15",
-        "start": 1700.952,
-        "duration": 119.496
-     },
-     {
-        "title": "Parte 16",
-        "start": 1820.448,
-        "duration": 122.856
-     },
-     {
-        "title": "Parte 17",
-        "start": 1943.304,
-        "duration": 121.296
-     },
-     {
-        "title": "Parte 18",
-        "start": 2064.6,
-        "duration": 120.864
-     },
-     {
-        "title": "Parte 19",
-        "start": 2185.464,
-        "duration": 117.936
-     },
-     {
-        "title": "Parte 20",
-        "start": 2303.4,
-        "duration": 121.032
-     },
-     {
-        "title": "Parte 21",
-        "start": 2424.432,
-        "duration": 122.064
-     },
-     {
-        "title": "Parte 22",
-        "start": 2546.496,
-        "duration": 109.536
-     },
-     {
-        "title": "Parte 23",
-        "start": 2656.032,
-        "duration": 121.92
-     },
-     {
-        "title": "Parte 24",
-        "start": 2777.952,
-        "duration": 107.76
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 124.656
+   },
+   {
+    "title": "Parte 2",
+    "start": 124.656,
+    "duration": 122.856
+   },
+   {
+    "title": "Parte 3",
+    "start": 247.512,
+    "duration": 119.04
+   },
+   {
+    "title": "Parte 4",
+    "start": 366.552,
+    "duration": 124.584
+   },
+   {
+    "title": "Parte 5",
+    "start": 491.136,
+    "duration": 123.528
+   },
+   {
+    "title": "Parte 6",
+    "start": 614.664,
+    "duration": 122.904
+   },
+   {
+    "title": "Parte 7",
+    "start": 737.568,
+    "duration": 123.024
+   },
+   {
+    "title": "Parte 8",
+    "start": 860.592,
+    "duration": 122.952
+   },
+   {
+    "title": "Parte 9",
+    "start": 983.544,
+    "duration": 121.416
+   },
+   {
+    "title": "Parte 10",
+    "start": 1104.96,
+    "duration": 120.216
+   },
+   {
+    "title": "Parte 11",
+    "start": 1225.176,
+    "duration": 122.016
+   },
+   {
+    "title": "Parte 12",
+    "start": 1347.192,
+    "duration": 110.592
+   },
+   {
+    "title": "Parte 13",
+    "start": 1457.784,
+    "duration": 122.832
+   },
+   {
+    "title": "Parte 14",
+    "start": 1580.616,
+    "duration": 120.336
+   },
+   {
+    "title": "Parte 15",
+    "start": 1700.952,
+    "duration": 119.496
+   },
+   {
+    "title": "Parte 16",
+    "start": 1820.448,
+    "duration": 122.856
+   },
+   {
+    "title": "Parte 17",
+    "start": 1943.304,
+    "duration": 121.296
+   },
+   {
+    "title": "Parte 18",
+    "start": 2064.6,
+    "duration": 120.864
+   },
+   {
+    "title": "Parte 19",
+    "start": 2185.464,
+    "duration": 117.936
+   },
+   {
+    "title": "Parte 20",
+    "start": 2303.4,
+    "duration": 121.032
+   },
+   {
+    "title": "Parte 21",
+    "start": 2424.432,
+    "duration": 122.064
+   },
+   {
+    "title": "Parte 22",
+    "start": 2546.496,
+    "duration": 109.536
+   },
+   {
+    "title": "Parte 23",
+    "start": 2656.032,
+    "duration": 121.92
+   },
+   {
+    "title": "Parte 24",
+    "start": 2777.952,
+    "duration": 107.76
+   }
   ]
- },
- {
-  "id": "juvenal-e-o-dragao",
-  "title": "História de Juvenal e o Dragão",
-  "author": "Leandro Gomes de Barros",
-  "category": "Cordel",
-  "cover": "cover-juvenal-e-o-dragao.png",
-  "description": "Romance de cordel de Leandro Gomes de Barros em que o herói Juvenal enfrenta um dragão.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "",
-  "pages": [],
-  "emPreparacao": true
  },
  {
   "id": "batalha-de-oliveiros",
@@ -412,189 +400,177 @@ window.CORDELS = [
   "audioFile": "audio/batalha-de-oliveiros.mp3",
   "audioDuration": 3490.584,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 105.024
-     },
-     {
-        "title": "Parte 2",
-        "start": 105.024,
-        "duration": 104.376
-     },
-     {
-        "title": "Parte 3",
-        "start": 209.4,
-        "duration": 105.408
-     },
-     {
-        "title": "Parte 4",
-        "start": 314.808,
-        "duration": 102.768
-     },
-     {
-        "title": "Parte 5",
-        "start": 417.576,
-        "duration": 100.848
-     },
-     {
-        "title": "Parte 6",
-        "start": 518.424,
-        "duration": 101.256
-     },
-     {
-        "title": "Parte 7",
-        "start": 619.68,
-        "duration": 100.944
-     },
-     {
-        "title": "Parte 8",
-        "start": 720.624,
-        "duration": 102.144
-     },
-     {
-        "title": "Parte 9",
-        "start": 822.768,
-        "duration": 105.12
-     },
-     {
-        "title": "Parte 10",
-        "start": 927.888,
-        "duration": 103.416
-     },
-     {
-        "title": "Parte 11",
-        "start": 1031.304,
-        "duration": 108.024
-     },
-     {
-        "title": "Parte 12",
-        "start": 1139.328,
-        "duration": 105.648
-     },
-     {
-        "title": "Parte 13",
-        "start": 1244.976,
-        "duration": 105.696
-     },
-     {
-        "title": "Parte 14",
-        "start": 1350.672,
-        "duration": 104.304
-     },
-     {
-        "title": "Parte 15",
-        "start": 1454.976,
-        "duration": 104.064
-     },
-     {
-        "title": "Parte 16",
-        "start": 1559.04,
-        "duration": 101.208
-     },
-     {
-        "title": "Parte 17",
-        "start": 1660.248,
-        "duration": 102.504
-     },
-     {
-        "title": "Parte 18",
-        "start": 1762.752,
-        "duration": 100.656
-     },
-     {
-        "title": "Parte 19",
-        "start": 1863.408,
-        "duration": 100.44
-     },
-     {
-        "title": "Parte 20",
-        "start": 1963.848,
-        "duration": 103.08
-     },
-     {
-        "title": "Parte 21",
-        "start": 2066.928,
-        "duration": 102.984
-     },
-     {
-        "title": "Parte 22",
-        "start": 2169.912,
-        "duration": 105.072
-     },
-     {
-        "title": "Parte 23",
-        "start": 2274.984,
-        "duration": 103.344
-     },
-     {
-        "title": "Parte 24",
-        "start": 2378.328,
-        "duration": 104.376
-     },
-     {
-        "title": "Parte 25",
-        "start": 2482.704,
-        "duration": 104.088
-     },
-     {
-        "title": "Parte 26",
-        "start": 2586.792,
-        "duration": 104.712
-     },
-     {
-        "title": "Parte 27",
-        "start": 2691.504,
-        "duration": 101.784
-     },
-     {
-        "title": "Parte 28",
-        "start": 2793.288,
-        "duration": 102.936
-     },
-     {
-        "title": "Parte 29",
-        "start": 2896.224,
-        "duration": 102.504
-     },
-     {
-        "title": "Parte 30",
-        "start": 2998.728,
-        "duration": 102.048
-     },
-     {
-        "title": "Parte 31",
-        "start": 3100.776,
-        "duration": 103.8
-     },
-     {
-        "title": "Parte 32",
-        "start": 3204.576,
-        "duration": 102.96
-     },
-     {
-        "title": "Parte 33",
-        "start": 3307.536,
-        "duration": 105.192
-     },
-     {
-        "title": "Parte 34",
-        "start": 3412.728,
-        "duration": 77.856
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 105.024
+   },
+   {
+    "title": "Parte 2",
+    "start": 105.024,
+    "duration": 104.376
+   },
+   {
+    "title": "Parte 3",
+    "start": 209.4,
+    "duration": 105.408
+   },
+   {
+    "title": "Parte 4",
+    "start": 314.808,
+    "duration": 102.768
+   },
+   {
+    "title": "Parte 5",
+    "start": 417.576,
+    "duration": 100.848
+   },
+   {
+    "title": "Parte 6",
+    "start": 518.424,
+    "duration": 101.256
+   },
+   {
+    "title": "Parte 7",
+    "start": 619.68,
+    "duration": 100.944
+   },
+   {
+    "title": "Parte 8",
+    "start": 720.624,
+    "duration": 102.144
+   },
+   {
+    "title": "Parte 9",
+    "start": 822.768,
+    "duration": 105.12
+   },
+   {
+    "title": "Parte 10",
+    "start": 927.888,
+    "duration": 103.416
+   },
+   {
+    "title": "Parte 11",
+    "start": 1031.304,
+    "duration": 108.024
+   },
+   {
+    "title": "Parte 12",
+    "start": 1139.328,
+    "duration": 105.648
+   },
+   {
+    "title": "Parte 13",
+    "start": 1244.976,
+    "duration": 105.696
+   },
+   {
+    "title": "Parte 14",
+    "start": 1350.672,
+    "duration": 104.304
+   },
+   {
+    "title": "Parte 15",
+    "start": 1454.976,
+    "duration": 104.064
+   },
+   {
+    "title": "Parte 16",
+    "start": 1559.04,
+    "duration": 101.208
+   },
+   {
+    "title": "Parte 17",
+    "start": 1660.248,
+    "duration": 102.504
+   },
+   {
+    "title": "Parte 18",
+    "start": 1762.752,
+    "duration": 100.656
+   },
+   {
+    "title": "Parte 19",
+    "start": 1863.408,
+    "duration": 100.44
+   },
+   {
+    "title": "Parte 20",
+    "start": 1963.848,
+    "duration": 103.08
+   },
+   {
+    "title": "Parte 21",
+    "start": 2066.928,
+    "duration": 102.984
+   },
+   {
+    "title": "Parte 22",
+    "start": 2169.912,
+    "duration": 105.072
+   },
+   {
+    "title": "Parte 23",
+    "start": 2274.984,
+    "duration": 103.344
+   },
+   {
+    "title": "Parte 24",
+    "start": 2378.328,
+    "duration": 104.376
+   },
+   {
+    "title": "Parte 25",
+    "start": 2482.704,
+    "duration": 104.088
+   },
+   {
+    "title": "Parte 26",
+    "start": 2586.792,
+    "duration": 104.712
+   },
+   {
+    "title": "Parte 27",
+    "start": 2691.504,
+    "duration": 101.784
+   },
+   {
+    "title": "Parte 28",
+    "start": 2793.288,
+    "duration": 102.936
+   },
+   {
+    "title": "Parte 29",
+    "start": 2896.224,
+    "duration": 102.504
+   },
+   {
+    "title": "Parte 30",
+    "start": 2998.728,
+    "duration": 102.048
+   },
+   {
+    "title": "Parte 31",
+    "start": 3100.776,
+    "duration": 103.8
+   },
+   {
+    "title": "Parte 32",
+    "start": 3204.576,
+    "duration": 102.96
+   },
+   {
+    "title": "Parte 33",
+    "start": 3307.536,
+    "duration": 105.192
+   },
+   {
+    "title": "Parte 34",
+    "start": 3412.728,
+    "duration": 77.856
+   }
   ]
- },
- {
-  "id": "mulher-roubada",
-  "title": "A Mulher Roubada",
-  "author": "Leandro Gomes de Barros",
-  "category": "Cordel",
-  "cover": "cover-mulher-roubada.png",
-  "description": "Romance de cordel de Leandro Gomes de Barros sobre uma mulher roubada e a busca por ela.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "",
-  "pages": [],
-  "emPreparacao": true
  },
  {
   "id": "donzela-teodora",
@@ -630,101 +606,101 @@ window.CORDELS = [
   "audioFile": "audio/donzela-teodora.mp3",
   "audioDuration": 2196.24,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 118.944
-     },
-     {
-        "title": "Parte 2",
-        "start": 118.944,
-        "duration": 121.968
-     },
-     {
-        "title": "Parte 3",
-        "start": 240.912,
-        "duration": 122.976
-     },
-     {
-        "title": "Parte 4",
-        "start": 363.888,
-        "duration": 124.128
-     },
-     {
-        "title": "Parte 5",
-        "start": 488.016,
-        "duration": 126.336
-     },
-     {
-        "title": "Parte 6",
-        "start": 614.352,
-        "duration": 121.776
-     },
-     {
-        "title": "Parte 7",
-        "start": 736.128,
-        "duration": 123.336
-     },
-     {
-        "title": "Parte 8",
-        "start": 859.464,
-        "duration": 110.208
-     },
-     {
-        "title": "Parte 9",
-        "start": 969.672,
-        "duration": 110.928
-     },
-     {
-        "title": "Parte 10",
-        "start": 1080.6,
-        "duration": 113.352
-     },
-     {
-        "title": "Parte 11",
-        "start": 1193.952,
-        "duration": 123.984
-     },
-     {
-        "title": "Parte 12",
-        "start": 1317.936,
-        "duration": 123.12
-     },
-     {
-        "title": "Parte 13",
-        "start": 1441.056,
-        "duration": 110.928
-     },
-     {
-        "title": "Parte 14",
-        "start": 1551.984,
-        "duration": 121.488
-     },
-     {
-        "title": "Parte 15",
-        "start": 1673.472,
-        "duration": 123.528
-     },
-     {
-        "title": "Parte 16",
-        "start": 1797.0,
-        "duration": 124.128
-     },
-     {
-        "title": "Parte 17",
-        "start": 1921.128,
-        "duration": 123.288
-     },
-     {
-        "title": "Parte 18",
-        "start": 2044.416,
-        "duration": 121.488
-     },
-     {
-        "title": "Parte 19",
-        "start": 2165.904,
-        "duration": 30.336
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 118.944
+   },
+   {
+    "title": "Parte 2",
+    "start": 118.944,
+    "duration": 121.968
+   },
+   {
+    "title": "Parte 3",
+    "start": 240.912,
+    "duration": 122.976
+   },
+   {
+    "title": "Parte 4",
+    "start": 363.888,
+    "duration": 124.128
+   },
+   {
+    "title": "Parte 5",
+    "start": 488.016,
+    "duration": 126.336
+   },
+   {
+    "title": "Parte 6",
+    "start": 614.352,
+    "duration": 121.776
+   },
+   {
+    "title": "Parte 7",
+    "start": 736.128,
+    "duration": 123.336
+   },
+   {
+    "title": "Parte 8",
+    "start": 859.464,
+    "duration": 110.208
+   },
+   {
+    "title": "Parte 9",
+    "start": 969.672,
+    "duration": 110.928
+   },
+   {
+    "title": "Parte 10",
+    "start": 1080.6,
+    "duration": 113.352
+   },
+   {
+    "title": "Parte 11",
+    "start": 1193.952,
+    "duration": 123.984
+   },
+   {
+    "title": "Parte 12",
+    "start": 1317.936,
+    "duration": 123.12
+   },
+   {
+    "title": "Parte 13",
+    "start": 1441.056,
+    "duration": 110.928
+   },
+   {
+    "title": "Parte 14",
+    "start": 1551.984,
+    "duration": 121.488
+   },
+   {
+    "title": "Parte 15",
+    "start": 1673.472,
+    "duration": 123.528
+   },
+   {
+    "title": "Parte 16",
+    "start": 1797,
+    "duration": 124.128
+   },
+   {
+    "title": "Parte 17",
+    "start": 1921.128,
+    "duration": 123.288
+   },
+   {
+    "title": "Parte 18",
+    "start": 2044.416,
+    "duration": 121.488
+   },
+   {
+    "title": "Parte 19",
+    "start": 2165.904,
+    "duration": 30.336
+   }
   ]
  },
  {
@@ -747,31 +723,31 @@ window.CORDELS = [
   "audioFile": "audio/seca-do-ceara.mp3",
   "audioDuration": 476.952,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 107.808
-     },
-     {
-        "title": "Parte 2",
-        "start": 107.808,
-        "duration": 105.648
-     },
-     {
-        "title": "Parte 3",
-        "start": 213.456,
-        "duration": 103.488
-     },
-     {
-        "title": "Parte 4",
-        "start": 316.944,
-        "duration": 108.192
-     },
-     {
-        "title": "Parte 5",
-        "start": 425.136,
-        "duration": 51.816
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 107.808
+   },
+   {
+    "title": "Parte 2",
+    "start": 107.808,
+    "duration": 105.648
+   },
+   {
+    "title": "Parte 3",
+    "start": 213.456,
+    "duration": 103.488
+   },
+   {
+    "title": "Parte 4",
+    "start": 316.944,
+    "duration": 108.192
+   },
+   {
+    "title": "Parte 5",
+    "start": 425.136,
+    "duration": 51.816
+   }
   ]
  },
  {
@@ -809,131 +785,107 @@ window.CORDELS = [
   "audioFile": "audio/princesa-da-pedra-fina.mp3",
   "audioDuration": 2369.88,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 123.696
-     },
-     {
-        "title": "Parte 2",
-        "start": 123.696,
-        "duration": 110.184
-     },
-     {
-        "title": "Parte 3",
-        "start": 233.88,
-        "duration": 122.064
-     },
-     {
-        "title": "Parte 4",
-        "start": 355.944,
-        "duration": 120.552
-     },
-     {
-        "title": "Parte 5",
-        "start": 476.496,
-        "duration": 106.08
-     },
-     {
-        "title": "Parte 6",
-        "start": 582.576,
-        "duration": 120.84
-     },
-     {
-        "title": "Parte 7",
-        "start": 703.416,
-        "duration": 122.544
-     },
-     {
-        "title": "Parte 8",
-        "start": 825.96,
-        "duration": 106.56
-     },
-     {
-        "title": "Parte 9",
-        "start": 932.52,
-        "duration": 118.656
-     },
-     {
-        "title": "Parte 10",
-        "start": 1051.176,
-        "duration": 121.128
-     },
-     {
-        "title": "Parte 11",
-        "start": 1172.304,
-        "duration": 124.464
-     },
-     {
-        "title": "Parte 12",
-        "start": 1296.768,
-        "duration": 123.84
-     },
-     {
-        "title": "Parte 13",
-        "start": 1420.608,
-        "duration": 122.016
-     },
-     {
-        "title": "Parte 14",
-        "start": 1542.624,
-        "duration": 121.8
-     },
-     {
-        "title": "Parte 15",
-        "start": 1664.424,
-        "duration": 121.176
-     },
-     {
-        "title": "Parte 16",
-        "start": 1785.6,
-        "duration": 122.16
-     },
-     {
-        "title": "Parte 17",
-        "start": 1907.76,
-        "duration": 120.144
-     },
-     {
-        "title": "Parte 18",
-        "start": 2027.904,
-        "duration": 123.072
-     },
-     {
-        "title": "Parte 19",
-        "start": 2150.976,
-        "duration": 110.52
-     },
-     {
-        "title": "Parte 20",
-        "start": 2261.496,
-        "duration": 108.384
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 123.696
+   },
+   {
+    "title": "Parte 2",
+    "start": 123.696,
+    "duration": 110.184
+   },
+   {
+    "title": "Parte 3",
+    "start": 233.88,
+    "duration": 122.064
+   },
+   {
+    "title": "Parte 4",
+    "start": 355.944,
+    "duration": 120.552
+   },
+   {
+    "title": "Parte 5",
+    "start": 476.496,
+    "duration": 106.08
+   },
+   {
+    "title": "Parte 6",
+    "start": 582.576,
+    "duration": 120.84
+   },
+   {
+    "title": "Parte 7",
+    "start": 703.416,
+    "duration": 122.544
+   },
+   {
+    "title": "Parte 8",
+    "start": 825.96,
+    "duration": 106.56
+   },
+   {
+    "title": "Parte 9",
+    "start": 932.52,
+    "duration": 118.656
+   },
+   {
+    "title": "Parte 10",
+    "start": 1051.176,
+    "duration": 121.128
+   },
+   {
+    "title": "Parte 11",
+    "start": 1172.304,
+    "duration": 124.464
+   },
+   {
+    "title": "Parte 12",
+    "start": 1296.768,
+    "duration": 123.84
+   },
+   {
+    "title": "Parte 13",
+    "start": 1420.608,
+    "duration": 122.016
+   },
+   {
+    "title": "Parte 14",
+    "start": 1542.624,
+    "duration": 121.8
+   },
+   {
+    "title": "Parte 15",
+    "start": 1664.424,
+    "duration": 121.176
+   },
+   {
+    "title": "Parte 16",
+    "start": 1785.6,
+    "duration": 122.16
+   },
+   {
+    "title": "Parte 17",
+    "start": 1907.76,
+    "duration": 120.144
+   },
+   {
+    "title": "Parte 18",
+    "start": 2027.904,
+    "duration": 123.072
+   },
+   {
+    "title": "Parte 19",
+    "start": 2150.976,
+    "duration": 110.52
+   },
+   {
+    "title": "Parte 20",
+    "start": 2261.496,
+    "duration": 108.384
+   }
   ]
- },
- {
-  "id": "sofrimentos-de-alzira",
-  "title": "Os Sofrimentos de Alzira",
-  "author": "Leandro Gomes de Barros",
-  "category": "Cordel",
-  "cover": "cover-sofrimentos-de-alzira.png",
-  "description": "Romance de cordel de Leandro Gomes de Barros sobre os sofrimentos de Alzira.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "",
-  "pages": [],
-  "emPreparacao": true
- },
- {
-  "id": "viagem-ao-ceu",
-  "title": "Uma Viagem ao Céu",
-  "author": "Leandro Gomes de Barros",
-  "category": "Cordel",
-  "cover": "cover-viagem-ao-ceu.png",
-  "description": "Folheto de Leandro Gomes de Barros que narra, em versos, uma viagem ao céu.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "",
-  "pages": [],
-  "emPreparacao": true
  },
  {
   "id": "antonio-silvino-leandro",
@@ -960,56 +912,56 @@ window.CORDELS = [
   "audioFile": "audio/antonio-silvino-leandro.mp3",
   "audioDuration": 1050.144,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 108.264
-     },
-     {
-        "title": "Parte 2",
-        "start": 108.264,
-        "duration": 108.6
-     },
-     {
-        "title": "Parte 3",
-        "start": 216.864,
-        "duration": 108.624
-     },
-     {
-        "title": "Parte 4",
-        "start": 325.488,
-        "duration": 109.152
-     },
-     {
-        "title": "Parte 5",
-        "start": 434.64,
-        "duration": 109.464
-     },
-     {
-        "title": "Parte 6",
-        "start": 544.104,
-        "duration": 106.032
-     },
-     {
-        "title": "Parte 7",
-        "start": 650.136,
-        "duration": 121.104
-     },
-     {
-        "title": "Parte 8",
-        "start": 771.24,
-        "duration": 108.984
-     },
-     {
-        "title": "Parte 9",
-        "start": 880.224,
-        "duration": 108.096
-     },
-     {
-        "title": "Parte 10",
-        "start": 988.32,
-        "duration": 61.824
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 108.264
+   },
+   {
+    "title": "Parte 2",
+    "start": 108.264,
+    "duration": 108.6
+   },
+   {
+    "title": "Parte 3",
+    "start": 216.864,
+    "duration": 108.624
+   },
+   {
+    "title": "Parte 4",
+    "start": 325.488,
+    "duration": 109.152
+   },
+   {
+    "title": "Parte 5",
+    "start": 434.64,
+    "duration": 109.464
+   },
+   {
+    "title": "Parte 6",
+    "start": 544.104,
+    "duration": 106.032
+   },
+   {
+    "title": "Parte 7",
+    "start": 650.136,
+    "duration": 121.104
+   },
+   {
+    "title": "Parte 8",
+    "start": 771.24,
+    "duration": 108.984
+   },
+   {
+    "title": "Parte 9",
+    "start": 880.224,
+    "duration": 108.096
+   },
+   {
+    "title": "Parte 10",
+    "start": 988.32,
+    "duration": 61.824
+   }
   ]
  },
  {
@@ -1038,122 +990,62 @@ window.CORDELS = [
   "audioFile": "audio/cavalo-que-defecava-dinheiro.mp3",
   "audioDuration": 1166.832,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 121.992
-     },
-     {
-        "title": "Parte 2",
-        "start": 121.992,
-        "duration": 109.056
-     },
-     {
-        "title": "Parte 3",
-        "start": 231.048,
-        "duration": 109.512
-     },
-     {
-        "title": "Parte 4",
-        "start": 340.56,
-        "duration": 104.952
-     },
-     {
-        "title": "Parte 5",
-        "start": 445.512,
-        "duration": 124.008
-     },
-     {
-        "title": "Parte 6",
-        "start": 569.52,
-        "duration": 120.552
-     },
-     {
-        "title": "Parte 7",
-        "start": 690.072,
-        "duration": 107.616
-     },
-     {
-        "title": "Parte 8",
-        "start": 797.688,
-        "duration": 108.888
-     },
-     {
-        "title": "Parte 9",
-        "start": 906.576,
-        "duration": 121.752
-     },
-     {
-        "title": "Parte 10",
-        "start": 1028.328,
-        "duration": 108.096
-     },
-     {
-        "title": "Parte 11",
-        "start": 1136.424,
-        "duration": 30.408
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 121.992
+   },
+   {
+    "title": "Parte 2",
+    "start": 121.992,
+    "duration": 109.056
+   },
+   {
+    "title": "Parte 3",
+    "start": 231.048,
+    "duration": 109.512
+   },
+   {
+    "title": "Parte 4",
+    "start": 340.56,
+    "duration": 104.952
+   },
+   {
+    "title": "Parte 5",
+    "start": 445.512,
+    "duration": 124.008
+   },
+   {
+    "title": "Parte 6",
+    "start": 569.52,
+    "duration": 120.552
+   },
+   {
+    "title": "Parte 7",
+    "start": 690.072,
+    "duration": 107.616
+   },
+   {
+    "title": "Parte 8",
+    "start": 797.688,
+    "duration": 108.888
+   },
+   {
+    "title": "Parte 9",
+    "start": 906.576,
+    "duration": 121.752
+   },
+   {
+    "title": "Parte 10",
+    "start": 1028.328,
+    "duration": 108.096
+   },
+   {
+    "title": "Parte 11",
+    "start": 1136.424,
+    "duration": 30.408
+   }
   ]
- },
- {
-  "id": "pavao-misterioso",
-  "title": "Romance do Pavão Misterioso",
-  "author": "João Melquíades Ferreira da Silva",
-  "category": "Cordel",
-  "cover": "cover-pavao-misterioso.png",
-  "description": "O romance de cordel mais famoso do Brasil: o pavão misterioso que voa levando o rapaz Evangelista, por João Melquíades Ferreira da Silva.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "https://drive.google.com/uc?id=14PHAXdGMYBSbCQpxeiWSWmCnH-v7d4k9&export=download",
-  "pages": [],
-  "emPreparacao": true
- },
- {
-  "id": "ze-garcia",
-  "title": "História do Valente Sertanejo Zé Garcia",
-  "author": "João Melquíades Ferreira da Silva",
-  "category": "Cordel",
-  "cover": "cover-ze-garcia.png",
-  "description": "Romance de cordel de João Melquíades Ferreira da Silva sobre o valente sertanejo Zé Garcia.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "https://drive.google.com/uc?id=1eO3c_w_YQdSqP38eFj0OuhNs5c_cGY5o&export=download",
-  "pages": [],
-  "emPreparacao": true
- },
- {
-  "id": "quatro-orfas-de-portugal",
-  "title": "As Quatro Órfãs de Portugal",
-  "author": "João Melquíades Ferreira da Silva",
-  "category": "Cordel",
-  "cover": "cover-quatro-orfas-de-portugal.png",
-  "description": "Romance de cordel de João Melquíades Ferreira da Silva sobre quatro órfãs de Portugal.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "https://drive.google.com/uc?id=1K95_hrq01utNWdBON8YhCnA-BQtxx4tL&export=download",
-  "pages": [],
-  "emPreparacao": true
- },
- {
-  "id": "antonio-silvino-chagas-batista",
-  "title": "Antônio Silvino: Vida, Crimes e Julgamento",
-  "author": "Francisco das Chagas Batista",
-  "category": "Cordel",
-  "cover": "cover-antonio-silvino-chagas-batista.png",
-  "description": "Folheto de Francisco das Chagas Batista sobre a vida, os crimes e o julgamento do cangaceiro Antônio Silvino.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "https://drive.google.com/uc?id=19uFIhjssL5vYEiEM56Bapw8rhNQrJALy&export=download",
-  "pages": [],
-  "emPreparacao": true
- },
- {
-  "id": "zezinho-e-mariquinha",
-  "title": "História de Zezinho e Mariquinha",
-  "author": "Silvino Pirauá de Lima",
-  "category": "Cordel",
-  "cover": "cover-zezinho-e-mariquinha.png",
-  "description": "Romance de cordel de Silvino Pirauá de Lima sobre Zezinho e Mariquinha, um dos mais antigos do gênero.",
-  "source": "Domínio público — Portal Domínio Público / Casa de Rui Barbosa",
-  "sourceUrl": "https://drive.google.com/uc?id=1wNxm4pT0TrNBPQo_i1IIhwDqFakku6qv&export=download",
-  "pages": [],
-  "emPreparacao": true
  },
  {
   "id": "a-vida-de-pedro-cem",
@@ -1181,61 +1073,61 @@ window.CORDELS = [
   "audioFile": "audio/a-vida-de-pedro-cem.mp3",
   "audioDuration": 1244.112,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 124.536
-     },
-     {
-        "title": "Parte 2",
-        "start": 124.536,
-        "duration": 126.624
-     },
-     {
-        "title": "Parte 3",
-        "start": 251.16,
-        "duration": 108.6
-     },
-     {
-        "title": "Parte 4",
-        "start": 359.76,
-        "duration": 109.44
-     },
-     {
-        "title": "Parte 5",
-        "start": 469.2,
-        "duration": 108.408
-     },
-     {
-        "title": "Parte 6",
-        "start": 577.608,
-        "duration": 115.632
-     },
-     {
-        "title": "Parte 7",
-        "start": 693.24,
-        "duration": 110.904
-     },
-     {
-        "title": "Parte 8",
-        "start": 804.144,
-        "duration": 110.736
-     },
-     {
-        "title": "Parte 9",
-        "start": 914.88,
-        "duration": 109.128
-     },
-     {
-        "title": "Parte 10",
-        "start": 1024.008,
-        "duration": 111.72
-     },
-     {
-        "title": "Parte 11",
-        "start": 1135.728,
-        "duration": 108.384
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 124.536
+   },
+   {
+    "title": "Parte 2",
+    "start": 124.536,
+    "duration": 126.624
+   },
+   {
+    "title": "Parte 3",
+    "start": 251.16,
+    "duration": 108.6
+   },
+   {
+    "title": "Parte 4",
+    "start": 359.76,
+    "duration": 109.44
+   },
+   {
+    "title": "Parte 5",
+    "start": 469.2,
+    "duration": 108.408
+   },
+   {
+    "title": "Parte 6",
+    "start": 577.608,
+    "duration": 115.632
+   },
+   {
+    "title": "Parte 7",
+    "start": 693.24,
+    "duration": 110.904
+   },
+   {
+    "title": "Parte 8",
+    "start": 804.144,
+    "duration": 110.736
+   },
+   {
+    "title": "Parte 9",
+    "start": 914.88,
+    "duration": 109.128
+   },
+   {
+    "title": "Parte 10",
+    "start": 1024.008,
+    "duration": 111.72
+   },
+   {
+    "title": "Parte 11",
+    "start": 1135.728,
+    "duration": 108.384
+   }
   ]
  },
  {
@@ -1262,51 +1154,51 @@ window.CORDELS = [
   "audioFile": "audio/peleja-de-leandro-com-uma-velha-de-sergipe.mp3",
   "audioDuration": 973.272,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 107.64
-     },
-     {
-        "title": "Parte 2",
-        "start": 107.64,
-        "duration": 109.56
-     },
-     {
-        "title": "Parte 3",
-        "start": 217.2,
-        "duration": 109.608
-     },
-     {
-        "title": "Parte 4",
-        "start": 326.808,
-        "duration": 123.12
-     },
-     {
-        "title": "Parte 5",
-        "start": 449.928,
-        "duration": 123.192
-     },
-     {
-        "title": "Parte 6",
-        "start": 573.12,
-        "duration": 105.288
-     },
-     {
-        "title": "Parte 7",
-        "start": 678.408,
-        "duration": 111.288
-     },
-     {
-        "title": "Parte 8",
-        "start": 789.696,
-        "duration": 121.32
-     },
-     {
-        "title": "Parte 9",
-        "start": 911.016,
-        "duration": 62.256
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 107.64
+   },
+   {
+    "title": "Parte 2",
+    "start": 107.64,
+    "duration": 109.56
+   },
+   {
+    "title": "Parte 3",
+    "start": 217.2,
+    "duration": 109.608
+   },
+   {
+    "title": "Parte 4",
+    "start": 326.808,
+    "duration": 123.12
+   },
+   {
+    "title": "Parte 5",
+    "start": 449.928,
+    "duration": 123.192
+   },
+   {
+    "title": "Parte 6",
+    "start": 573.12,
+    "duration": 105.288
+   },
+   {
+    "title": "Parte 7",
+    "start": 678.408,
+    "duration": 111.288
+   },
+   {
+    "title": "Parte 8",
+    "start": 789.696,
+    "duration": 121.32
+   },
+   {
+    "title": "Parte 9",
+    "start": 911.016,
+    "duration": 62.256
+   }
   ]
  },
  {
@@ -1328,26 +1220,26 @@ window.CORDELS = [
   "audioFile": "audio/as-proezas-de-um-namorado-mofino.mp3",
   "audioDuration": 407.568,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 121.608
-     },
-     {
-        "title": "Parte 2",
-        "start": 121.608,
-        "duration": 111.504
-     },
-     {
-        "title": "Parte 3",
-        "start": 233.112,
-        "duration": 113.184
-     },
-     {
-        "title": "Parte 4",
-        "start": 346.296,
-        "duration": 61.272
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 121.608
+   },
+   {
+    "title": "Parte 2",
+    "start": 121.608,
+    "duration": 111.504
+   },
+   {
+    "title": "Parte 3",
+    "start": 233.112,
+    "duration": 113.184
+   },
+   {
+    "title": "Parte 4",
+    "start": 346.296,
+    "duration": 61.272
+   }
   ]
  },
  {
@@ -1370,31 +1262,31 @@ window.CORDELS = [
   "audioFile": "audio/o-imposto-de-honra.mp3",
   "audioDuration": 500.04,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 107.688
-     },
-     {
-        "title": "Parte 2",
-        "start": 107.688,
-        "duration": 109.896
-     },
-     {
-        "title": "Parte 3",
-        "start": 217.584,
-        "duration": 111.768
-     },
-     {
-        "title": "Parte 4",
-        "start": 329.352,
-        "duration": 109.728
-     },
-     {
-        "title": "Parte 5",
-        "start": 439.08,
-        "duration": 60.96
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 107.688
+   },
+   {
+    "title": "Parte 2",
+    "start": 107.688,
+    "duration": 109.896
+   },
+   {
+    "title": "Parte 3",
+    "start": 217.584,
+    "duration": 111.768
+   },
+   {
+    "title": "Parte 4",
+    "start": 329.352,
+    "duration": 109.728
+   },
+   {
+    "title": "Parte 5",
+    "start": 439.08,
+    "duration": 60.96
+   }
   ]
  },
  {
@@ -1413,11 +1305,11 @@ window.CORDELS = [
   "audioFile": "audio/a-ave-maria-da-eleicao.mp3",
   "audioDuration": 77.352,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 77.352
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 77.352
+   }
   ]
  },
  {
@@ -1445,56 +1337,56 @@ window.CORDELS = [
   "audioFile": "audio/o-homem-que-subiu-em-aeroplano-ate-a-lua.mp3",
   "audioDuration": 1073.4,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 108.312
-     },
-     {
-        "title": "Parte 2",
-        "start": 108.312,
-        "duration": 124.32
-     },
-     {
-        "title": "Parte 3",
-        "start": 232.632,
-        "duration": 124.944
-     },
-     {
-        "title": "Parte 4",
-        "start": 357.576,
-        "duration": 124.08
-     },
-     {
-        "title": "Parte 5",
-        "start": 481.656,
-        "duration": 125.232
-     },
-     {
-        "title": "Parte 6",
-        "start": 606.888,
-        "duration": 124.248
-     },
-     {
-        "title": "Parte 7",
-        "start": 731.136,
-        "duration": 107.232
-     },
-     {
-        "title": "Parte 8",
-        "start": 838.368,
-        "duration": 108.816
-     },
-     {
-        "title": "Parte 9",
-        "start": 947.184,
-        "duration": 108.984
-     },
-     {
-        "title": "Parte 10",
-        "start": 1056.168,
-        "duration": 17.232
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 108.312
+   },
+   {
+    "title": "Parte 2",
+    "start": 108.312,
+    "duration": 124.32
+   },
+   {
+    "title": "Parte 3",
+    "start": 232.632,
+    "duration": 124.944
+   },
+   {
+    "title": "Parte 4",
+    "start": 357.576,
+    "duration": 124.08
+   },
+   {
+    "title": "Parte 5",
+    "start": 481.656,
+    "duration": 125.232
+   },
+   {
+    "title": "Parte 6",
+    "start": 606.888,
+    "duration": 124.248
+   },
+   {
+    "title": "Parte 7",
+    "start": 731.136,
+    "duration": 107.232
+   },
+   {
+    "title": "Parte 8",
+    "start": 838.368,
+    "duration": 108.816
+   },
+   {
+    "title": "Parte 9",
+    "start": 947.184,
+    "duration": 108.984
+   },
+   {
+    "title": "Parte 10",
+    "start": 1056.168,
+    "duration": 17.232
+   }
   ]
  },
  {
@@ -1515,21 +1407,21 @@ window.CORDELS = [
   "audioFile": "audio/e-tudo-vem-a-ser-nada.mp3",
   "audioDuration": 319.392,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 134.184
-     },
-     {
-        "title": "Parte 2",
-        "start": 134.184,
-        "duration": 132.384
-     },
-     {
-        "title": "Parte 3",
-        "start": 266.568,
-        "duration": 52.824
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 134.184
+   },
+   {
+    "title": "Parte 2",
+    "start": 134.184,
+    "duration": 132.384
+   },
+   {
+    "title": "Parte 3",
+    "start": 266.568,
+    "duration": 52.824
+   }
   ]
  },
  {
@@ -1555,46 +1447,46 @@ window.CORDELS = [
   "audioFile": "audio/historia-de-crispim-e-raimundo.mp3",
   "audioDuration": 828.336,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 107.184
-     },
-     {
-        "title": "Parte 2",
-        "start": 107.184,
-        "duration": 108.504
-     },
-     {
-        "title": "Parte 3",
-        "start": 215.688,
-        "duration": 107.592
-     },
-     {
-        "title": "Parte 4",
-        "start": 323.28,
-        "duration": 122.016
-     },
-     {
-        "title": "Parte 5",
-        "start": 445.296,
-        "duration": 122.088
-     },
-     {
-        "title": "Parte 6",
-        "start": 567.384,
-        "duration": 121.872
-     },
-     {
-        "title": "Parte 7",
-        "start": 689.256,
-        "duration": 123.336
-     },
-     {
-        "title": "Parte 8",
-        "start": 812.592,
-        "duration": 15.744
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 107.184
+   },
+   {
+    "title": "Parte 2",
+    "start": 107.184,
+    "duration": 108.504
+   },
+   {
+    "title": "Parte 3",
+    "start": 215.688,
+    "duration": 107.592
+   },
+   {
+    "title": "Parte 4",
+    "start": 323.28,
+    "duration": 122.016
+   },
+   {
+    "title": "Parte 5",
+    "start": 445.296,
+    "duration": 122.088
+   },
+   {
+    "title": "Parte 6",
+    "start": 567.384,
+    "duration": 121.872
+   },
+   {
+    "title": "Parte 7",
+    "start": 689.256,
+    "duration": 123.336
+   },
+   {
+    "title": "Parte 8",
+    "start": 812.592,
+    "duration": 15.744
+   }
   ]
  },
  {
@@ -1614,16 +1506,16 @@ window.CORDELS = [
   "audioFile": "audio/necrologio-de-francisco-romano.mp3",
   "audioDuration": 218.448,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 124.2
-     },
-     {
-        "title": "Parte 2",
-        "start": 124.2,
-        "duration": 94.248
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 124.2
+   },
+   {
+    "title": "Parte 2",
+    "start": 124.2,
+    "duration": 94.248
+   }
   ]
  },
  {
@@ -1648,41 +1540,41 @@ window.CORDELS = [
   "audioFile": "audio/peleja-da-alma.mp3",
   "audioDuration": 769.176,
   "audioChapters": [
-     {
-        "title": "Parte 1",
-        "start": 0.0,
-        "duration": 118.176
-     },
-     {
-        "title": "Parte 2",
-        "start": 118.176,
-        "duration": 118.2
-     },
-     {
-        "title": "Parte 3",
-        "start": 236.376,
-        "duration": 121.104
-     },
-     {
-        "title": "Parte 4",
-        "start": 357.48,
-        "duration": 115.128
-     },
-     {
-        "title": "Parte 5",
-        "start": 472.608,
-        "duration": 117.432
-     },
-     {
-        "title": "Parte 6",
-        "start": 590.04,
-        "duration": 115.848
-     },
-     {
-        "title": "Parte 7",
-        "start": 705.888,
-        "duration": 63.288
-     }
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 118.176
+   },
+   {
+    "title": "Parte 2",
+    "start": 118.176,
+    "duration": 118.2
+   },
+   {
+    "title": "Parte 3",
+    "start": 236.376,
+    "duration": 121.104
+   },
+   {
+    "title": "Parte 4",
+    "start": 357.48,
+    "duration": 115.128
+   },
+   {
+    "title": "Parte 5",
+    "start": 472.608,
+    "duration": 117.432
+   },
+   {
+    "title": "Parte 6",
+    "start": 590.04,
+    "duration": 115.848
+   },
+   {
+    "title": "Parte 7",
+    "start": 705.888,
+    "duration": 63.288
+   }
   ]
  }
 ];
