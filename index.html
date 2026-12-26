@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Audiobooks</title>
-<meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
+<title>ZEUS</title>
+<meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.10">
+<meta name="build" content="20261218.11">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Audiobooks">
+<meta property="og:title" content="ZEUS">
 <meta property="og:description" content="Sua biblioteca de audiobooks e ebooks.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="og-image.png">
 <style>
-:root{--bg:#0d0a0f;--panel:#17121c;--panel2:#1f1828;--wine:#6d1220;--wine2:#8f1d2e;--gold:#c9a24b;--gold2:#e6c87a;--text:#f4efe8;--muted:#b8ad9d;--line:#2c2335;--radius:16px}
+:root{--bg:#0d0a0f;--panel:#17121c;--panel2:#1f1828;--wine:#6d1220;--wine2:#8f1d2e;--gold:#c9a24b;--gold2:#e6c87a;--text:#f4efe8;--muted:#b8ad9d;--line:#2c2335;--radius:16px;--serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,"Times New Roman",serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 button,input,textarea,select{font:inherit;color:inherit}
@@ -23,12 +23,15 @@ button{cursor:pointer;border:none;background:none}
 a{color:var(--gold2)}
 .hidden{display:none!important}
 .wrap{max-width:560px;margin:0 auto;padding:0 16px 110px}
-h1,h2,h3{font-weight:700;letter-spacing:.2px}
+h1,h2,h3{font-weight:700;letter-spacing:.2px;font-family:var(--serif)}
 .small{font-size:12px;color:var(--muted);line-height:1.5}
-.btn{display:block;width:100%;padding:14px 18px;border-radius:12px;background:var(--wine);color:#fff;font-weight:700;text-align:center;font-size:16px}
-.btn:active{background:var(--wine2)}
-.btn.gold{background:var(--gold);color:#171106}
-.btn.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+.btn{display:block;width:100%;padding:14px 18px;border-radius:12px;background:linear-gradient(160deg,#fdfbf6 0%,#efe9dc 34%,#d9d2c2 58%,#f4efe3 82%,#e3dcc9 100%);color:#2a2013;font-weight:700;text-align:center;font-size:16px;border:1px solid var(--gold);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -3px 7px rgba(90,74,40,.28),0 8px 18px rgba(0,0,0,.45);text-shadow:0 1px 0 rgba(255,255,255,.55);position:relative;overflow:hidden}
+.btn:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 42%,rgba(120,105,70,.10) 46%,transparent 50%),linear-gradient(72deg,transparent 58%,rgba(120,105,70,.08) 63%,transparent 68%);pointer-events:none}
+.btn:active{filter:brightness(.93)}
+.btn.gold{background:linear-gradient(160deg,#efdb9a 0%,var(--gold) 45%,#a37f33 78%,#c9a24b 100%);color:#241a05;border-color:var(--gold2);box-shadow:inset 0 1px 0 rgba(255,246,214,.85),inset 0 -3px 7px rgba(84,60,8,.35),0 8px 18px rgba(0,0,0,.45);text-shadow:0 1px 0 rgba(255,240,200,.5)}
+.btn.gold:before{background:linear-gradient(115deg,transparent 42%,rgba(255,252,235,.28) 48%,transparent 54%)}
+.btn.ghost{background:linear-gradient(165deg,#2b2432,#17121c 55%,#221a2a);color:var(--text);border:1px solid #4a3d2c;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -3px 7px rgba(0,0,0,.5),0 6px 14px rgba(0,0,0,.4);text-shadow:none}
+.btn.ghost:before{background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.05) 48%,transparent 54%)}
 .btn.sm{width:auto;display:inline-block;padding:9px 14px;font-size:14px;border-radius:10px}
 .field{margin:12px 0}
 .field label{display:block;font-size:12px;font-weight:700;letter-spacing:.8px;color:var(--muted);margin-bottom:6px;text-transform:uppercase}
@@ -37,8 +40,10 @@ h1,h2,h3{font-weight:700;letter-spacing:.2px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
 /* LOGIN */
 #view-login{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:28px 20px;max-width:480px;margin:0 auto}
-.logoMark{width:76px;height:76px;border-radius:20px;background:linear-gradient(145deg,var(--wine),#3d0a13);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
-.logoMark svg{width:44px;height:44px}
+.logoMark{width:124px;height:124px;border-radius:28px;background:#060508;border:1px solid var(--gold);margin-bottom:16px;overflow:hidden;box-shadow:0 22px 40px rgba(0,0,0,.65),0 4px 10px rgba(0,0,0,.5),inset 0 0 0 4px #060508,inset 0 0 0 5px rgba(201,162,75,.45);position:relative}
+.logoMark img{width:100%;height:100%;object-fit:cover;display:block;filter:drop-shadow(0 6px 10px rgba(0,0,0,.55))}
+.loginBrand{font-family:var(--serif);font-size:31px;font-weight:700;letter-spacing:9px;color:var(--gold2);text-indent:9px;line-height:1}
+.greekRule{height:12px;width:172px;margin:10px 0 20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M1 11H27M5 11V3h15v6h-9V6' fill='none' stroke='%23c9a24b' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x left center/auto 12px;opacity:.75}
 #view-login h1{font-size:34px;line-height:1.15}
 #view-login h1 span{color:var(--gold)}
 .tagline{color:var(--muted);margin:10px 0 26px;font-size:16px;line-height:1.5}
@@ -53,7 +58,8 @@ h1,h2,h3{font-weight:700;letter-spacing:.2px}
 /* HEADER */
 header.app{position:sticky;top:0;z-index:20;background:rgba(13,10,15,.92);backdrop-filter:blur(8px);padding:14px 16px 10px;max-width:560px;margin:0 auto}
 header.app .row{display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:20px;font-weight:800;letter-spacing:1px}
+.brand{font-size:21px;font-weight:700;letter-spacing:4px;font-family:var(--serif);display:flex;align-items:center;gap:10px;color:var(--gold2)}
+.brand .brandBust{width:36px;height:36px;border-radius:11px;border:1px solid var(--gold);object-fit:cover;display:block;box-shadow:0 6px 14px rgba(0,0,0,.55),inset 0 0 0 2px #060508}
 .brand span{color:var(--gold)}
 .admBadge{background:var(--gold);color:#171106;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:8px;vertical-align:2px}
 /* HERO */
@@ -165,13 +171,40 @@ select.coverPick{width:100%}
 .cloudStats{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
 .cloudStats div b{display:block;font-size:20px;color:var(--gold2)}
 .cloudStats div span{font-size:12px;color:var(--muted)}
+/* ===== ZEUS · Grécia clássica (build 20261218.11) =====
+   Mármore e relevo de estátua só com CSS (zero imagem nova de textura);
+   a única arte é zeus-bust.webp, reutilizada em login/cabeçalho/hero. */
+/* Filete de meandro grego sob os títulos de seção */
+.rowTitle,.sectTitle{position:relative;padding-bottom:12px}
+.rowTitle:after,.sectTitle:after{content:"";position:absolute;left:0;bottom:0;width:132px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M1 11H27M5 11V3h15v6h-9V6' fill='none' stroke='%23c9a24b' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x left center/auto 10px;opacity:.55}
+/* Mármore escuro (basalto) com veios sutis em cards e no modal do assistente */
+.card,#escutaPanel,.histRow,.chapRow{background-image:linear-gradient(150deg,rgba(255,255,255,.035),transparent 42%),linear-gradient(115deg,transparent 55%,rgba(230,200,122,.045) 60%,transparent 66%),linear-gradient(75deg,transparent 74%,rgba(255,255,255,.03) 79%,transparent 85%)}
+.card{border-color:#3d3222;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 10px 24px rgba(0,0,0,.35)}
+#escutaPanel{box-shadow:0 18px 50px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06)}
+#escutaPanel .eHead{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cpath d='M1 11H27M5 11V3h15v6h-9V6' fill='none' stroke='%23c9a24b' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x center bottom/auto 8px;padding-bottom:16px}
+#escutaFab{background:linear-gradient(160deg,#efdb9a,var(--gold) 50%,#a37f33);box-shadow:0 10px 28px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,246,214,.85),inset 0 -3px 7px rgba(84,60,8,.35)}
+/* Busto em relevo fantasma no destaque (atrás do conteúdo, sobre a neve) */
+.heroBust{position:absolute;right:-16px;top:50%;transform:translateY(-50%);height:158%;width:auto;opacity:.15;z-index:0;pointer-events:none;filter:drop-shadow(-6px 8px 12px rgba(0,0,0,.7))}
+/* Galeria espelhada: relevo nas capas + varredura de brilho no toque/hover */
+.cover{box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -8px 16px rgba(0,0,0,.28),0 10px 22px rgba(0,0,0,.45)}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 32%,rgba(255,255,255,.17) 46%,rgba(255,255,255,.04) 53%,transparent 66%);transform:translateX(-130%);transition:transform .65s ease;pointer-events:none;z-index:2}
+.bookCard:hover .cover:after,.bookCard:active .cover:after,.histRow:active .cover:after{transform:translateX(130%)}
+.detailCover .cover{box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -10px 20px rgba(0,0,0,.3),0 18px 34px rgba(0,0,0,.55)}
+/* Player: botões em basalto, play em ouro em relevo */
+.pControls button{background:linear-gradient(165deg,#2b2432,#17121c 60%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),inset 0 -3px 7px rgba(0,0,0,.5),0 6px 14px rgba(0,0,0,.4)}
+.pControls .mainPlay{background:linear-gradient(160deg,#efdb9a,var(--gold) 48%,#a37f33);border:1px solid var(--gold2);box-shadow:inset 0 2px 0 rgba(255,246,214,.9),inset 0 -5px 10px rgba(84,60,8,.4),0 12px 26px rgba(0,0,0,.55)}
+.speedRow button.on{box-shadow:inset 0 1px 0 rgba(255,246,214,.8),inset 0 -2px 5px rgba(84,60,8,.35)}
+.themeChip.on,.admBadge{box-shadow:inset 0 1px 0 rgba(255,246,214,.8),inset 0 -2px 5px rgba(84,60,8,.3)}
+.avatar{background:linear-gradient(160deg,#efdb9a,var(--gold) 55%,#a37f33);color:#241a05;box-shadow:inset 0 1px 0 rgba(255,246,214,.85),0 4px 10px rgba(0,0,0,.4)}
 </style>
 </head>
 <body>
 
 <!-- LOGIN -->
 <section id="view-login">
-  <div class="logoMark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 30v-6a16 16 0 0 1 32 0v6" stroke="#c9a24b" stroke-width="3.4" stroke-linecap="round"/><rect x="5" y="28" width="8" height="13" rx="3.5" fill="#c9a24b"/><rect x="35" y="28" width="8" height="13" rx="3.5" fill="#c9a24b"/><path d="M24 20c-2.4-2-5.6-2.8-9-2.4v13c3.4-.4 6.6.4 9 2.4 2.4-2 5.6-2.8 9-2.4v-13c-3.4-.4-6.6.4-9 2.4Z" fill="#f4efe8"/></svg></div>
+  <div class="logoMark"><img src="zeus-bust.webp" alt="Busto de Zeus em mármore com louros dourados"></div>
+  <div class="loginBrand">ZEUS</div>
+  <div class="greekRule" aria-hidden="true"></div>
   <h1>Ouça. Leia.<br><span>Sem parar.</span></h1>
   <p class="tagline">Sua biblioteca de audiobooks e ebooks, com tudo salvo onde você parou.</p>
 
@@ -182,7 +215,7 @@ select.coverPick{width:100%}
 
   <div id="googlePanel" class="card hidden">
     <h3 style="font-size:17px">Escolha uma conta</h3>
-    <p class="small" style="margin-top:4px">para continuar no Audiobooks</p>
+    <p class="small" style="margin-top:4px">para continuar no ZEUS</p>
     <div id="savedAccounts"></div>
     <div class="field"><label for="gName">Seu nome</label><input id="gName" type="text" autocomplete="name" placeholder="Seu nome"></div>
     <div class="field"><label for="gEmail">E-mail da conta do Google</label><input id="gEmail" type="email" autocomplete="email" placeholder="voce@gmail.com"></div>
@@ -196,13 +229,13 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.10</footer>
+  <footer class="build">ZEUS · build 20261218.11</footer>
 </section>
 
 <!-- APP -->
 <div id="view-app" class="hidden">
   <header class="app"><div class="row">
-    <div class="brand">AUDIO<span>BOOKS</span><span id="admBadge" class="admBadge hidden">ADMIN</span></div>
+    <div class="brand"><img class="brandBust" src="zeus-bust.webp" alt="">ZEUS<span id="admBadge" class="admBadge hidden">ADMIN</span></div>
     <button id="btnHeaderProfile" aria-label="Perfil"><span class="avatar" id="headerAvatar">?</span></button>
   </div></header>
 
@@ -286,7 +319,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.10</footer>
+      <footer class="build">ZEUS · build 20261218.11</footer>
     </section>
 
     <!-- DETAIL -->
@@ -349,9 +382,9 @@ select.coverPick{width:100%}
 
 <div id="toast" class="toast hidden"></div>
 
-<button id="escutaFab" class="hidden" aria-label="Falar com o assistente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8c-1.2 0-2.4-.3-3.4-.7L4 21l1.7-5.6A8 8 0 1 1 21 12z"/></svg><span id="escutaFabName">Escuta</span></button>
+<button id="escutaFab" class="hidden" aria-label="Falar com o assistente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8c-1.2 0-2.4-.3-3.4-.7L4 21l1.7-5.6A8 8 0 1 1 21 12z"/></svg><span id="escutaFabName">ZEUS</span></button>
 <div id="escutaPanel" class="hidden">
-  <div class="eHead"><b id="escutaName">Escuta</b><span>assistente da sua biblioteca</span><button class="eClose" id="escutaClose" aria-label="Fechar">✕</button></div>
+  <div class="eHead"><b id="escutaName">ZEUS</b><span>assistente da sua biblioteca</span><button class="eClose" id="escutaClose" aria-label="Fechar">✕</button></div>
   <div id="escutaMsgs"></div>
   <div id="escutaChips"></div>
   <div class="escutaForm"><input id="escutaInput" type="text" placeholder="Pergunte sobre os livros…" autocomplete="off"><button id="escutaSend">Enviar</button></div>
@@ -362,7 +395,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.10";
+const BUILD = "20261218.11";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -489,15 +522,17 @@ function coverHTML(b, cls){
 }
 function visibleBooks(){ return books.filter(b => b.published || isAdmin()); }
 
-/* ---------- ASSISTENTE ESCUTA (build 20261218.8) ----------
+/* ---------- ASSISTENTE ZEUS (build 20261218.8; renomeado em 20261218.11) ----------
    Assistente dentro do app, 100% local: sem chave de API e sem custo.
    O "cérebro" são regras sobre os dados REAIS do catálogo (books,
    progress, favorites deste aparelho/conta) — nunca inventa livro,
    capítulo ou função. A conversa é guiada (chips + respostas do
    catálogo). Evolução possível (próximo passo, fora desta build):
    ligar a um Worker com IA generativa, no padrão do app DANTE.
-   O nome fica SÓ nesta constante: ASSISTANT_NAME. */
-const ASSISTANT_NAME = "Escuta"; // nome provisório, pendente de aprovação do ADM
+   O nome fica SÓ nesta constante: ASSISTANT_NAME. Os ids/chaves
+   internos "escuta*" foram mantidos para não perder o histórico
+   de conversa já salvo nas contas. */
+const ASSISTANT_NAME = "ZEUS"; // nome definitivo, aprovado pelo ADM em 20261218.11
 function escutaStore(){ return uget("escuta", null) || { msgs: [] }; }
 function escutaSave(st){ uset("escuta", st); }
 function escutaFirstName(){ const n = (session && session.name ? session.name : "").trim(); return n ? n.split(/\s+/)[0] : ""; }
@@ -535,7 +570,7 @@ function escutaRecommend(){
 }
 function escutaGreeting(){
   const fn = escutaFirstName();
-  return (fn ? "Olá, " + fn + "! " : "Olá! ") + "Sou a " + ASSISTANT_NAME + ", a assistente da sua biblioteca. Recomendo o próximo livro pelo seu histórico, tiro dúvidas sobre os livros do catálogo e te levo às áreas do app. Toque numa sugestão abaixo ou escreva sua pergunta.";
+  return (fn ? "Olá, " + fn + "! " : "Olá! ") + "Sou o " + ASSISTANT_NAME + ", o assistente da sua biblioteca. Recomendo o próximo livro pelo seu histórico, tiro dúvidas sobre os livros do catálogo e te levo às áreas do app. Toque numa sugestão abaixo ou escreva sua pergunta.";
 }
 function escutaRecsMsg(){
   const recs = escutaRecommend();
@@ -549,8 +584,8 @@ function escutaAnswer(raw){
   const actsHome = [{ label: "Início", act: "tab", id: "home" }, { label: "Buscar", act: "tab", id: "search" }, { label: "Histórico", act: "tab", id: "history" }];
   if (/\b(oi|ola|eae|bom dia|boa tarde|boa noite)\b/.test(q) && q.length < 30)
     return { text: escutaGreeting(), acts: [] };
-  if (/quem e voce|seu nome|escuta/.test(q))
-    return { text: "Sou a " + ASSISTANT_NAME + ", a assistente desta biblioteca. Trabalho só com os dados reais do app: o catálogo, o seu histórico e os seus favoritos, salvos na sua conta neste aparelho.", acts: [] };
+  if (/quem e voce|seu nome|escuta|zeus/.test(q))
+    return { text: "Sou o " + ASSISTANT_NAME + ", o assistente desta biblioteca. Trabalho só com os dados reais do app: o catálogo, o seu histórico e os seus favoritos, salvos na sua conta neste aparelho.", acts: [] };
   if (/recomend|o que (eu )?(leio|ouco|escuto)|proximo livro|sugest|sugira/.test(q)){
     const r = escutaRecsMsg(); return r;
   }
@@ -761,7 +796,7 @@ function heroHTML(hero){
   const strip = gal.length ?
     '<div class="heroStrip">' + gal.map(im => '<figure><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração de ' + esc(hero.title) + '"></figure>').join("") + '</div>' : "";
   const cover = hero.coverImg ? '<div class="heroCover"><img src="' + esc(hero.coverImg) + '" alt="Capa de ' + esc(hero.title) + '"></div>' : "";
-  return '<div class="hero"><canvas class="heroSnow" aria-hidden="true"></canvas><div class="heroMain">' + cover + '<div class="heroInfo"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:190px">Abrir livro</button></div></div>' + strip + '</div>';
+  return '<div class="hero"><canvas class="heroSnow" aria-hidden="true"></canvas><img class="heroBust" src="zeus-bust.webp" alt="" aria-hidden="true"><div class="heroMain">' + cover + '<div class="heroInfo"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:190px">Abrir livro</button></div></div>' + strip + '</div>';
 }
 /* Neve azul do destaque: flocos azuis caindo sobre o fundo preto, em canvas
    leve (poucos flocos, ~30fps, transform via rAF). Sem biblioteca externa.
@@ -853,7 +888,7 @@ function resumeBook(id){
   openDetail(id);
 }
 function homeRecommend(pool, heroId, excludeIds){
-  // "Indicado para você": mesma base de gosto do assistente Escuta
+  // "Indicado para você": mesma base de gosto do assistente ZEUS
   // (escutaRecommend) — cada livro do histórico pesa na sua área
   // (iniciado = 1, concluído = 2). Prioriza livros NÃO começados das
   // áreas mais consumidas; os em andamento ficam na faixa Continuar.
@@ -1195,14 +1230,14 @@ function renderCloud(){
 }
 document.getElementById("btnExportCloud").onclick = () => {
   const data = {
-    app: "Audiobooks", build: BUILD, email: session ? session.email : "", name: session ? session.name : "",
+    app: "ZEUS", build: BUILD, email: session ? session.email : "", name: session ? session.name : "",
     exportedAt: new Date().toISOString(),
     progress: getProgress(), history: uget("history", {}), favorites: getFavorites()
   };
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "audiobooks-minha-nuvem.json";
+  a.download = "zeus-minha-nuvem.json";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
   toast("Backup da sua nuvem exportado.");
