@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.14">
+<meta name="build" content="20261218.15">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -62,6 +62,7 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .brand .brandBust{width:36px;height:36px;border-radius:11px;border:1px solid var(--gold);object-fit:cover;display:block;box-shadow:0 6px 14px rgba(0,0,0,.55),inset 0 0 0 2px #060508}
 .brand span{color:var(--gold)}
 .admBadge{background:var(--gold);color:#171106;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:8px;vertical-align:2px}
+.yearCount{flex:1;text-align:center;font-size:11px;font-weight:700;color:var(--gold2);background:rgba(201,162,75,.12);border:1px solid rgba(201,162,75,.45);border-radius:20px;padding:5px 8px;margin:0 10px;line-height:1.3}
 /* HERO */
 .hero{border-radius:20px;padding:16px;background:#000;border:1px solid #22385e;margin:8px 0 6px;position:relative;overflow:hidden}
 .heroSnow{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -97,6 +98,7 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .chapRow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:8px 0}
 .chapRow b{flex:1;font-size:15px}
 .chapRow span{color:var(--muted);font-size:12px}
+.chapRow span.done{color:#8fd18a;font-weight:700}
 .playerBox{text-align:center;padding-top:8px}
 .playerBox .cover{margin:0 auto}
 .pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
@@ -229,13 +231,14 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.14</footer>
+  <footer class="build">ZEUS · build 20261218.15</footer>
 </section>
 
 <!-- APP -->
 <div id="view-app" class="hidden">
   <header class="app"><div class="row">
     <div class="brand"><img class="brandBust" src="zeus-bust.webp" alt="">ZEUS<span id="admBadge" class="admBadge hidden">ADMIN</span></div>
+    <span id="yearCount" class="yearCount" title="Livros que você concluiu neste ano">📚 0 livros lidos este ano</span>
     <button id="btnHeaderProfile" aria-label="Perfil"><span class="avatar" id="headerAvatar">?</span></button>
   </div></header>
 
@@ -319,7 +322,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.14</footer>
+      <footer class="build">ZEUS · build 20261218.15</footer>
     </section>
 
     <!-- DETAIL -->
@@ -395,7 +398,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.14";
+const BUILD = "20261218.15";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -495,6 +498,53 @@ function setProgress(bookId, patch){
   const hist = uget("history", {});
   hist[bookId] = { lastAt: all[bookId].lastAt, type: all[bookId].type || patch.type || "" };
   uset("history", hist);
+}
+/* ---------- CONCLUSÕES: check de capítulo lido e livros do ano (build 20261218.15) ----------
+   Por conta, na mesma nuvem local do progresso: completed = { [bookId]:
+   { ch: { [indiceCapitulo]: dataISO }, bookAt: dataISO da conclusão } }.
+   Capítulo concluído = ouvido até o fim (evento ended / virada de capítulo
+   no arquivo único) ou lido até o fim (página mais avançada do leitor cobre
+   o capítulo; as páginas do ebook são uma sequência única por livro, então
+   o capítulo é dado como lido quando a leitura passa do fim do seu trecho
+   proporcional). Livro concluído = todos os capítulos marcados, ou o áudio
+   ouvido até o fim, ou a última página lida. A data da PRIMEIRA conclusão
+   é a que vale para o contador do ano. */
+function getCompleted(){ return uget("completed", {}); }
+function isChapterDone(bookId, idx){ const rec = getCompleted()[bookId]; return !!(rec && rec.ch && rec.ch[idx]); }
+function markChaptersDone(bookId, idxs){
+  if (!idxs || !idxs.length) return;
+  const all = getCompleted(); const rec = all[bookId] || { ch: {} }; rec.ch = rec.ch || {};
+  const now = new Date().toISOString(); let changed = false;
+  idxs.forEach(i => { if (!rec.ch[i]){ rec.ch[i] = now; changed = true; } });
+  if (changed){ all[bookId] = rec; uset("completed", all); }
+  const b = books.find(x => x.id === bookId);
+  if (b && b.chapters && b.chapters.length && b.chapters.every((c, i) => rec.ch[i])) markBookDone(bookId);
+  refreshYearCount();
+}
+function markChapterDone(bookId, idx){ markChaptersDone(bookId, [idx]); }
+function markBookDone(bookId){
+  const all = getCompleted(); const rec = all[bookId] || { ch: {} }; rec.ch = rec.ch || {};
+  if (!rec.bookAt){ rec.bookAt = new Date().toISOString(); all[bookId] = rec; uset("completed", all); }
+  refreshYearCount();
+}
+function finishedThisYear(){
+  const y = new Date().getFullYear(); const comp = getCompleted(); const prog = getProgress();
+  let n = 0;
+  books.forEach(b => {
+    const rec = comp[b.id];
+    if (rec && rec.bookAt){ if (new Date(rec.bookAt).getFullYear() === y) n++; return; }
+    // Concluídos antes desta build (sem registro de conclusão): vale o
+    // progresso de 100% cuja última atividade foi neste ano.
+    const p = prog[b.id];
+    if (p && p.lastAt && new Date(p.lastAt).getFullYear() === y && bookProgressPct(b) >= 100) n++;
+  });
+  return n;
+}
+function refreshYearCount(){
+  const el = document.getElementById("yearCount");
+  if (!el || !session) return;
+  const n = finishedThisYear();
+  el.textContent = "📚 " + n + (n === 1 ? " livro lido este ano" : " livros lidos este ano");
 }
 function getFavorites(){ return uget("favorites", []); }
 function toggleFavorite(bookId){
@@ -906,6 +956,7 @@ function homeRecommend(pool, heroId, excludeIds){
   return cand.slice().sort((a, b) => (taste[b.category || "Biblioteca"] || 0) - (taste[a.category || "Biblioteca"] || 0)).slice(0, 10);
 }
 function renderHome(){
+  refreshYearCount();
   renderThemeChips();
   const all = visibleBooks();
   const list = currentTheme === "Todos" ? all : all.filter(b => (b.category || "") === currentTheme);
@@ -972,7 +1023,7 @@ function openDetail(id){
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
     (!hasAudio && !hasEbook && !b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
     (hasText ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler</p>' : "") +
-    (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span>Ouvir ›</span></button>').join("") : "");
+    (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => { const done = isChapterDone(b.id, i); return '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span' + (done ? ' class="done"' : '') + '>' + (done ? '✓ ok · ' : '') + 'Ouvir ›</span></button>'; }).join("") : "");
   const play = document.getElementById("dPlay"); if (play) play.onclick = () => openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0);
   const read = document.getElementById("dRead"); if (read) read.onclick = () => openReader(b.id);
   const fav = document.getElementById("dFav"); if (fav) fav.onclick = () => { const on = toggleFavorite(b.id); fav.textContent = on ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos"; toast(on ? "Adicionado aos seus favoritos." : "Removido dos favoritos."); };
@@ -1020,8 +1071,10 @@ function renderPlayerHead(){
   document.getElementById("playerCover").innerHTML = '<div style="width:150px;margin:0 auto">' + coverHTML(b) + '</div>';
   document.getElementById("pBookTitle").textContent = b.title;
   document.getElementById("pChapTitle").textContent = b.chapters[currentChapter] ? b.chapters[currentChapter].title : "";
-  document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) =>
-    '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span>' + (i === currentChapter ? "Tocando" : "Ouvir ›") + '</span></button>').join("");
+  document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) => {
+    const done = isChapterDone(b.id, i);
+    return '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span' + (done ? ' class="done"' : '') + '>' + (done ? '✓ ok · ' : '') + (i === currentChapter ? "Tocando" : "Ouvir ›") + '</span></button>';
+  }).join("");
   document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
   updateMediaSession();
 }
@@ -1056,15 +1109,30 @@ audio.addEventListener("timeupdate", () => {
   document.getElementById("tDur").textContent = fmt(audio.duration);
   if (currentBook && isSingleFile(currentBook)){
     const ci = chapterIndexAt(currentBook, audio.currentTime);
-    if (ci !== currentChapter){ currentChapter = ci; renderPlayerHead(); }
+    if (ci !== currentChapter){
+      // Arquivo único: a reprodução cruzou o fim do capítulo anterior
+      // (avanço sequencial de um capítulo) -> capítulo ouvido até o fim.
+      if (ci === currentChapter + 1 && !audio.paused) markChapterDone(currentBook.id, currentChapter);
+      currentChapter = ci; renderPlayerHead();
+    }
   }
   if (currentBook && Math.floor(audio.currentTime) % 5 === 0)
     setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.currentTime, duration: audio.duration || 0, type: "audio" });
 });
 audio.addEventListener("ended", () => {
   if (!currentBook) return;
-  if (!isSingleFile(currentBook) && currentChapter < currentBook.chapters.length - 1){ loadChapter(currentChapter + 1, 0); audio.play(); }
-  else setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" });
+  if (isSingleFile(currentBook)){
+    // Arquivo único ouvido até o fim: todos os capítulos concluídos.
+    markChaptersDone(currentBook.id, currentBook.chapters.map((c, i) => i));
+    setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" });
+    renderPlayerHead();
+  } else {
+    // Capítulo ouvido até o fim: ganha o check na hora (a lista é
+    // redesenhada pelo loadChapter do próximo ou pelo renderPlayerHead).
+    markChapterDone(currentBook.id, currentChapter);
+    if (currentChapter < currentBook.chapters.length - 1){ loadChapter(currentChapter + 1, 0); audio.play(); }
+    else { setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" }); renderPlayerHead(); }
+  }
 });
 document.getElementById("seek").addEventListener("input", e => { if (audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
 document.getElementById("btnBack15").onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
@@ -1090,7 +1158,16 @@ function updateMediaSession(){
   const b = currentBook; const ch = b.chapters[currentChapter];
   try{
     const art = [];
-    if (b.cover) art.push({ src: b.cover, sizes: "512x512", type: /\.png($|\?)/i.test(b.cover) ? "image/png" : "image/jpeg" });
+    // A capa do livro é o campo coverImg (build 20261218.15: antes lia-se
+    // b.cover, inexistente, e a notificação/tela de bloqueio ficava sem a
+    // arte do livro). URL absoluta, como a Media Session pede.
+    if (b.coverImg){
+      const abs = new URL(b.coverImg, location.href).href;
+      const type = /\.png($|\?)/i.test(b.coverImg) ? "image/png" : "image/jpeg";
+      art.push({ src: abs, sizes: "512x512", type: type });
+      art.push({ src: abs, sizes: "256x256", type: type });
+      art.push({ src: abs, sizes: "128x128", type: type });
+    }
     navigator.mediaSession.metadata = new MediaMetadata({
       title: ch ? ch.title : b.title,
       artist: b.author || "",
@@ -1114,8 +1191,11 @@ if ("mediaSession" in navigator){
     if (currentChapter < currentBook.chapters.length - 1) loadChapter(currentChapter + 1, 0);
     if (audio.src) audio.play();
   });
-  msSet("seekbackward", d => { audio.currentTime = Math.max(0, audio.currentTime - ((d && d.seekOffset) || 15)); });
-  msSet("seekforward", d => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + ((d && d.seekOffset) || 15)); });
+  // Play/pause acima são os controles tradicionais; voltar/avançar são de
+  // 15 segundos FIXOS (build 20261218.15), iguais aos botões -15/+15 do
+  // player — o seekOffset que o sistema sugerir não muda o passo.
+  msSet("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
+  msSet("seekforward", () => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 15); });
   msSet("seekto", d => { if (d && typeof d.seekTime === "number"){ try{ audio.currentTime = d.seekTime; }catch(e){} } });
   audio.addEventListener("play", () => { try{ navigator.mediaSession.playbackState = "playing"; }catch(e){} updateMediaSession(); });
   audio.addEventListener("pause", () => { try{ navigator.mediaSession.playbackState = "paused"; }catch(e){} });
@@ -1137,6 +1217,18 @@ function renderPage(){
   el.querySelector(".readerPageText").textContent = pages[currentPage];
   document.getElementById("rPageInfo").textContent = "Página " + (currentPage + 1) + " de " + pages.length;
   setProgress(b.id, { page: currentPage, type: "ebook" });
+  // Check de capítulo lido (build 20261218.15): vale a página MAIS avançada
+  // já alcançada; os capítulos cujo trecho proporcional de páginas já foi
+  // inteiro percorrido ganham o check, e a última página conclui o livro.
+  const savedP = getProgress()[b.id] || {};
+  const maxPage = Math.max(savedP.maxPage != null ? savedP.maxPage : 0, currentPage);
+  if (maxPage !== savedP.maxPage) setProgress(b.id, { page: currentPage, maxPage: maxPage, type: "ebook" });
+  if (b.chapters && b.chapters.length){
+    const upto = Math.floor(((maxPage + 1) / pages.length) * b.chapters.length);
+    const idxs = []; for (let i = 0; i < upto; i++) idxs.push(i);
+    if (idxs.length) markChaptersDone(b.id, idxs);
+  }
+  if (currentPage >= pages.length - 1) markBookDone(b.id);
 }
 document.getElementById("btnPagePrev").onclick = () => { currentPage--; renderPage(); };
 document.getElementById("btnPageNext").onclick = () => { currentPage++; renderPage(); };
@@ -1232,7 +1324,8 @@ document.getElementById("btnExportCloud").onclick = () => {
   const data = {
     app: "ZEUS", build: BUILD, email: session ? session.email : "", name: session ? session.name : "",
     exportedAt: new Date().toISOString(),
-    progress: getProgress(), history: uget("history", {}), favorites: getFavorites()
+    progress: getProgress(), history: uget("history", {}), favorites: getFavorites(),
+    completed: getCompleted()
   };
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -1252,6 +1345,7 @@ document.getElementById("importFile").addEventListener("change", e => {
       if (data.progress) uset("progress", data.progress);
       if (data.history) uset("history", data.history);
       if (Array.isArray(data.favorites)) uset("favorites", data.favorites);
+      if (data.completed && typeof data.completed === "object") uset("completed", data.completed);
       toast("Backup importado para a sua conta neste aparelho.");
       renderCloud(); renderHome();
     }catch(err){ toast("Arquivo de backup não reconhecido."); }
