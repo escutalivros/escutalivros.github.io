@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.4">
+<meta name="build" content="20261218.5">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -170,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.4</footer>
+  <footer class="build">Audiobooks · build 20261218.5</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +259,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.4</footer>
+      <footer class="build">Audiobooks · build 20261218.5</footer>
     </section>
 
     <!-- DETAIL -->
@@ -333,9 +333,10 @@ select.coverPick{width:100%}
 <div id="toast" class="toast hidden"></div>
 
 <script src="cordels.js"></script>
+<script src="caibalion.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.4";
+const BUILD = "20261218.5";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -353,7 +354,7 @@ const SEED = [{
   description: "A disciplinada busca por menos. O essencialista não faz mais coisas em menos tempo: ele faz apenas as coisas certas. Neste livro, Greg McKeown apresenta um método para identificar o que é vital, eliminar todo o resto e dar a maior contribuição possível àquilo que realmente importa, recuperando o poder de escolha sobre o próprio tempo e a própria energia. Edição brasileira da Editora Sextante (2015), 272 páginas, tradução de Beatriz Medina. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
   chapters: [], ebookPages: [], ebookUrl: ""
 }];
-// Catalog cleanup (build 20261218.4): titles with no real file (text or audio)
+// Catalog cleanup (build 20261218.5): titles with no real file (text or audio)
 // were removed from the visible catalog. They stay filtered out even when an
 // older copy of the catalog is still saved on this device; the full backup of
 // the removed entries lives outside the app package for a future restore.
@@ -370,13 +371,25 @@ function cordelBooks(){
     ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
   }));
 }
+function caibalionBook(){
+  const c = (typeof window !== "undefined") ? window.CAIBALION : null;
+  if (!c) return [];
+  return [{
+    id: c.id, title: c.title, author: c.author, category: c.category || "Ocultismo",
+    color: "navy", coverImg: c.cover || "", published: true,
+    description: c.description || "", source: c.source || "", sourceUrl: "",
+    audioDuration: 0,
+    chapters: (Array.isArray(c.chapters) ? c.chapters : []).map(ch => ({ title: ch.title || "Capítulo", audio: ch.audio || "", dur: ch.dur || 0 })),
+    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
+  }];
+}
 let session = LS.get("session", null);
 let books = loadBooks();
 let currentBook = null, currentChapter = 0, currentPage = 0, fontSize = 17;
 const audio = document.getElementById("audioEl");
 
 function loadBooks(){
-  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks()).filter(b => !REMOVED_IDS.includes(b.id));
+  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks()).concat(caibalionBook()).filter(b => !REMOVED_IDS.includes(b.id));
   const stored = LS.get("books", null);
   if (!Array.isArray(stored) || !stored.length) return builtins;
   const byId = {};
@@ -513,7 +526,7 @@ function bookCard(b){
 function bindCards(root){
   root.querySelectorAll("[data-book]").forEach(el => el.onclick = () => openDetail(el.dataset.book));
 }
-const THEME_ORDER = ["Cordel", "Marketing", "Desenvolvimento Pessoal"];
+const THEME_ORDER = ["Cordel", "Marketing", "Desenvolvimento Pessoal", "Ocultismo"];
 function availableThemes(){
   // Only themes that actually have at least one visible book get a chip/row:
   // an empty theme never appears on the home screen.
@@ -551,8 +564,8 @@ function renderHome(){
     const favIds = getFavorites();
     const favs = all.filter(b => favIds.includes(b.id));
     if (favs.length) rows += '<h3 class="rowTitle">Meus favoritos</h3><div class="scroller">' + favs.map(bookCard).join("") + '</div>';
-    rows += catRow("Cordel", all) + catRow("Desenvolvimento Pessoal", all) + catRow("Marketing", all);
-    const known = ["Cordel", "Desenvolvimento Pessoal", "Marketing", "Biblioteca"];
+    rows += catRow("Cordel", all) + catRow("Desenvolvimento Pessoal", all) + catRow("Marketing", all) + catRow("Ocultismo", all);
+    const known = ["Cordel", "Desenvolvimento Pessoal", "Marketing", "Ocultismo", "Biblioteca"];
     const extra = [];
     all.forEach(b => { const c = b.category || "Biblioteca"; if (!known.includes(c) && !extra.includes(c)) extra.push(c); });
     rows += extra.map(c => catRow(c, all)).join("");
@@ -746,6 +759,8 @@ function pickNarratorVoice(){
   }catch(e){ return null; }
 }
 function narrProfile(b){
+  if (b && b.category === "Ocultismo")
+    return { rate: 0.87, pitch: 0.55, pauseSentence: 500, pauseStanza: 1100, label: "voz grave e pausada, ritmo solene" };
   if (b && b.category === "Cordel")
     return { rate: 0.85, pitch: 0.95, pauseSentence: 450, pauseStanza: 1250, label: "ritmo de contador de causo, pausado entre as estrofes" };
   return { rate: 0.92, pitch: 0.6, pauseSentence: 400, pauseStanza: 850, label: "voz grave e pausada" };

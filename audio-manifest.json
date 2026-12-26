@@ -1184,5 +1184,107 @@
     "duration": 63.288
    }
   ]
+ },
+ "o-caibalion": {
+  "chapters": [
+   {
+    "title": "Introdução",
+    "file": "audio/caibalion-introducao.mp3",
+    "duration": 507.5,
+    "bytes": 3045405
+   },
+   {
+    "title": "Capítulo I — A Filosofia Hermética",
+    "file": "audio/caibalion-capitulo-01.mp3",
+    "duration": 663.3,
+    "bytes": 3980253
+   },
+   {
+    "title": "Capítulo II — Os Sete Princípios Herméticos",
+    "file": "audio/caibalion-capitulo-02.mp3",
+    "duration": 1160.9,
+    "bytes": 6965517
+   },
+   {
+    "title": "Capítulo III — A Transmutação Mental",
+    "file": "audio/caibalion-capitulo-03.mp3",
+    "duration": 569.2,
+    "bytes": 3415629
+   },
+   {
+    "title": "Capítulo IV — O Todo",
+    "file": "audio/caibalion-capitulo-04.mp3",
+    "duration": 817.9,
+    "bytes": 4907613
+   },
+   {
+    "title": "Capítulo V — O Universo Mental",
+    "file": "audio/caibalion-capitulo-05.mp3",
+    "duration": 848,
+    "bytes": 5088477
+   },
+   {
+    "title": "Capítulo VI — O Paradoxo Divino",
+    "file": "audio/caibalion-capitulo-06.mp3",
+    "duration": 1255.9,
+    "bytes": 7535469
+   },
+   {
+    "title": "Capítulo VII — “O Todo” em Tudo",
+    "file": "audio/caibalion-capitulo-07.mp3",
+    "duration": 1138.2,
+    "bytes": 6829581
+   },
+   {
+    "title": "Capítulo VIII — Os Planos de Correspondência",
+    "file": "audio/caibalion-capitulo-08.mp3",
+    "duration": 1613.7,
+    "bytes": 9682221
+   },
+   {
+    "title": "Capítulo IX — A Vibração",
+    "file": "audio/caibalion-capitulo-09.mp3",
+    "duration": 800.4,
+    "bytes": 4802925
+   },
+   {
+    "title": "Capítulo X — A Polaridade",
+    "file": "audio/caibalion-capitulo-10.mp3",
+    "duration": 732.7,
+    "bytes": 4396413
+   },
+   {
+    "title": "Capítulo XI — O Ritmo",
+    "file": "audio/caibalion-capitulo-11.mp3",
+    "duration": 859.5,
+    "bytes": 5157309
+   },
+   {
+    "title": "Capítulo XII — A Causalidade",
+    "file": "audio/caibalion-capitulo-12.mp3",
+    "duration": 876.5,
+    "bytes": 5259117
+   },
+   {
+    "title": "Capítulo XIII — O Gênero",
+    "file": "audio/caibalion-capitulo-13.mp3",
+    "duration": 694.3,
+    "bytes": 4166013
+   },
+   {
+    "title": "Capítulo XIV — O Gênero Mental",
+    "file": "audio/caibalion-capitulo-14.mp3",
+    "duration": 1322.1,
+    "bytes": 7933053
+   },
+   {
+    "title": "Capítulo XV — Axiomas Herméticos",
+    "file": "audio/caibalion-capitulo-15.mp3",
+    "duration": 760,
+    "bytes": 4559997
+   }
+  ],
+  "duration": 14620.1,
+  "bytes": 87724992
  }
 }
