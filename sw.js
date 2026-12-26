@@ -1,5 +1,5 @@
-// ZEUS service worker — build 20261218.12
-const CACHE = "zeus-20261218.12";
+// ZEUS service worker — build 20261218.13
+const CACHE = "zeus-20261218.13";
 const CORE = ["./", "./index.html", "./manifest.json", "./version.json", "./cordels.js", "./caibalion.js", "./livros.js", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png", "./zeus-bust.webp", "./og-image.png", "./cover-caibalion.jpg", "./cover-das-dividas-ao-milhao.jpg", "./cover-mais-esperto-que-o-diabo.jpg", "./cover-inteligencia-emocional.jpg", "./cover-adams-obvio.jpg", "./cover-hooked.jpg", "./cover-10-reels-virais.jpg", "./cover-algoritmo-do-instagram.jpg"];
 const COVERS = ["boi-misterioso", "cachorro-dos-mortos", "batalha-de-oliveiros", "donzela-teodora", "seca-do-ceara", "princesa-da-pedra-fina", "antonio-silvino-leandro", "cavalo-que-defecava-dinheiro", "a-vida-de-pedro-cem", "peleja-de-leandro-com-uma-velha-de-sergipe", "as-proezas-de-um-namorado-mofino", "o-imposto-de-honra", "a-ave-maria-da-eleicao", "o-homem-que-subiu-em-aeroplano-ate-a-lua", "e-tudo-vem-a-ser-nada", "historia-de-crispim-e-raimundo", "necrologio-de-francisco-romano", "peleja-da-alma"].map((id) => "./cover-" + id + ".png");
 // NOTE: MP3 narration files under ./audio/ are NOT precached (they are large);

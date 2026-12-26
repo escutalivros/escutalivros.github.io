@@ -2609,5 +2609,107 @@
   ],
   "duration": 5442.9,
   "bytes": 32659833
+ },
+ "as-a-man-thinketh": {
+  "chapters": [
+   {
+    "title": "Foreword",
+    "file": "audio/as-a-man-thinketh-foreword.mp3",
+    "duration": 57.6,
+    "bytes": 345456
+   },
+   {
+    "title": "Thought and Character",
+    "file": "audio/as-a-man-thinketh-thought-and-character.mp3",
+    "duration": 295.3,
+    "bytes": 1771776
+   },
+   {
+    "title": "Effect of Thought on Circumstances",
+    "file": "audio/as-a-man-thinketh-effect-of-thought-on-circumstances.mp3",
+    "duration": 1245.3,
+    "bytes": 7471728
+   },
+   {
+    "title": "Effect of Thought on Health and the Body",
+    "file": "audio/as-a-man-thinketh-effect-of-thought-on-health-and-the-body.mp3",
+    "duration": 273.7,
+    "bytes": 1642464
+   },
+   {
+    "title": "Thought and Purpose",
+    "file": "audio/as-a-man-thinketh-thought-and-purpose.mp3",
+    "duration": 294.9,
+    "bytes": 1769184
+   },
+   {
+    "title": "The Thought-Factor in Achievement",
+    "file": "audio/as-a-man-thinketh-the-thought-factor-in-achievement.mp3",
+    "duration": 389.4,
+    "bytes": 2336112
+   },
+   {
+    "title": "Visions and Ideals",
+    "file": "audio/as-a-man-thinketh-visions-and-ideals.mp3",
+    "duration": 479.2,
+    "bytes": 2875248
+   },
+   {
+    "title": "Serenity",
+    "file": "audio/as-a-man-thinketh-serenity.mp3",
+    "duration": 224.2,
+    "bytes": 1345104
+   }
+  ],
+  "duration": 3259.6,
+  "bytes": 19557072
+ },
+ "self-reliance": {
+  "chapters": [
+   {
+    "title": "Parte 1",
+    "file": "audio/self-reliance-parte-1.mp3",
+    "duration": 516.5,
+    "bytes": 3099024
+   },
+   {
+    "title": "Parte 2",
+    "file": "audio/self-reliance-parte-2.mp3",
+    "duration": 620.9,
+    "bytes": 3725280
+   },
+   {
+    "title": "Parte 3",
+    "file": "audio/self-reliance-parte-3.mp3",
+    "duration": 640.3,
+    "bytes": 3842064
+   },
+   {
+    "title": "Parte 4",
+    "file": "audio/self-reliance-parte-4.mp3",
+    "duration": 629.4,
+    "bytes": 3776112
+   },
+   {
+    "title": "Parte 5",
+    "file": "audio/self-reliance-parte-5.mp3",
+    "duration": 667.8,
+    "bytes": 4007088
+   },
+   {
+    "title": "Parte 6",
+    "file": "audio/self-reliance-parte-6.mp3",
+    "duration": 664.8,
+    "bytes": 3988944
+   },
+   {
+    "title": "Parte 7",
+    "file": "audio/self-reliance-parte-7.mp3",
+    "duration": 531.8,
+    "bytes": 3190896
+   }
+  ],
+  "duration": 4271.5,
+  "bytes": 25629408
  }
 }
