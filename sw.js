@@ -1,5 +1,5 @@
-// Audiobooks service worker — build 20261218.7
-const CACHE = "audiobooks-20261218.7";
+// Audiobooks service worker — build 20261218.8
+const CACHE = "audiobooks-20261218.8";
 const CORE = ["./", "./index.html", "./manifest.json", "./version.json", "./cordels.js", "./caibalion.js", "./livros.js", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./favicon-32.png", "./og-image.png", "./cover-caibalion.jpg", "./cover-das-dividas-ao-milhao.jpg", "./cover-mais-esperto-que-o-diabo.jpg", "./cover-inteligencia-emocional.jpg", "./cover-adams-obvio.jpg", "./cover-hooked.jpg", "./cover-10-reels-virais.jpg", "./cover-algoritmo-do-instagram.jpg"];
 const COVERS = ["boi-misterioso", "cachorro-dos-mortos", "batalha-de-oliveiros", "donzela-teodora", "seca-do-ceara", "princesa-da-pedra-fina", "antonio-silvino-leandro", "cavalo-que-defecava-dinheiro", "a-vida-de-pedro-cem", "peleja-de-leandro-com-uma-velha-de-sergipe", "as-proezas-de-um-namorado-mofino", "o-imposto-de-honra", "a-ave-maria-da-eleicao", "o-homem-que-subiu-em-aeroplano-ate-a-lua", "e-tudo-vem-a-ser-nada", "historia-de-crispim-e-raimundo", "necrologio-de-francisco-romano", "peleja-da-alma"].map((id) => "./cover-" + id + ".png");
 // NOTE: MP3 narration files under ./audio/ are NOT precached (they are large);

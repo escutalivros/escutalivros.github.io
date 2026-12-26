@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.7">
+<meta name="build" content="20261218.8">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -131,11 +131,35 @@ select.coverPick{width:100%}
 .themeChip.on{background:var(--gold);color:#171106;border-color:var(--gold)}
 .coverImg{padding:0!important;border:1px solid rgba(255,255,255,.08);background:#efe3c2}
 .coverImg img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
-.narrBar{background:var(--panel);border:1px solid var(--gold);border-radius:var(--radius);padding:14px;margin:12px 0}
-.narrBar .nlabel{font-size:13px;font-weight:800;color:var(--gold2);letter-spacing:.4px}
-.narrBtns{display:flex;gap:8px;margin-top:10px}
-.narrBtns .btn{flex:1}
-.readerText.narrating{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,162,75,.35)}
+.readerFig{margin:0 0 16px}
+.readerFig img{width:100%;height:auto;display:block;border-radius:10px;background:#efe3c2}
+.readerFig figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.4}
+.heroCover{margin:14px 0 4px;position:relative;z-index:1}
+.heroCover img{width:min(210px,58vw);height:auto;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.15);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.heroStrip{display:flex;gap:10px;overflow-x:auto;padding:12px 2px 4px;position:relative;z-index:1;scrollbar-width:none;scroll-snap-type:x mandatory}
+.heroStrip::-webkit-scrollbar{display:none}
+.heroStrip figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
+.heroStrip img{height:170px;width:auto;max-width:74vw;object-fit:contain;display:block;border-radius:10px;background:rgba(0,0,0,.25)}
+.heroStrip figcaption{font-size:11px;color:#e8dcc8;margin-top:4px;max-width:200px;line-height:1.35}
+#escutaFab{position:fixed;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:80;display:flex;align-items:center;gap:7px;background:var(--gold);color:#171106;border:none;border-radius:26px;padding:12px 16px;font-weight:800;font-size:14px;box-shadow:0 10px 28px rgba(0,0,0,.55);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#escutaFab svg{width:20px;height:20px}
+#escutaPanel{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(78px + env(safe-area-inset-bottom));z-index:81;width:min(94vw,430px);max-height:72vh;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--gold);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.6);overflow:hidden}
+#escutaPanel .eHead{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line)}
+#escutaPanel .eHead b{font-size:16px}
+#escutaPanel .eHead span{font-size:12px;color:var(--muted)}
+#escutaPanel .eClose{margin-left:auto;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:50%;width:32px;height:32px;font-size:15px}
+#escutaMsgs{overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.eMsg{max-width:88%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.5;white-space:pre-wrap}
+.eMsg.bot{background:var(--panel2);border:1px solid var(--line);align-self:flex-start}
+.eMsg.me{background:var(--gold);color:#171106;align-self:flex-end;font-weight:600}
+.eActs{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.eActs button{background:var(--gold);color:#171106;border:none;border-radius:16px;padding:6px 11px;font-size:12.5px;font-weight:800}
+.eActs button.alt{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+#escutaChips{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}
+#escutaChips button{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:16px;padding:7px 11px;font-size:12.5px;font-weight:700}
+.escutaForm{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.escutaForm input{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;font-size:15px;color:var(--text);min-width:0}
+.escutaForm button{background:var(--gold);color:#171106;border:none;border-radius:12px;padding:0 16px;font-weight:800}
 .cloudStats{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
 .cloudStats div b{display:block;font-size:20px;color:var(--gold2)}
 .cloudStats div span{font-size:12px;color:var(--muted)}
@@ -170,7 +194,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.7</footer>
+  <footer class="build">Audiobooks · build 20261218.8</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +283,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.7</footer>
+      <footer class="build">Audiobooks · build 20261218.8</footer>
     </section>
 
     <!-- DETAIL -->
@@ -299,16 +323,6 @@ select.coverPick{width:100%}
       <button class="backBtn" id="btnReaderBack">‹ Voltar</button>
       <h2 id="rTitle" style="font-size:20px;margin:4px 0 2px"></h2>
       <p class="small" id="rPageInfo"></p>
-      <div class="narrBar" id="narrBar">
-        <div class="nlabel">Narração artificial · voz grave de narrador clássico</div>
-        <p class="small" style="margin-top:4px">Ouça este livro narrado página por página, na página em que você está.</p>
-        <div class="narrBtns">
-          <button class="btn gold" id="btnNarrPlay">Ouvir</button>
-          <button class="btn ghost" id="btnNarrPause">Pausar</button>
-          <button class="btn ghost" id="btnNarrStop">Parar</button>
-        </div>
-        <p class="small" id="narrStatus" style="margin-top:8px"></p>
-      </div>
       <div style="display:flex;gap:8px;margin:12px 0">
         <button class="btn ghost sm" id="btnFontMinus">A-</button>
         <button class="btn ghost sm" id="btnFontPlus">A+</button>
@@ -332,12 +346,20 @@ select.coverPick{width:100%}
 
 <div id="toast" class="toast hidden"></div>
 
+<button id="escutaFab" class="hidden" aria-label="Falar com o assistente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-8 8c-1.2 0-2.4-.3-3.4-.7L4 21l1.7-5.6A8 8 0 1 1 21 12z"/></svg><span id="escutaFabName">Escuta</span></button>
+<div id="escutaPanel" class="hidden">
+  <div class="eHead"><b id="escutaName">Escuta</b><span>assistente da sua biblioteca</span><button class="eClose" id="escutaClose" aria-label="Fechar">✕</button></div>
+  <div id="escutaMsgs"></div>
+  <div id="escutaChips"></div>
+  <div class="escutaForm"><input id="escutaInput" type="text" placeholder="Pergunte sobre os livros…" autocomplete="off"><button id="escutaSend">Enviar</button></div>
+</div>
+
 <script src="cordels.js"></script>
 <script src="caibalion.js"></script>
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.7";
+const BUILD = "20261218.8";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -347,7 +369,7 @@ const LS = {
 const SEED = [];
 // Catalog cleanup (builds 20261218.4–.6): titles with no real file (text or
 // audio) were removed from the visible catalog — the last two, "antimedo" and
-// "essencialismo", left in build 20261218.7 at the admin's request. Removed
+// "essencialismo", left in build 20261218.8 at the admin's request. Removed
 // ids stay filtered out even when an older copy of the catalog is still saved
 // on this device; the full backup of the removed entries lives outside the
 // app package for a future restore.
@@ -361,7 +383,7 @@ function cordelBooks(){
     emPreparacao: !!c.emPreparacao,
     audioDuration: c.audioDuration || 0,
     chapters: (Array.isArray(c.audioChapters) ? c.audioChapters : []).map(p => ({ title: p.title || "Parte", audio: c.audioFile || "", start: p.start || 0, dur: p.duration || 0 })),
-    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
+    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: "", pageImages: {}, illustrations: []
   }));
 }
 function extraBooks(){
@@ -375,7 +397,9 @@ function extraBooks(){
     description: c.description || "", source: c.source || "", sourceUrl: "",
     audioDuration: 0,
     chapters: (Array.isArray(c.chapters) ? c.chapters : []).map(ch => ({ title: ch.title || "Capítulo", audio: ch.audio || "", dur: ch.dur || 0 })),
-    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
+    ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: "",
+    pageImages: (c.pageImages && typeof c.pageImages === "object") ? c.pageImages : {},
+    illustrations: Array.isArray(c.illustrations) ? c.illustrations : []
   }));
 }
 let session = LS.get("session", null);
@@ -462,6 +486,189 @@ function coverHTML(b, cls){
 }
 function visibleBooks(){ return books.filter(b => b.published || isAdmin()); }
 
+/* ---------- ASSISTENTE ESCUTA (build 20261218.8) ----------
+   Assistente dentro do app, 100% local: sem chave de API e sem custo.
+   O "cérebro" são regras sobre os dados REAIS do catálogo (books,
+   progress, favorites deste aparelho/conta) — nunca inventa livro,
+   capítulo ou função. A conversa é guiada (chips + respostas do
+   catálogo). Evolução possível (próximo passo, fora desta build):
+   ligar a um Worker com IA generativa, no padrão do app DANTE.
+   O nome fica SÓ nesta constante: ASSISTANT_NAME. */
+const ASSISTANT_NAME = "Escuta"; // nome provisório, pendente de aprovação do ADM
+function escutaStore(){ return uget("escuta", null) || { msgs: [] }; }
+function escutaSave(st){ uset("escuta", st); }
+function escutaFirstName(){ const n = (session && session.name ? session.name : "").trim(); return n ? n.split(/\s+/)[0] : ""; }
+function bookDurTotal(b){ return (b.chapters || []).reduce((a, c) => a + (c.dur || 0), 0); }
+function bookInfoLine(b){
+  const bits = [b.author, b.category || "Biblioteca"];
+  if (b.chapters && b.chapters.length) bits.push(b.chapters.length + " capítulos" + (bookDurTotal(b) ? " · " + fmt(bookDurTotal(b)) + " de áudio" : ""));
+  else bits.push("somente leitura");
+  if (b.ebookPages && b.ebookPages.length) bits.push(b.ebookPages.length + " páginas");
+  if (b.illustrations && b.illustrations.length) bits.push(b.illustrations.length + (b.illustrations.length === 1 ? " ilustração" : " ilustrações"));
+  return bits.join(" · ");
+}
+function escutaRecommend(){
+  const all = visibleBooks(); const prog = getProgress();
+  const pct = b => bookProgressPct(b);
+  const started = all.filter(b => prog[b.id]).sort((a, b) => new Date(prog[b.id].lastAt || 0) - new Date(prog[a.id].lastAt || 0));
+  const inProgress = started.filter(b => pct(b) > 0 && pct(b) < 100);
+  const recs = [];
+  if (inProgress.length) recs.push({ b: inProgress[0], why: "continuar de onde você parou (" + pct(inProgress[0]) + "% concluído)" });
+  if (inProgress.length){
+    const cat = inProgress[0].category || "";
+    all.filter(b => (b.category || "") === cat && b.id !== inProgress[0].id && pct(b) < 100 && !recs.some(r => r.b.id === b.id))
+       .slice(0, 2).forEach(b => recs.push({ b: b, why: "da mesma área (" + cat + ") e você ainda não terminou" }));
+  }
+  if (recs.length < 3){
+    const favs = getFavorites();
+    all.filter(b => favs.includes(b.id) && pct(b) < 100 && !recs.some(r => r.b.id === b.id))
+       .slice(0, 3 - recs.length).forEach(b => recs.push({ b: b, why: "está nos seus favoritos" }));
+  }
+  if (recs.length < 3){
+    all.filter(b => pct(b) < 100 && !recs.some(r => r.b.id === b.id))
+       .slice(0, 3 - recs.length).forEach(b => recs.push({ b: b, why: started.length ? "novidade de outra área para variar" : "para começar agora" }));
+  }
+  return recs.slice(0, 3);
+}
+function escutaGreeting(){
+  const fn = escutaFirstName();
+  return (fn ? "Olá, " + fn + "! " : "Olá! ") + "Sou a " + ASSISTANT_NAME + ", a assistente da sua biblioteca. Recomendo o próximo livro pelo seu histórico, tiro dúvidas sobre os livros do catálogo e te levo às áreas do app. Toque numa sugestão abaixo ou escreva sua pergunta.";
+}
+function escutaRecsMsg(){
+  const recs = escutaRecommend();
+  if (!recs.length) return { text: "Você já concluiu tudo o que está no catálogo por aqui. Quando o administrador publicar livros novos, eles aparecem na tela inicial.", acts: [] };
+  return { text: "Pelo seu histórico, minha sugestão é:\n" + recs.map((r, i) => (i + 1) + ". " + r.b.title + " — " + r.why + ".").join("\n"),
+           acts: recs.map(r => ({ label: "Abrir " + r.b.title, act: "open", id: r.b.id })) };
+}
+function escutaNorm(t){ return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+function escutaAnswer(raw){
+  const q = escutaNorm(raw); const all = visibleBooks();
+  const actsHome = [{ label: "Início", act: "tab", id: "home" }, { label: "Buscar", act: "tab", id: "search" }, { label: "Histórico", act: "tab", id: "history" }];
+  if (/\b(oi|ola|eae|bom dia|boa tarde|boa noite)\b/.test(q) && q.length < 30)
+    return { text: escutaGreeting(), acts: [] };
+  if (/quem e voce|seu nome|escuta/.test(q))
+    return { text: "Sou a " + ASSISTANT_NAME + ", a assistente desta biblioteca. Trabalho só com os dados reais do app: o catálogo, o seu histórico e os seus favoritos, salvos na sua conta neste aparelho.", acts: [] };
+  if (/recomend|o que (eu )?(leio|ouco|escuto)|proximo livro|sugest|sugira/.test(q)){
+    const r = escutaRecsMsg(); return r;
+  }
+  if (/quantos livros|quantidade de livros|total de livros/.test(q)){
+    const cats = {};
+    all.forEach(b => { const c = b.category || "Biblioteca"; cats[c] = (cats[c] || 0) + 1; });
+    return { text: "Hoje a biblioteca tem " + all.length + " livros no catálogo:\n" + Object.keys(cats).map(c => "· " + c + ": " + cats[c]).join("\n"), acts: actsHome };
+  }
+  if (/minimiz|tela apagada|segundo plano|bloquead|outro app|apagar a tela/.test(q))
+    return { text: "Nos livros com o botão “Ouvir com voz de IA”, o áudio continua tocando com o app minimizado e com a tela apagada. Os controles (pausar, voltar e avançar capítulo) aparecem na notificação de mídia e na tela de bloqueio do celular.", acts: [] };
+  if (/historico|onde parei|continuar|meu progresso/.test(q))
+    return { text: "Seu histórico fica na aba Histórico, aqui embaixo: tudo o que você ouviu ou leu, com a porcentagem concluída e o botão Continuar. A tela inicial também mostra a faixa “Continuar de onde parou”.", acts: [{ label: "Abrir Histórico", act: "tab", id: "history" }] };
+  if (/favorit/.test(q))
+    return { text: "Para favoritar, abra um livro e toque em “Adicionar aos favoritos”. Os favoritos aparecem na tela inicial, na faixa “Meus favoritos”.", acts: actsHome };
+  if (/ilustra|imagem|figura|desenho/.test(q)){
+    const com = all.filter(b => b.illustrations && b.illustrations.length);
+    if (com.length) return { text: "As ilustrações originais das edições aparecem dentro do leitor, na página correspondente do livro. Hoje têm ilustrações: " + com.map(b => b.title + " (" + b.illustrations.length + ")").join(", ") + ".",
+      acts: com.slice(0, 3).map(b => ({ label: "Abrir " + b.title, act: "open", id: b.id })) };
+    return { text: "Nenhum livro do catálogo tem ilustrações nesta versão.", acts: [] };
+  }
+  if (/destaque/.test(q)){
+    const hero = all.find(b => b.id === "o-caibalion") || all[0];
+    if (hero) return { text: "O destaque da tela inicial é “" + hero.title + "”, de " + hero.author + " (" + (hero.category || "") + "). " + (hero.description || ""), acts: [{ label: "Abrir " + hero.title, act: "open", id: hero.id }] };
+  }
+  if (/buscar|busca|procurar|achar um livro/.test(q))
+    return { text: "A busca fica na aba Buscar, aqui embaixo: digite o título ou o autor e toque no livro.", acts: [{ label: "Abrir Buscar", act: "tab", id: "search" }] };
+  // área/categoria citada
+  const cats = [];
+  all.forEach(b => { const c = b.category || "Biblioteca"; if (!cats.includes(c)) cats.push(c); });
+  for (const c of cats){
+    if (q.includes(escutaNorm(c))){
+      const inCat = all.filter(b => (b.category || "Biblioteca") === c);
+      return { text: "Na área " + c + " tem " + inCat.length + (inCat.length === 1 ? " livro" : " livros") + ":\n" + inCat.map(b => "· " + b.title + " — " + b.author).join("\n"),
+               acts: inCat.slice(0, 3).map(b => ({ label: "Abrir " + b.title, act: "open", id: b.id })) };
+    }
+  }
+  // livro ou autor citado
+  for (const b of all){
+    const t = escutaNorm(b.title), a = escutaNorm(b.author);
+    const hit = q.includes(t) || (t.split(" ").filter(w => w.length > 3).length && t.split(" ").filter(w => w.length > 3).every(w => q.includes(w))) || (a.length > 3 && q.includes(a));
+    if (hit) return { text: "“" + b.title + "”, de " + b.author + ".\n" + bookInfoLine(b) + (b.description ? "\n" + b.description : ""),
+                      acts: [{ label: "Abrir " + b.title, act: "open", id: b.id }].concat(b.chapters && b.chapters.length ? [{ label: "Ouvir agora", act: "play", id: b.id }] : [{ label: "Ler agora", act: "read", id: b.id }]) };
+  }
+  if (/capitulo/.test(q)){
+    const com = all.filter(b => b.chapters && b.chapters.length);
+    return { text: "Livros com capítulos em áudio (voz de IA):\n" + com.map(b => "· " + b.title + ": " + b.chapters.length + " capítulos").join("\n"), acts: com.slice(0, 3).map(b => ({ label: "Abrir " + b.title, act: "open", id: b.id })) };
+  }
+  if (/quanto tempo|duracao|demora/.test(q)){
+    const com = all.filter(b => b.chapters && b.chapters.length);
+    return { text: "Duração dos áudios por livro:\n" + com.map(b => "· " + b.title + ": " + fmt(bookDurTotal(b))).join("\n"), acts: [] };
+  }
+  return { text: "Consigo te ajudar com o que está no catálogo e no seu histórico: recomendar o próximo livro, contar os livros de cada área, explicar um livro específico (é só escrever o título ou o autor) e te levar às áreas do app. Experimente uma das sugestões abaixo.", acts: actsHome };
+}
+function escutaRender(){
+  const st = escutaStore(); const slot = document.getElementById("escutaMsgs");
+  slot.innerHTML = st.msgs.map(m =>
+    '<div class="eMsg ' + (m.who === "me" ? "me" : "bot") + '">' + esc(m.text) +
+    (m.acts && m.acts.length ? '<div class="eActs">' + m.acts.map((a, i) => '<button data-eact="' + i + '" class="' + (a.act === "open" ? "" : "alt") + '">' + esc(a.label) + '</button>').join("") + '</div>' : "") + '</div>'
+  ).join("");
+  slot.querySelectorAll(".eMsg").forEach((el, mi) => {
+    el.querySelectorAll("[data-eact]").forEach(btn => btn.onclick = () => {
+      const a = (st.msgs[mi].acts || [])[parseInt(btn.dataset.eact, 10)]; if (!a) return;
+      if (a.act === "open") openDetail(a.id);
+      else if (a.act === "play") openPlayer(a.id, (getProgress()[a.id] || {}).chapter || 0);
+      else if (a.act === "read") openReader(a.id);
+      else if (a.act === "tab") showTab(a.id);
+      if (a.act !== "tab") document.getElementById("escutaPanel").classList.add("hidden");
+    });
+  });
+  slot.scrollTop = slot.scrollHeight;
+  const chips = ["O que eu leio agora?", "Quantos livros tem?", "Como ouço com a tela apagada?", "Livros de Marketing", "Onde fica meu histórico?", "Livros com ilustrações"];
+  document.getElementById("escutaChips").innerHTML = chips.map(c => '<button>' + esc(c) + '</button>').join("");
+  document.querySelectorAll("#escutaChips button").forEach(btn => btn.onclick = () => escutaAsk(btn.textContent));
+}
+function escutaPush(who, text, acts){
+  const st = escutaStore(); st.msgs.push({ who: who, text: text, acts: acts || [] });
+  st.msgs = st.msgs.slice(-60); escutaSave(st); escutaRender();
+}
+function escutaAsk(text){
+  text = String(text || "").trim(); if (!text) return;
+  escutaPush("me", text, []);
+  const ans = escutaAnswer(text);
+  setTimeout(() => escutaPush("bot", ans.text, ans.acts), 180);
+}
+function escutaInit(){
+  document.getElementById("escutaName").textContent = ASSISTANT_NAME;
+  document.getElementById("escutaFabName").textContent = ASSISTANT_NAME;
+  const fab = document.getElementById("escutaFab"); fab.classList.remove("hidden");
+  const st = escutaStore();
+  if (!st.msgs.length){
+    escutaPush("bot", escutaGreeting(), []);
+    const r = escutaRecsMsg(); if (r.acts.length) escutaPush("bot", r.text, r.acts);
+  } else escutaRender();
+}
+document.getElementById("escutaClose").onclick = () => document.getElementById("escutaPanel").classList.add("hidden");
+document.getElementById("escutaSend").onclick = () => { const i = document.getElementById("escutaInput"); escutaAsk(i.value); i.value = ""; };
+document.getElementById("escutaInput").addEventListener("keydown", e => { if (e.key === "Enter"){ escutaAsk(e.target.value); e.target.value = ""; } });
+(function(){
+  // Bolha arrastável: arrastar move; tocar (sem arrastar) abre/fecha o painel.
+  const fab = document.getElementById("escutaFab"); let sx = 0, sy = 0, moved = false, pid = null;
+  try{ const pos = LS.get("escuta_pos", null); if (pos && pos.x != null){ fab.style.left = pos.x + "px"; fab.style.top = pos.y + "px"; fab.style.right = "auto"; fab.style.bottom = "auto"; } }catch(e){}
+  fab.addEventListener("pointerdown", e => { pid = e.pointerId; sx = e.clientX; sy = e.clientY; moved = false; fab.setPointerCapture(pid); });
+  fab.addEventListener("pointermove", e => {
+    if (pid === null || e.pointerId !== pid) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (!moved && Math.hypot(dx, dy) < 6) return;
+    moved = true;
+    const r = fab.getBoundingClientRect();
+    const x = Math.max(4, Math.min(window.innerWidth - r.width - 4, r.left + dx));
+    const y = Math.max(4, Math.min(window.innerHeight - r.height - 4, r.top + dy));
+    fab.style.left = x + "px"; fab.style.top = y + "px"; fab.style.right = "auto"; fab.style.bottom = "auto";
+    sx = e.clientX; sy = e.clientY;
+  });
+  fab.addEventListener("pointerup", e => {
+    if (e.pointerId !== pid) return; pid = null;
+    if (moved){ try{ const r = fab.getBoundingClientRect(); LS.set("escuta_pos", { x: Math.round(r.left), y: Math.round(r.top) }); }catch(err){} return; }
+    const p = document.getElementById("escutaPanel"); p.classList.toggle("hidden");
+    if (!p.classList.contains("hidden")) escutaRender();
+  });
+})();
+
 /* ---------- LOGIN ---------- */
 function renderSavedAccounts(){
   const list = LS.get("saved_accounts", []);
@@ -542,13 +749,21 @@ function catRow(c, list){
   if (!inCat.length) return "";
   return '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + inCat.map(bookCard).join("") + '</div>';
 }
+function heroHTML(hero){
+  // Destaque genérico (build 20261218.8): lê a capa e as ilustrações reais
+  // do livro destacado (coverImg + illustrations[] dos dados do livro).
+  const gal = Array.isArray(hero.illustrations) ? hero.illustrations : [];
+  const strip = gal.length ?
+    '<div class="heroStrip">' + gal.map(im => '<figure><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração de ' + esc(hero.title) + '">' + (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>').join("") + '</div>' : "";
+  const cover = hero.coverImg ? '<div class="heroCover"><img src="' + esc(hero.coverImg) + '" alt="Capa de ' + esc(hero.title) + '"></div>' : "";
+  return '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p>' + cover + strip + '<button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>';
+}
 function renderHome(){
   renderThemeChips();
   const all = visibleBooks();
   const list = currentTheme === "Todos" ? all : all.filter(b => (b.category || "") === currentTheme);
   const hero = currentTheme === "Todos" ? (all.find(b => b.id === "o-caibalion") || all[0]) : list[0];
-  document.getElementById("heroSlot").innerHTML = hero ?
-    '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>' : '<p class="empty">Nenhum livro publicado ainda neste tema.</p>';
+  document.getElementById("heroSlot").innerHTML = hero ? heroHTML(hero) : '<p class="empty">Nenhum livro publicado ainda neste tema.</p>';
   if (hero) document.getElementById("heroOpen").onclick = () => openDetail(hero.id);
   const prog = getProgress();
   const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100);
@@ -592,15 +807,13 @@ function openDetail(id){
     (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
     (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir com voz de IA</button><p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>' : "") +
-    (hasText ? '<button class="btn gold" id="dNarrate">Ouvir</button><p class="small" style="text-align:center;margin-top:6px">Narração do aparelho · usa a voz instalada no seu celular (' + (b.category === "Cordel" ? "ritmo de contador de causo" : "voz grave e pausada") + ')</p>' : "") +
     (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
     '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
     (!hasAudio && !hasEbook && !b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
-    (hasText ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler e ouvir</p>' : "") +
+    (hasText ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler</p>' : "") +
     (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span>Ouvir ›</span></button>').join("") : "");
   const play = document.getElementById("dPlay"); if (play) play.onclick = () => openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0);
-  const narr = document.getElementById("dNarrate"); if (narr) narr.onclick = () => { openReader(b.id); startNarration(); };
   const read = document.getElementById("dRead"); if (read) read.onclick = () => openReader(b.id);
   const fav = document.getElementById("dFav"); if (fav) fav.onclick = () => { const on = toggleFavorite(b.id); fav.textContent = on ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos"; toast(on ? "Adicionado aos seus favoritos." : "Removido dos favoritos."); };
   document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = () => openPlayer(b.id, parseInt(el.dataset.chap, 10)));
@@ -628,7 +841,6 @@ function resumeAbsolute(b, p){
   return chapterStart(b, ci) + (p.seconds || 0);
 }
 function openPlayer(id, chapIdx){
-  stopNarration();
   currentBook = books.find(b => b.id === id); if (!currentBook || !currentBook.chapters.length) return;
   const b = currentBook; const p = getProgress()[id] || {};
   if (isSingleFile(b)){
@@ -704,7 +916,7 @@ document.querySelectorAll("#speedRow button").forEach(b => b.onclick = () => {
   audio.playbackRate = parseFloat(b.dataset.speed);
 });
 document.getElementById("btnPlayerBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
-/* ---------- MEDIA SESSION + BACKGROUND PLAYBACK (build 20261218.7) ----------
+/* ---------- MEDIA SESSION + BACKGROUND PLAYBACK (build 20261218.8) ----------
    The MP3 player uses ONE persistent <audio id="audioEl"> element for every
    book and chapter, and NOTHING in this app pauses it on visibilitychange
    (the only visibilitychange handler just re-checks for updates when the app
@@ -759,7 +971,10 @@ function renderPage(){
   document.getElementById("rTitle").textContent = b.title;
   if (!pages.length){ document.getElementById("readerText").textContent = "Conteúdo será adicionado pelo administrador."; document.getElementById("rPageInfo").textContent = ""; return; }
   currentPage = Math.max(0, Math.min(currentPage, pages.length - 1));
-  const el = document.getElementById("readerText"); el.style.fontSize = fontSize + "px"; el.textContent = pages[currentPage];
+  const el = document.getElementById("readerText"); el.style.fontSize = fontSize + "px";
+  const figs = (b.pageImages && Array.isArray(b.pageImages[currentPage])) ? b.pageImages[currentPage] : (b.pageImages && Array.isArray(b.pageImages[String(currentPage)])) ? b.pageImages[String(currentPage)] : [];
+  el.innerHTML = figs.map(im => '<figure class="readerFig"><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração da edição original de ' + esc(b.title) + '">' + (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>').join("") + '<div class="readerPageText"></div>';
+  el.querySelector(".readerPageText").textContent = pages[currentPage];
   document.getElementById("rPageInfo").textContent = "Página " + (currentPage + 1) + " de " + pages.length;
   setProgress(b.id, { page: currentPage, type: "ebook" });
 }
@@ -767,162 +982,7 @@ document.getElementById("btnPagePrev").onclick = () => { currentPage--; renderPa
 document.getElementById("btnPageNext").onclick = () => { currentPage++; renderPage(); };
 document.getElementById("btnFontMinus").onclick = () => { fontSize = Math.max(13, fontSize - 1); renderPage(); };
 document.getElementById("btnFontPlus").onclick = () => { fontSize = Math.min(24, fontSize + 1); renderPage(); };
-document.getElementById("btnReaderBack").onclick = () => { stopNarration(); if (currentBook) openDetail(currentBook.id); else showTab("home"); };
-/* ---------- NARRATION (device voice, humanized per-area profiles) ----------
-   Two honest listening modes in this app:
-   - "Áudio com voz de IA": pre-rendered neural MP3 files (player, chapters).
-   - "Narração do aparelho": this section — speechSynthesis of the device,
-     improved with MALE-ONLY voice selection (admin rule: only male pt-BR
-     voices are accepted; see pickNarratorVoice), stanza/sentence chunking
-     and real pauses between chunks. Per-area profiles:
-     Cordel = contador de causo (slower, longer pauses between stanzas);
-     other areas = grave, paused narrator. No regional accent is promised:
-     free voices are neutral pt-BR. */
-let narr = { active: false, paused: false, bookId: null, page: -1, chunks: [], ci: 0, timer: null, prof: null };
-let voiceCache = [];
-function refreshVoices(){ try{ voiceCache = speechSynthesis.getVoices() || []; }catch(e){ voiceCache = []; } }
-if ("speechSynthesis" in window){ try{ refreshVoices(); speechSynthesis.onvoiceschanged = refreshVoices; }catch(e){} }
-/* MALE VOICES ONLY (admin rule, build 20261218.7): the device narration
-   accepts only male pt-BR voices (e.g. Microsoft Antonio and other male
-   voices installed on the device). Female voices are never selected.
-   If the device has NO identifiable male pt-BR voice, the least high-pitched
-   option available is used with an extra-low pitch — the app does not
-   promise a male voice the device does not have. */
-const MALE_VOICE_RE = /ant[oô]nio|antonio|daniel|felipe|ricardo|paulo|marcos|lucas|rafael|thiago|tiago|bruno|diego|fernando|gustavo|leonardo|rodrigo|andr[eé]|carlos|jo[aã]o|jorge|miguel|pedro|raul|ot[aá]vio|humberto|masculin|\bmale\b|\bhomem\b/;
-const FEMALE_VOICE_RE = /francisca|maria|luciana|vit[oó]ria|camila|fernanda|beatriz|larissa|let[ií]cia|bruna|aline|raquel|patr[ií]cia|fernanda|gabriela|manuela|rafaela|carolina|juliana|j[uú]lia|\bana\b|feminin|\bfemale\b|\bmulher\b|\bwoman\b/;
-let narrVoicePitchMul = 1;
-function pickNarratorVoice(){
-  try{
-    const vs = (voiceCache && voiceCache.length) ? voiceCache : (speechSynthesis.getVoices() || []);
-    const ptBR = vs.filter(v => /^pt[-_]BR/i.test(v.lang || ""));
-    const pool = ptBR.length ? ptBR : vs.filter(v => /^pt/i.test(v.lang || ""));
-    if (!pool.length){ narrVoicePitchMul = 0.55; return null; }
-    const score = v => {
-      const n = (v.name || "").toLowerCase(); let s = 0;
-      if (n.indexOf("google") >= 0) s += 50;
-      if (/neural|natural|premium|enhanced|plus/.test(n)) s += 30;
-      if (n.indexOf("microsoft") >= 0) s += 20;
-      if (v.localService === false) s += 5;
-      return s;
-    };
-    const byScore = (a, b) => score(b) - score(a);
-    const male = pool.filter(v => MALE_VOICE_RE.test((v.name || "").toLowerCase()));
-    if (male.length){ narrVoicePitchMul = 1; return male.sort(byScore)[0]; }
-    const unknown = pool.filter(v => !FEMALE_VOICE_RE.test((v.name || "").toLowerCase()));
-    if (unknown.length){ narrVoicePitchMul = 0.8; return unknown.sort(byScore)[0]; }
-    // Only female-named voices exist on this device: use the best one with
-    // the lowest pitch available instead of promising a male voice.
-    narrVoicePitchMul = 0.55;
-    return pool.slice().sort(byScore)[0];
-  }catch(e){ return null; }
-}
-function narrProfile(b){
-  if (b && b.category === "Ocultismo")
-    return { rate: 0.87, pitch: 0.55, pauseSentence: 500, pauseStanza: 1100, label: "voz grave e pausada, ritmo solene" };
-  if (b && b.category === "Cordel")
-    return { rate: 0.85, pitch: 0.95, pauseSentence: 450, pauseStanza: 1250, label: "ritmo de contador de causo, pausado entre as estrofes" };
-  return { rate: 0.92, pitch: 0.6, pauseSentence: 400, pauseStanza: 850, label: "voz grave e pausada" };
-}
-function buildChunks(text, prof){
-  const chunks = [];
-  const stanzas = String(text || "").split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
-  for (const st of stanzas){
-    const lines = st.split(/\n/).map(s => s.trim()).filter(Boolean);
-    if (lines.length >= 3){
-      chunks.push({ text: lines.join("\n"), pause: prof.pauseStanza });
-    } else {
-      const flat = st.replace(/\s+/g, " ");
-      const sents = flat.match(/[^.!?…]+[.!?…]+["”'»)]?\s*|[^.!?…]+$/g) || [flat];
-      let buf = "";
-      for (const s of sents){
-        if (buf && (buf + s).length > 220){ chunks.push({ text: buf.trim(), pause: prof.pauseSentence }); buf = s; }
-        else buf += s;
-      }
-      if (buf.trim()) chunks.push({ text: buf.trim(), pause: prof.pauseStanza });
-    }
-  }
-  return chunks.length ? chunks : [{ text: String(text || ""), pause: prof.pauseStanza }];
-}
-function narrStatus(msg){ const el = document.getElementById("narrStatus"); if (el) el.textContent = msg; }
-function narrStatusNow(){
-  const b = currentBook; if (!b) return;
-  const pages = b.ebookPages || [];
-  narrStatus("Narrando a página " + (narr.page + 1) + " de " + pages.length + " · Narração do aparelho · " + (narr.prof ? narr.prof.label : ""));
-}
-function startNarration(){
-  if (!("speechSynthesis" in window)){ toast("Este aparelho não tem narração por voz."); return; }
-  if (!currentBook || !(currentBook.ebookPages || []).length){ toast("Este livro ainda não tem texto para narrar."); return; }
-  narratePage(currentPage);
-}
-function narratePage(idx){
-  const b = currentBook; if (!b) return;
-  const pages = b.ebookPages || [];
-  if (idx < 0 || idx >= pages.length){ stopNarration(); return; }
-  if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
-  try{ speechSynthesis.cancel(); }catch(e){}
-  currentPage = idx; renderPage();
-  const prof = narrProfile(b);
-  narr = { active: true, paused: false, bookId: b.id, page: idx, chunks: buildChunks(pages[idx], prof), ci: 0, timer: null, prof: prof };
-  document.getElementById("readerText").classList.add("narrating");
-  document.getElementById("btnNarrPlay").textContent = "Ouvindo…";
-  narrStatusNow();
-  setProgress(b.id, { page: idx, type: "narracao" });
-  speakChunk();
-}
-function speakChunk(){
-  if (!narr.active || narr.paused) return;
-  const b = currentBook; if (!b || narr.bookId !== b.id) return;
-  if (narr.ci >= narr.chunks.length){
-    const pages = b.ebookPages || [];
-    if (narr.page + 1 < pages.length){ narratePage(narr.page + 1); }
-    else { setProgress(b.id, { page: narr.page, type: "narracao", pct: 100 }); stopNarration(); narrStatus("Narração concluída."); toast("Você terminou de ouvir este livro."); }
-    return;
-  }
-  const c = narr.chunks[narr.ci];
-  const u = new SpeechSynthesisUtterance(c.text);
-  const voice = pickNarratorVoice();
-  if (voice){ u.voice = voice; u.lang = voice.lang || "pt-BR"; } else u.lang = "pt-BR";
-  u.pitch = Math.max(0.5, Math.min(2, narr.prof.pitch * narrVoicePitchMul)); u.rate = narr.prof.rate;
-  u.onend = () => {
-    if (!narr.active || narr.paused) return;
-    narr.ci++;
-    narr.timer = setTimeout(speakChunk, c.pause);
-  };
-  u.onerror = (ev) => {
-    if (!narr.active) return;
-    if (ev && (ev.error === "interrupted" || ev.error === "canceled")) return;
-    narr.ci++;
-    narr.timer = setTimeout(speakChunk, 250);
-  };
-  try{ speechSynthesis.speak(u); }catch(e){ narrStatus("A narração foi interrompida neste aparelho."); }
-}
-function stopNarration(){
-  narr.active = false; narr.paused = false; narr.page = -1; narr.chunks = []; narr.ci = 0;
-  if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
-  if ("speechSynthesis" in window){ try{ speechSynthesis.cancel(); }catch(e){} }
-  const rt = document.getElementById("readerText"); if (rt) rt.classList.remove("narrating");
-  const bp = document.getElementById("btnNarrPlay"); if (bp) bp.textContent = "Ouvir";
-  narrStatus("");
-}
-document.getElementById("btnNarrPlay").onclick = () => {
-  if (narr.active && narr.paused && "speechSynthesis" in window){
-    narr.paused = false;
-    try{ speechSynthesis.resume(); }catch(e){}
-    if (!speechSynthesis.speaking && !speechSynthesis.pending) speakChunk();
-    narrStatusNow();
-    return;
-  }
-  startNarration();
-};
-document.getElementById("btnNarrPause").onclick = () => {
-  if (narr.active && "speechSynthesis" in window){
-    narr.paused = true;
-    if (narr.timer){ clearTimeout(narr.timer); narr.timer = null; }
-    try{ speechSynthesis.pause(); }catch(e){}
-    narrStatus("Narração pausada na página " + (narr.page + 1) + ". Toque em Ouvir para continuar daqui.");
-  }
-};
-document.getElementById("btnNarrStop").onclick = () => { stopNarration(); narrStatus("Narração parada. Seu lugar ficou salvo."); };
+document.getElementById("btnReaderBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
 /* ---------- HISTORY ---------- */
 function renderHistory(){
   const prog = getProgress(); const slot = document.getElementById("historySlot");
@@ -1051,6 +1111,7 @@ function enterApp(){
   document.getElementById("pEmail").textContent = session.email || "";
   document.getElementById("pRole").textContent = isAdmin() ? "Conta administradora: você pode adicionar e gerenciar os livros." : "Conta de ouvinte e leitor.";
   showTab("home");
+  escutaInit();
 }
 if (session && session.email) enterApp();
 

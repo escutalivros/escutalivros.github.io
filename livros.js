@@ -187,7 +187,9 @@ window.LIVROS = [
    "Coloque em prática aquilo que aprendeu até aqui! Ajuste sua rota, suas crenças e vá cuidar da sua vida!\n\nTarefa para salvar o ano de 202 Crie uma distração para uma situação emocional que lhe dá pavor: Por exemplo, se você se desestabiliza emocionalmente quando alguém lhe desmoraliza ou humilha, instale um driver para ser acionado sempre que isso ocorrer Leia o Livro Pai Rico, Pai Pobre e encontre 5 fundamentos e ensine para as pessoas.",
    "Conclusão Estamos no início da jornada. Essa frase parece não combinar com a conclusão, mas a verdade é que a jornada para sair das dívidas e tornar-se um milionário está apenas começando. Espero que eu tenha plantado a semente da exponencialidade em sua mente, visto que a chave para essa mudança reside em sua própria mente.\n\nVocê aprendeu que a transformação começa pela decisão. Seu posicionamento atual e as ações que tomará nos próximos dias podem determinar não apenas como finalizará este ano, mas também programar os anos que virão. Você pode contar comigo nesta busca por códigos e estratégias que o ajudarão a crescer. Não se esqueça de que prosperidade não é sobre dinheiro, é sobre crescer.",
    "Durante a leitura você foi apresentado a um personagem bíblico que serve como modelo para superar adversidades e despertar para uma nova realidade de prosperidade, riqueza e honra - José do Egito. Você também pode se tornar o “José do Egito” em sua própria vida, alguém que avança, que é um general e convoca um exército para subir de nível com ele. Este é o momento de aplicar a sua energia para o seu propósito, o momento de estudar o que faz sentido agora para você prosperar. Conte comigo! TMJADF"
-  ]
+  ],
+  "pageImages": {},
+  "illustrations": []
  },
  {
   "id": "mais-esperto-que-o-diabo",
@@ -662,7 +664,9 @@ window.LIVROS = [
    "Aprendemos que devemos planejar, planejar e, quando estiver tudo planejado, devemos planejar mais ainda. Entretanto, isso nos leva à concretização de nossas metas? Ou seria mais inteligente estabelecermos um objetivo principal e aproveitarmos todas as oportunidades que aparecem em nosso caminho? Já dizia Zoroastro: “Conhece-te a ti mesmo e conhecerás a Deus e a todo o universo”. O verdadeiro sentido da vida, que vem sendo buscado pelos maçons, rosa-cruzes, illuminati e demais ordens e religiões de todo o universo, certamente não está impresso em nenhum livro, mas aqueles que tiverem a coragem de vencer os",
    "seus medos e se arriscarem na aventura da busca pessoal provavelmente encontrarão a verdade. E ela, por certo, estará mais perto do que jamais imaginaram. Seja qual for o mapa utilizado para encontrar o caminho, a Bíblia, a Torá, o Alcorão, os Vedas, ou todos os demais livros sagrados das religiões, não podemos esquecer nunca que eles são somente o mapa e não o território, e que a mensagem é muito mais importante que o fato histórico. A mensagem contém em si mesma a sua própria verdade. Entretanto, ela somente passa a ter real existência se for praticada e se servir para fazer com que todos os homens e mulheres deste mundo possam viver o pleno sucesso. Que, por sua vez, não se trata de acumulação de riquezas materiais, mas sim do tributo à alegria, à simplicidade e à tão desejada paz de espírito. Este livro foi um presente deixado pelo Dr. Napoleon Hill ao mundo. Ficou 73 anos escondido, por motivos não tão bem esclarecidos, mas o fato é que a mensagem é viva e cabe a cada um de nós interpretar baseado em nossas próprias experiências de vida.",
    "Quando perguntaram a Napoleon Hill se a entrevista havia sido efetivamente feita com a presença do Diabo, ele respondeu: “Após a leitura do livro, cabe a cada um tirar as próprias conclusões. Mais ouro já foi extraído dos pensamentos dos homens e mulheres deste mundo do que em todas as minas existentes em todos os tempos no planeta Terra”. Faça a sua parte! Faça deste livro seu livro de cabeceira e dê um exemplar de presente àquela pessoa que você mais estima. Que assim seja! Sincera e fraternalmente, M. CONTE JR."
-  ]
+  ],
+  "pageImages": {},
+  "illustrations": []
  },
  {
   "id": "inteligencia-emocional",
@@ -671,7 +675,7 @@ window.LIVROS = [
   "category": "Desenvolvimento Pessoal",
   "color": "navy",
   "cover": "cover-inteligencia-emocional.jpg",
-  "description": "A teoria revolucionária que redefine o que é ser inteligente. Daniel Goleman apresenta o cérebro emocional, a natureza da inteligência emocional e suas aplicações no casamento, no trabalho e na educação, até a alfabetização emocional. Edição brasileira da Objetiva. Texto completo para ler no app e ouvir com a narração do aparelho.",
+  "description": "A teoria revolucionária que redefine o que é ser inteligente. Daniel Goleman apresenta o cérebro emocional, a natureza da inteligência emocional e suas aplicações no casamento, no trabalho e na educação, até a alfabetização emocional. Edição brasileira da Objetiva. Texto completo para ler no app.",
   "source": "Edição brasileira (Objetiva) · arquivo enviado pelo administrador",
   "chapters": [],
   "pages": [
@@ -1665,6 +1669,22 @@ window.LIVROS = [
    "7. A transição para a escola primária e média: David Hamburg, Today’s Children: Creating a Future for a Generation in Crisis (Nova York: Times Books). 8. Hamburg, Today’s Children, p. 171-172. 9. Hamburg, Today’s Children, p. 182. 10. Entrevistei Linda Lantieri para o The New York Times (3 de março de 1992). 11. Programas de alfabetização emocional como prevenção primária: Hawkins e outros, Communities That Care. 12. Escolas como comunidades que se envolvem: Hawkins e outros, Communities That Care. 13. História da menina que não estava grávida: Roger P. Weisberg e outros, “Promoting Positive Social Development and Health Practice in Young Urban Adolescents”, em M. J. Elias (ed.), Social Decision-making in the Middle School (Gaithersburg, MD: Aspen Publishers, 1992). 14. Formação de caráter e conduta moral: Amitai Etzioni, The Spirit of Community (Nova York: Crown, 1993). 15. Lições morais: Steven C. Rockefeller, John Dewey: Religious Faith and Democratic Humanism (Nova York: Columbia University Press, 1991).",
    "16. Agindo direito com os outros: Thomas Lickona, Educating for Character (Nova York: Bantam, 1991). 17. Os anos de democracia: Francis Moore Lappe e Paul Manin DuBois, The Quickening of America (São Francisco: Jossey-Bass, 1994). 18. Cultivando o caráter: Amitai Etzioni e outros, Character Building for a Democratic, Civil Society (Washington, DC: The Communitarian Network, 1994). 19. Aumento de 3% nas taxas de assassinato: “Murders Across Nation Rise by 3 Percent, but Overall Violent Crime Is Down”, The New York Times (2 de maio de 1994). 20. Aumento de crimes entre jovens: “Serious Crimes by Juveniles Soar”. Associated Press (2 de julho de 1994). Apêndice B: Características da Mente Emocional 1. Escrevi sobre o modelo do “inconsciente experiencial” de Seymour Epstein várias vezes no New York Times, e grande parte deste resumo se baseia em conversas com ele, cartas dele para mim, seu artigo “Integration of the Cognitive and Psychodynamic Unconscious” (American Psychologist 44 [1994]) e seu livro com Archie Brodsky, You’re Smarter Than You Think (Nova York: Simon & Schuster, 1993).",
    "Embora seu modelo da mente experiencial informe o meu da “mente emocional”, dei minha própria interpretação. 2. Paul Ekman, “An Argument for the Basic Emotions”, Cognition and Emotion, 6, 1992, p. 175. A lista das características que distinguem as emoções é um pouco mais longa, mas estas são as que nos interessam aqui. 3. Ekman, op cit., p. 187. 4. Ekman, op cit., p. 189. 5. Epstein, 1993, p. 55. 6. J. Toobey e L. Cosmides, “The Past Explains the Present: Emotional Adaptations and the Structure of Ancestral\n\nEnvironments”, Ethology and Sociobiology, 11, p. 418-419. 7. Embora possa parecer evidente por si mesmo que cada emoção tem seu próprio padrão biológico, não é assim para os que estudam a psicofisiologia da emoção. Continua havendo um debate altamente técnico sobre se a estimulação emocional é basicamente a mesma para todas as emoções, ou se se podem extrair padrões únicos. Sem entrar nos detalhes do debate, apresentei a posição dos que ficam com perfis biológicos únicos para cada emoção principal."
+  ],
+  "pageImages": {
+   "89": [
+    {
+     "src": "img/inteligencia-emocional/ilustracao-01.jpg",
+     "caption": "",
+     "pdfPage": 49
+    }
+   ]
+  },
+  "illustrations": [
+   {
+    "src": "img/inteligencia-emocional/ilustracao-01.jpg",
+    "caption": "",
+    "pdfPage": 49
+   }
   ]
  },
  {
@@ -1766,6 +1786,416 @@ window.LIVROS = [
    "Exercício prático criado pela editora com base nos exemplos destacados no livro e nos comentários do publicitário Jack Trout acerca da obra.\n\nAPLIQUE ESSE EXERCÍCIO A CADA IDEIA OU SOLUÇÃO QUE LHE VIER À MENTE.\n\nÀ primeira vista — Quando você olhar para a solução proposta, vai enxergar tudo com clareza. Não parecerá uma solução mágica; no entanto, homens e mulheres, ao vê-la, entenderão perfeitamente, acreditarão que vai dar certo mesmo antes de testar. Ela se comunica com as pessoas? — Você precisa ter certeza de que, mesmo antes de implantada, a ideia dará certo, pois ela se comunica com a realidade das pessoas, de variada escolaridade, de várias faixas etárias e sociais. E será simples de explicar, sem embaraços, sofisticação ou constrangimentos. Curto, objetivo, simples — Imagine explicar a ideia para uma criança. Escreva a ideia e pense se, ao mostrar para uma criança, ela entenderia. Se você concluir que não, mesmo que esteja no caminho certo, significa que a ideia não é tão óbvia ou a proposta não está suficientemente amadurecida.",
    "Efeito eureca — É quando você mostra uma ideia e os olhos de todos ao seu redor brilham. Pode estar diante de uma plateia barulhenta, mas todos silenciam e passam a prestar atenção. Não há nada de fenomenal no que você disse; no entanto, você encontrou algo, uma solução ou ideia que faz sentido imediato para todo o mundo. E parece tão simples, e ninguém entende por que demorou tanto para surgir algo assim. O timming é correto? — Muitas ideias podem ser excelentes, mas talvez cheguem antes ou depois de seu tempo. As variáveis não são controladas facilmente. Há inúmeros casos de ideias ótimas que foram lançadas e naufragaram. Depois, são relançadas por outras pessoas e alcançam enorme sucesso. O timming é tudo. Não se antecipe nem se atrase demais. Como saber o momento correto? Estará antecipado quando as pessoas gostarem da proposta, mas pensarem em alguns constrangimentos que podem ocorrer para alcançar o público. Atrasado, se não parecer novo, original. É obvio!",
    "Sobre o autor ROBERT R. UPDEGRAFF (1889-1977), foi coaching de executivos de empresas gigantes como a General Foods, a John Hancock Mutual Life, a Kellog, a Lever Brothers (atual Unilever) e a Westinghouse. Publicou inúmeros artigos na imprensa, dentre eles os que deram origem a este livro, e contribuiu para inúmeros jornais e revistas, sendo assíduo na Reader’s Digest.\n\nASSINE NOSSA NEWSLETTER E RECEBA INFORMAÇÕES DE TODOS OS LANÇAMENTOS www.faroeditorial.com.br"
+  ],
+  "pageImages": {
+   "0": [
+    {
+     "src": "img/adams-obvio/ilustracao-01.jpg",
+     "caption": "",
+     "pdfPage": 14
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-02.jpg",
+     "caption": "",
+     "pdfPage": 15
+    }
+   ],
+   "2": [
+    {
+     "src": "img/adams-obvio/ilustracao-03.jpg",
+     "caption": "",
+     "pdfPage": 16
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-04.jpg",
+     "caption": "",
+     "pdfPage": 18
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-05.jpg",
+     "caption": "",
+     "pdfPage": 19
+    }
+   ],
+   "3": [
+    {
+     "src": "img/adams-obvio/ilustracao-06.jpg",
+     "caption": "",
+     "pdfPage": 20
+    }
+   ],
+   "6": [
+    {
+     "src": "img/adams-obvio/ilustracao-07.jpg",
+     "caption": "",
+     "pdfPage": 23
+    }
+   ],
+   "11": [
+    {
+     "src": "img/adams-obvio/ilustracao-08.jpg",
+     "caption": "",
+     "pdfPage": 27
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-09.jpg",
+     "caption": "",
+     "pdfPage": 29
+    }
+   ],
+   "13": [
+    {
+     "src": "img/adams-obvio/ilustracao-10.jpg",
+     "caption": "",
+     "pdfPage": 30
+    }
+   ],
+   "16": [
+    {
+     "src": "img/adams-obvio/ilustracao-11.jpg",
+     "caption": "",
+     "pdfPage": 32
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-12.jpg",
+     "caption": "",
+     "pdfPage": 33
+    }
+   ],
+   "18": [
+    {
+     "src": "img/adams-obvio/ilustracao-13.jpg",
+     "caption": "",
+     "pdfPage": 34
+    }
+   ],
+   "19": [
+    {
+     "src": "img/adams-obvio/ilustracao-14.jpg",
+     "caption": "",
+     "pdfPage": 35
+    }
+   ],
+   "20": [
+    {
+     "src": "img/adams-obvio/ilustracao-15.jpg",
+     "caption": "",
+     "pdfPage": 36
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-16.jpg",
+     "caption": "",
+     "pdfPage": 38
+    }
+   ],
+   "22": [
+    {
+     "src": "img/adams-obvio/ilustracao-17.jpg",
+     "caption": "",
+     "pdfPage": 39
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-18.jpg",
+     "caption": "",
+     "pdfPage": 40
+    }
+   ],
+   "25": [
+    {
+     "src": "img/adams-obvio/ilustracao-19.jpg",
+     "caption": "",
+     "pdfPage": 42
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-20.jpg",
+     "caption": "",
+     "pdfPage": 43
+    }
+   ],
+   "27": [
+    {
+     "src": "img/adams-obvio/ilustracao-21.jpg",
+     "caption": "",
+     "pdfPage": 45
+    }
+   ],
+   "28": [
+    {
+     "src": "img/adams-obvio/ilustracao-22.jpg",
+     "caption": "",
+     "pdfPage": 46
+    }
+   ],
+   "32": [
+    {
+     "src": "img/adams-obvio/ilustracao-23.jpg",
+     "caption": "",
+     "pdfPage": 49
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-24.jpg",
+     "caption": "",
+     "pdfPage": 51
+    }
+   ],
+   "34": [
+    {
+     "src": "img/adams-obvio/ilustracao-25.jpg",
+     "caption": "",
+     "pdfPage": 53
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-26.jpg",
+     "caption": "",
+     "pdfPage": 54
+    }
+   ],
+   "36": [
+    {
+     "src": "img/adams-obvio/ilustracao-27.jpg",
+     "caption": "",
+     "pdfPage": 55
+    }
+   ],
+   "39": [
+    {
+     "src": "img/adams-obvio/ilustracao-28.jpg",
+     "caption": "",
+     "pdfPage": 57
+    }
+   ],
+   "40": [
+    {
+     "src": "img/adams-obvio/ilustracao-29.jpg",
+     "caption": "",
+     "pdfPage": 59
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-30.jpg",
+     "caption": "",
+     "pdfPage": 60
+    }
+   ],
+   "43": [
+    {
+     "src": "img/adams-obvio/ilustracao-31.jpg",
+     "caption": "",
+     "pdfPage": 62
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-32.jpg",
+     "caption": "",
+     "pdfPage": 63
+    }
+   ],
+   "44": [
+    {
+     "src": "img/adams-obvio/ilustracao-33.jpg",
+     "caption": "",
+     "pdfPage": 65
+    }
+   ],
+   "45": [
+    {
+     "src": "img/adams-obvio/ilustracao-34.jpg",
+     "caption": "",
+     "pdfPage": 67
+    },
+    {
+     "src": "img/adams-obvio/ilustracao-35.jpg",
+     "caption": "",
+     "pdfPage": 69
+    }
+   ],
+   "46": [
+    {
+     "src": "img/adams-obvio/ilustracao-36.jpg",
+     "caption": "",
+     "pdfPage": 70
+    }
+   ]
+  },
+  "illustrations": [
+   {
+    "src": "img/adams-obvio/ilustracao-01.jpg",
+    "caption": "",
+    "pdfPage": 14
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-02.jpg",
+    "caption": "",
+    "pdfPage": 15
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-03.jpg",
+    "caption": "",
+    "pdfPage": 16
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-04.jpg",
+    "caption": "",
+    "pdfPage": 18
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-05.jpg",
+    "caption": "",
+    "pdfPage": 19
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-06.jpg",
+    "caption": "",
+    "pdfPage": 20
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-07.jpg",
+    "caption": "",
+    "pdfPage": 23
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-08.jpg",
+    "caption": "",
+    "pdfPage": 27
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-09.jpg",
+    "caption": "",
+    "pdfPage": 29
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-10.jpg",
+    "caption": "",
+    "pdfPage": 30
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-11.jpg",
+    "caption": "",
+    "pdfPage": 32
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-12.jpg",
+    "caption": "",
+    "pdfPage": 33
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-13.jpg",
+    "caption": "",
+    "pdfPage": 34
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-14.jpg",
+    "caption": "",
+    "pdfPage": 35
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-15.jpg",
+    "caption": "",
+    "pdfPage": 36
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-16.jpg",
+    "caption": "",
+    "pdfPage": 38
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-17.jpg",
+    "caption": "",
+    "pdfPage": 39
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-18.jpg",
+    "caption": "",
+    "pdfPage": 40
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-19.jpg",
+    "caption": "",
+    "pdfPage": 42
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-20.jpg",
+    "caption": "",
+    "pdfPage": 43
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-21.jpg",
+    "caption": "",
+    "pdfPage": 45
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-22.jpg",
+    "caption": "",
+    "pdfPage": 46
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-23.jpg",
+    "caption": "",
+    "pdfPage": 49
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-24.jpg",
+    "caption": "",
+    "pdfPage": 51
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-25.jpg",
+    "caption": "",
+    "pdfPage": 53
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-26.jpg",
+    "caption": "",
+    "pdfPage": 54
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-27.jpg",
+    "caption": "",
+    "pdfPage": 55
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-28.jpg",
+    "caption": "",
+    "pdfPage": 57
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-29.jpg",
+    "caption": "",
+    "pdfPage": 59
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-30.jpg",
+    "caption": "",
+    "pdfPage": 60
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-31.jpg",
+    "caption": "",
+    "pdfPage": 62
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-32.jpg",
+    "caption": "",
+    "pdfPage": 63
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-33.jpg",
+    "caption": "",
+    "pdfPage": 65
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-34.jpg",
+    "caption": "",
+    "pdfPage": 67
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-35.jpg",
+    "caption": "",
+    "pdfPage": 69
+   },
+   {
+    "src": "img/adams-obvio/ilustracao-36.jpg",
+    "caption": "",
+    "pdfPage": 70
+   }
   ]
  },
  {
@@ -1931,6 +2361,34 @@ window.LIVROS = [
    "Capítulo 3 | Ação| Quiz e teste 1.No Modelo Hook, a fase de ação requer gatilhos claros, capacidade suficiente e motivação para os usuários tomarem uma atitude. 2.Aumentar a motivação é mais eficaz do que simplificar tarefas para influenciar o comportamento do usuário, de acordo com o Modelo Hook. 3.Heurísticas podem moldar significativamente o comportamento do usuário e podem ser usadas para encorajar ações habituais.\n\nCapítulo 4 | Recompensa Variável| Quiz e teste 1.Os usuários estão mais engajados quando as recompensas são apresentadas sem nenhuma variabilidade. 2.A antecipação de uma recompensa motiva a ação mais do que a recompensa em si. 3.A autonomia do usuário não é importante para manter o engajamento do usuário no design de produtos.",
    "Capítulo 5 | Investimento| Quiz e teste 1.A formação de hábitos baseia-se unicamente na frequência do comportamento e não depende das atitudes do usuário em relação a esse comportamento. 2.Investir esforço em um produto muitas vezes diminui seu valor percebido devido ao exagero. 3.Os investimentos dos usuários em tecnologias que geram hábitos ajudam a melhorar a experiência geral do usuário ao armazenar vários tipos de valor.\n\nCapítulo 6 | O Que Você Vai Fazer Com Isso?| Quiz\n\ne teste 1.O Modelo Hook é uma estrutura para criar produtos que buscam apenas atender às necessidades do usuário por meio de engajamento esporádico. 2.A Matriz de Manipulação ajuda os criadores a avaliar o impacto ético de seus produtos, refletindo sobre seu próprio uso do produto. 3.Os quatro tipos de criadores identificados na Matriz de Manipulação são O Facilitador, O Vendedor, O Dealer e O Jogador.",
    "Capítulo 7 | Estudo de Caso: O Aplicativo da Bíblia| Quiz e teste 1.O aplicativo da Bíblia foi criado principalmente para obter lucro. 2.O aplicativo oferece recursos como leituras em áudio para melhorar a experiência e o engajamento dos usuários. 3.YouVersion foca exclusivamente em sua missão espiritual, sem empregar princípios de psicologia do consumidor.\n\nCapítulo 8 | Teste de Hábitos e Onde Procurar Oportunidades para Formação de Hábitos| Quiz e teste 1.O Modelo Hooked é essencial para desenvolver produtos que criam hábitos. 2.O teste de hábitos só precisa ser realizado uma vez durante o ciclo de vida do produto. 3.Os avanços tecnológicos não têm impacto na descoberta de novos produtos que criam hábitos."
+  ],
+  "pageImages": {
+   "4": [
+    {
+     "src": "img/hooked/ilustracao-01.jpg",
+     "caption": "",
+     "pdfPage": 7
+    }
+   ],
+   "12": [
+    {
+     "src": "img/hooked/ilustracao-02.jpg",
+     "caption": "",
+     "pdfPage": 15
+    }
+   ]
+  },
+  "illustrations": [
+   {
+    "src": "img/hooked/ilustracao-01.jpg",
+    "caption": "",
+    "pdfPage": 7
+   },
+   {
+    "src": "img/hooked/ilustracao-02.jpg",
+    "caption": "",
+    "pdfPage": 15
+   }
   ]
  },
  {
@@ -1971,6 +2429,126 @@ window.LIVROS = [
    "Criatividade\n\nque vende Assistir ostentação deixa seu cérebro preguiçoso e seu coração angustiado. Ver Reels Meu pai me obrigou a trabalhar\n\nVer Reels Reels\n\nViral\n\nAgora que já te entreguei o pacote com os 10 reels virais, tenho uma missão para você ir se preparando para o curso gratuito:\n\nAssista cada um desses vídeos e anote o que mais te chamou atenção. Depois, abra os comentários de cada vídeo e deixe sua opinião sobre o que você acha que fez esses vídeos performarem tão bem.\n\nQuero ver se você vai descobrir o tempero que usei na construção de cada um deles.\n\nO que posso te adiantar é que todos eles usam o que eu chamo de \"Dispositivos de Engenharia Social\" e isso é só um gostinho do que vou te ensinar no curso online de marketing no instagram.\n\nVocê vai entender como criar um conteudo que engaja, gera comentários e principalmente: aumenta suas vendas.\n\nSe eu fosse você, não perderia nenhuma das aulas. E pra evitar que você esqueça, te indico clicar nos botões abaixo e ativar os lembretes de cada aula: aula#01 Os5tiposde produtores\n\ndeconteúdo noinstagram aula#01 Os5tiposde produtores",
    "deconteúdo noinstagram instagram user 999k bombado instagram user 999k bombado Aula 01 Os 5 tipos de produtores deconteúdonoInstagram calendar 06 de janeiro, ÀS 9H youtube ao vivo no youtube Marque na agenda ARROW-UP-RIGHT aula#02 Comocrescer suabasede\n\nseguidores aula#02 Comocrescer suabasede\n\nseguidores instagram user 999k bombado instagram user 999k bombado Aula 02 Como crescer sua base de seguidores calendar 08 de janeiro, ÀS 9H youtube ao vivo no youtube Marque na agenda ARROW-UP-RIGHT aula#03 Comose\n\nrelacionar evenderno\n\nInstagram aula#03 Comose\n\nrelacionar evenderno\n\nInstagram instagram user 999k bombado instagram user 999k bombado Aula 03 Como se relacionar e vender no Instagram calendar 10 de janeiro, ÀS 9H youtube ao vivo no youtube Marque na agenda ARROW-UP-RIGHT Reels\n\nViral",
    "do Stories 10x Leandro Ladeira ficou conhecido pelo seu projeto em sociedade com Cátia Damasceno, o MBR, que se tornou um dos infoprodutos mais vendidos do mundo. Anos mais tarde, depois de muitos pedidos, começou seu projeto ensinando estratégias de marketing digital, VTSD.\n\nRapidamente se tornou uma das maiores referências do mercado, com mais de 20 mil alunos e mais de 1 200 mentorados ativos. E em toda sua trajetória o que mais se destacou, além de seus resultados estrondosos, é a sua maneira única, envolvente e criativa de se comunicar.\n\nHoje também presta consultoria de marketing e escrita criativa para várias das maiores empresas de tecnologia e educação do Brasil.\n\nReels\n\nViral"
+  ],
+  "pageImages": {
+   "2": [
+    {
+     "src": "img/10-reels-virais/ilustracao-01.jpg",
+     "caption": "",
+     "pdfPage": 3
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-02.jpg",
+     "caption": "",
+     "pdfPage": 3
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-03.jpg",
+     "caption": "",
+     "pdfPage": 4
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-04.jpg",
+     "caption": "",
+     "pdfPage": 4
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-05.jpg",
+     "caption": "",
+     "pdfPage": 5
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-06.jpg",
+     "caption": "",
+     "pdfPage": 5
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-07.jpg",
+     "caption": "",
+     "pdfPage": 6
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-08.jpg",
+     "caption": "",
+     "pdfPage": 6
+    }
+   ],
+   "3": [
+    {
+     "src": "img/10-reels-virais/ilustracao-09.jpg",
+     "caption": "",
+     "pdfPage": 7
+    },
+    {
+     "src": "img/10-reels-virais/ilustracao-10.jpg",
+     "caption": "",
+     "pdfPage": 7
+    }
+   ],
+   "5": [
+    {
+     "src": "img/10-reels-virais/ilustracao-11.jpg",
+     "caption": "Leandro Ladeira, autor",
+     "pdfPage": 9
+    }
+   ]
+  },
+  "illustrations": [
+   {
+    "src": "img/10-reels-virais/ilustracao-01.jpg",
+    "caption": "",
+    "pdfPage": 3
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-02.jpg",
+    "caption": "",
+    "pdfPage": 3
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-03.jpg",
+    "caption": "",
+    "pdfPage": 4
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-04.jpg",
+    "caption": "",
+    "pdfPage": 4
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-05.jpg",
+    "caption": "",
+    "pdfPage": 5
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-06.jpg",
+    "caption": "",
+    "pdfPage": 5
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-07.jpg",
+    "caption": "",
+    "pdfPage": 6
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-08.jpg",
+    "caption": "",
+    "pdfPage": 6
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-09.jpg",
+    "caption": "",
+    "pdfPage": 7
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-10.jpg",
+    "caption": "",
+    "pdfPage": 7
+   },
+   {
+    "src": "img/10-reels-virais/ilustracao-11.jpg",
+    "caption": "Leandro Ladeira, autor",
+    "pdfPage": 9
+   }
   ]
  },
  {
@@ -2034,6 +2612,46 @@ window.LIVROS = [
    "Reels O Reels estão em alta e funcionam mais ou menos como o “Explorar”. O algoritmo analisa itens como o Reels que o usuário curtiu, comentou e interagiu recentemente. Esses fatores ajudam a entender qual conteúdo pode ser relevante para cada usuário. Outro ponto relevante é que o Instagram considera as informações sobre o conteúdo, como a trilha de áudio, a compreensão do vídeo baseado em pixels e frames completos e a popularidade do vídeo em geral. Não é novidade que o reels é uma ferramenta importante na estratégia de marketing digital. Então, se você ainda não o incluiu no seu planejamento de produção de conteúdo, faça isso imediatamente.",
    "Lembre-se: • É essencial que as marcas falem a linguagem do seu público. Com o Reels, é possível entrar nas trends do momento e criar vídeos de forma mais descontraída. • Por ser um conteúdo curto e criativo, os Reels acabam gerando automaticamente mais engajamento. As pessoas comentam e compartilham os que acham interessante ou se identificam.",
    "Dica de ouro! O importante mesmo é a qualidade do conteúdo postado. Não adianta sair fazendo uma quantidade enorme de posts se eles realmente não prendem o interesse do seu público.\n\nAnalise periodicamente os conteúdos que geram mais resultado e lembre-se das variáveis: • assunto abordado; • formato; • horário da publicação; • linguagem usada etc."
+  ],
+  "pageImages": {
+   "1": [
+    {
+     "src": "img/algoritmo-do-instagram/ilustracao-01.jpg",
+     "caption": "",
+     "pdfPage": 4
+    }
+   ],
+   "5": [
+    {
+     "src": "img/algoritmo-do-instagram/ilustracao-02.jpg",
+     "caption": "",
+     "pdfPage": 8
+    }
+   ],
+   "7": [
+    {
+     "src": "img/algoritmo-do-instagram/ilustracao-03.jpg",
+     "caption": "",
+     "pdfPage": 10
+    }
+   ]
+  },
+  "illustrations": [
+   {
+    "src": "img/algoritmo-do-instagram/ilustracao-01.jpg",
+    "caption": "",
+    "pdfPage": 4
+   },
+   {
+    "src": "img/algoritmo-do-instagram/ilustracao-02.jpg",
+    "caption": "",
+    "pdfPage": 8
+   },
+   {
+    "src": "img/algoritmo-do-instagram/ilustracao-03.jpg",
+    "caption": "",
+    "pdfPage": 10
+   }
   ]
  }
 ];

@@ -315,5 +315,201 @@ window.CAIBALION = {
   "Tais pessoas ajudam a jogar o jogo da vida com entendimento, em vez de serem movidas de um lado para outro por influências, poderes e vontades mais fortes. Usam o Princípio de Causa e Efeito, em vez de serem usadas por ele. Naturalmente, mesmo os mais elevados estão sujeitos ao Princípio tal como se manifesta nos planos superiores, mas nos planos inferiores de atividade são Senhores, em vez de Escravos. Como diz O Caibalion:",
   "“Os sábios servem no superior, mas governam no inferior. Obedecem às leis que vêm de cima, mas em seu próprio plano, e nos que estão abaixo, governam e dão ordens. E, no entanto, ao fazê-lo, formam parte do Princípio, em vez de se lhe oporem. O homem sábio harmoniza-se com a Lei e, entendendo seus movimentos, opera-a em vez de ser seu escravo cego. Assim como o nadador hábil se volta para um lado e para outro, indo e vindo à sua vontade, em vez de ser como o tronco levado para cá e para lá, assim é o homem sábio comparado ao homem comum; e, no entanto, tanto o nadador como o tronco, tanto o sábio como o tolo, estão sujeitos à Lei. Aquele que entende isto está bem adiantado no caminho para a Mestria.” O Caibalion\n\nPara concluir, chamemos outra vez vossa atenção para o Axioma Hermético:\n\n“A verdadeira Transmutação Hermética é uma Arte Mental.” O Caibalion",
   "No axioma acima, os hermetistas ensinam que a grande obra de influenciar o próprio ambiente se realiza pelo Poder Mental. Sendo o Universo inteiramente mental, segue-se que só pode ser governado pela Mentalidade. E nesta verdade encontra-se a explicação de todos os fenômenos e manifestações dos vários poderes mentais que atraem tanta atenção e estudo nestes primeiros anos do século XX. Por trás e por baixo dos ensinamentos dos vários cultos e escolas permanece sempre constante o Princípio da Substância Mental do Universo. Se o Universo é Mental em sua natureza substancial, então a Transmutação\n\nMental deve mudar as condições e os fenômenos do Universo. Se o Universo é Mental, então a Mente deve ser o mais alto poder a afetar seus fenômenos. Se isso for entendido, todos os chamados “milagres” e “prodígios” serão vistos claramente pelo que são.\n\n“O TODO é MENTE; o Universo é Mental.” O Caibalion\n\nFIM"
+ ],
+ "pageImages": {
+  "0": [
+   {
+    "src": "img/o-caibalion/ilustracao-01.jpg",
+    "caption": "Introdução",
+    "pdfPage": 6
+   }
+  ],
+  "9": [
+   {
+    "src": "img/o-caibalion/ilustracao-02.jpg",
+    "caption": "Capítulo I — A Filosofia Hermética",
+    "pdfPage": 11
+   }
+  ],
+  "20": [
+   {
+    "src": "img/o-caibalion/ilustracao-03.jpg",
+    "caption": "Capítulo II — Os Sete Princípios Herméticos",
+    "pdfPage": 17
+   }
+  ],
+  "38": [
+   {
+    "src": "img/o-caibalion/ilustracao-04.jpg",
+    "caption": "Capítulo III — A Transmutação Mental",
+    "pdfPage": 31
+   }
+  ],
+  "48": [
+   {
+    "src": "img/o-caibalion/ilustracao-05.jpg",
+    "caption": "Capítulo IV — O Todo",
+    "pdfPage": 37
+   }
+  ],
+  "61": [
+   {
+    "src": "img/o-caibalion/ilustracao-06.jpg",
+    "caption": "Capítulo V — O Universo Mental",
+    "pdfPage": 45
+   }
+  ],
+  "73": [
+   {
+    "src": "img/o-caibalion/ilustracao-07.jpg",
+    "caption": "Capítulo VI — O Paradoxo Divino",
+    "pdfPage": 53
+   }
+  ],
+  "91": [
+   {
+    "src": "img/o-caibalion/ilustracao-08.jpg",
+    "caption": "Capítulo VII — “O Todo” em Tudo",
+    "pdfPage": 64
+   }
+  ],
+  "109": [
+   {
+    "src": "img/o-caibalion/ilustracao-09.jpg",
+    "caption": "Capítulo VIII — Os Planos de Correspondência",
+    "pdfPage": 74
+   }
+  ],
+  "134": [
+   {
+    "src": "img/o-caibalion/ilustracao-10.jpg",
+    "caption": "Capítulo IX — A Vibração",
+    "pdfPage": 87
+   }
+  ],
+  "146": [
+   {
+    "src": "img/o-caibalion/ilustracao-11.jpg",
+    "caption": "Capítulo X — A Polaridade",
+    "pdfPage": 94
+   }
+  ],
+  "157": [
+   {
+    "src": "img/o-caibalion/ilustracao-12.jpg",
+    "caption": "Capítulo XI — O Ritmo",
+    "pdfPage": 101
+   }
+  ],
+  "170": [
+   {
+    "src": "img/o-caibalion/ilustracao-13.jpg",
+    "caption": "Capítulo XII — A Causalidade",
+    "pdfPage": 109
+   }
+  ],
+  "184": [
+   {
+    "src": "img/o-caibalion/ilustracao-14.jpg",
+    "caption": "Capítulo XIII — O Gênero",
+    "pdfPage": 117
+   }
+  ],
+  "195": [
+   {
+    "src": "img/o-caibalion/ilustracao-15.jpg",
+    "caption": "Capítulo XIV — O Gênero Mental",
+    "pdfPage": 124
+   }
+  ],
+  "214": [
+   {
+    "src": "img/o-caibalion/ilustracao-16.jpg",
+    "caption": "Capítulo XV — Axiomas Herméticos",
+    "pdfPage": 135
+   }
+  ]
+ },
+ "illustrations": [
+  {
+   "src": "img/o-caibalion/ilustracao-01.jpg",
+   "caption": "Introdução",
+   "pdfPage": 6
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-02.jpg",
+   "caption": "Capítulo I — A Filosofia Hermética",
+   "pdfPage": 11
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-03.jpg",
+   "caption": "Capítulo II — Os Sete Princípios Herméticos",
+   "pdfPage": 17
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-04.jpg",
+   "caption": "Capítulo III — A Transmutação Mental",
+   "pdfPage": 31
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-05.jpg",
+   "caption": "Capítulo IV — O Todo",
+   "pdfPage": 37
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-06.jpg",
+   "caption": "Capítulo V — O Universo Mental",
+   "pdfPage": 45
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-07.jpg",
+   "caption": "Capítulo VI — O Paradoxo Divino",
+   "pdfPage": 53
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-08.jpg",
+   "caption": "Capítulo VII — “O Todo” em Tudo",
+   "pdfPage": 64
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-09.jpg",
+   "caption": "Capítulo VIII — Os Planos de Correspondência",
+   "pdfPage": 74
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-10.jpg",
+   "caption": "Capítulo IX — A Vibração",
+   "pdfPage": 87
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-11.jpg",
+   "caption": "Capítulo X — A Polaridade",
+   "pdfPage": 94
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-12.jpg",
+   "caption": "Capítulo XI — O Ritmo",
+   "pdfPage": 101
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-13.jpg",
+   "caption": "Capítulo XII — A Causalidade",
+   "pdfPage": 109
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-14.jpg",
+   "caption": "Capítulo XIII — O Gênero",
+   "pdfPage": 117
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-15.jpg",
+   "caption": "Capítulo XIV — O Gênero Mental",
+   "pdfPage": 124
+  },
+  {
+   "src": "img/o-caibalion/ilustracao-16.jpg",
+   "caption": "Capítulo XV — Axiomas Herméticos",
+   "pdfPage": 135
+  }
  ]
 };
