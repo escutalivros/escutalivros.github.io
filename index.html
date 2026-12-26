@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.8">
+<meta name="build" content="20261218.9">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -57,12 +57,14 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .brand span{color:var(--gold)}
 .admBadge{background:var(--gold);color:#171106;font-size:11px;font-weight:800;padding:3px 8px;border-radius:20px;margin-left:8px;vertical-align:2px}
 /* HERO */
-.hero{border-radius:20px;padding:22px;background:linear-gradient(150deg,var(--wine) 0%,#2a0710 70%);border:1px solid #57202e;margin:8px 0 6px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;right:-30px;top:-30px;width:150px;height:150px;border-radius:50%;border:22px solid rgba(201,162,75,.25)}
-.hero .cat{color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
-.hero h2{font-size:28px;margin:8px 0 6px;position:relative;z-index:1}
-.hero p{color:#e8dcc8;font-size:14px;line-height:1.5;max-width:85%;position:relative;z-index:1}
-.hero .btn{margin-top:16px;position:relative;z-index:1}
+.hero{border-radius:20px;padding:16px;background:#000;border:1px solid #22385e;margin:8px 0 6px;position:relative;overflow:hidden}
+.heroSnow{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.heroMain{display:flex;gap:14px;align-items:center;position:relative;z-index:1}
+.heroInfo{min-width:0}
+.hero .cat{color:var(--gold2);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;position:relative;z-index:1}
+.hero h2{font-size:21px;margin:5px 0 3px;position:relative;z-index:1;line-height:1.2}
+.hero p{color:#e8dcc8;font-size:13px;line-height:1.45;position:relative;z-index:1}
+.hero .btn{margin-top:10px;position:relative;z-index:1}
 /* ROWS */
 .rowTitle{font-size:17px;margin:22px 0 10px}
 .scroller{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
@@ -134,13 +136,13 @@ select.coverPick{width:100%}
 .readerFig{margin:0 0 16px}
 .readerFig img{width:100%;height:auto;display:block;border-radius:10px;background:#efe3c2}
 .readerFig figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.4}
-.heroCover{margin:14px 0 4px;position:relative;z-index:1}
-.heroCover img{width:min(210px,58vw);height:auto;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.15);box-shadow:0 12px 30px rgba(0,0,0,.45)}
-.heroStrip{display:flex;gap:10px;overflow-x:auto;padding:12px 2px 4px;position:relative;z-index:1;scrollbar-width:none;scroll-snap-type:x mandatory}
+.heroCover{margin:0;flex:none;position:relative;z-index:1}
+.heroCover img{width:118px;height:auto;display:block;border-radius:10px;border:1px solid rgba(255,255,255,.15);box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.heroStrip{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 0;position:relative;z-index:1;scrollbar-width:none;scroll-snap-type:x mandatory}
 .heroStrip::-webkit-scrollbar{display:none}
 .heroStrip figure{flex:0 0 auto;margin:0;scroll-snap-align:start}
-.heroStrip img{height:170px;width:auto;max-width:74vw;object-fit:contain;display:block;border-radius:10px;background:rgba(0,0,0,.25)}
-.heroStrip figcaption{font-size:11px;color:#e8dcc8;margin-top:4px;max-width:200px;line-height:1.35}
+.heroStrip img{height:64px;width:auto;max-width:52vw;object-fit:contain;display:block;border-radius:8px;background:rgba(0,0,0,.25)}
+.heroStrip figcaption{display:none}
 #escutaFab{position:fixed;right:16px;bottom:calc(86px + env(safe-area-inset-bottom));z-index:80;display:flex;align-items:center;gap:7px;background:var(--gold);color:#171106;border:none;border-radius:26px;padding:12px 16px;font-weight:800;font-size:14px;box-shadow:0 10px 28px rgba(0,0,0,.55);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
 #escutaFab svg{width:20px;height:20px}
 #escutaPanel{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(78px + env(safe-area-inset-bottom));z-index:81;width:min(94vw,430px);max-height:72vh;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--gold);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.6);overflow:hidden}
@@ -194,7 +196,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.8</footer>
+  <footer class="build">Audiobooks · build 20261218.9</footer>
 </section>
 
 <!-- APP -->
@@ -208,8 +210,9 @@ select.coverPick{width:100%}
     <!-- HOME -->
     <section id="tab-home">
       <div class="themeChips" id="themeChips"></div>
-      <div id="heroSlot"></div>
       <div id="continueSlot"></div>
+      <div id="heroSlot"></div>
+      <div id="recsSlot"></div>
       <div id="rowsSlot"></div>
     </section>
 
@@ -283,7 +286,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.8</footer>
+      <footer class="build">Audiobooks · build 20261218.9</footer>
     </section>
 
     <!-- DETAIL -->
@@ -359,7 +362,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.8";
+const BUILD = "20261218.9";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -750,25 +753,147 @@ function catRow(c, list){
   return '<h3 class="rowTitle">' + esc(c) + '</h3><div class="scroller">' + inCat.map(bookCard).join("") + '</div>';
 }
 function heroHTML(hero){
-  // Destaque genérico (build 20261218.8): lê a capa e as ilustrações reais
-  // do livro destacado (coverImg + illustrations[] dos dados do livro).
+  // Destaque COMPACTO e minimalista (build 20261218.9): fundo PRETO com neve
+  // azul animada discreta (canvas .heroSnow) — padrão de qualquer livro
+  // destacado. Capa pequena (118px) ao lado de categoria/título/autor/botão;
+  // ilustrações do livro só numa faixa baixa (64px) — completas, no leitor.
   const gal = Array.isArray(hero.illustrations) ? hero.illustrations : [];
   const strip = gal.length ?
-    '<div class="heroStrip">' + gal.map(im => '<figure><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração de ' + esc(hero.title) + '">' + (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>').join("") + '</div>' : "";
+    '<div class="heroStrip">' + gal.map(im => '<figure><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração de ' + esc(hero.title) + '"></figure>').join("") + '</div>' : "";
   const cover = hero.coverImg ? '<div class="heroCover"><img src="' + esc(hero.coverImg) + '" alt="Capa de ' + esc(hero.title) + '"></div>' : "";
-  return '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p>' + cover + strip + '<button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>';
+  return '<div class="hero"><canvas class="heroSnow" aria-hidden="true"></canvas><div class="heroMain">' + cover + '<div class="heroInfo"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:190px">Abrir livro</button></div></div>' + strip + '</div>';
+}
+/* Neve azul do destaque: flocos azuis caindo sobre o fundo preto, em canvas
+   leve (poucos flocos, ~30fps, transform via rAF). Sem biblioteca externa.
+   Pausa fora da tela (IntersectionObserver); com a aba oculta o rAF para
+   sozinho; respeita prefers-reduced-motion (flocos parados). */
+let heroSnowGen = 0;
+function initHeroSnow(){
+  const gen = ++heroSnowGen;
+  const canvas = document.querySelector(".heroSnow");
+  if (!canvas || !canvas.getContext) return;
+  const ctx = canvas.getContext("2d");
+  const hero = canvas.parentElement;
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const BLUES = ["147,197,253", "96,165,250", "59,130,246", "191,219,254"];
+  let W = 0, H = 0, flakes = [];
+  function size(){
+    const r = hero.getBoundingClientRect();
+    W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.max(20, Math.min(42, Math.round(W / 11)));
+    flakes = [];
+    for (let i = 0; i < n; i++) flakes.push({
+      x: Math.random() * W, y: Math.random() * H,
+      r: 0.8 + Math.random() * 1.9,
+      s: 0.35 + Math.random() * 0.85,
+      ph: Math.random() * Math.PI * 2,
+      sw: 0.3 + Math.random() * 0.7,
+      c: BLUES[i % BLUES.length],
+      a: 0.3 + Math.random() * 0.45
+    });
+  }
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    for (const f of flakes){
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(" + f.c + "," + f.a + ")";
+      ctx.fill();
+    }
+  }
+  size();
+  draw();
+  if ("ResizeObserver" in window){
+    const ro = new ResizeObserver(() => {
+      if (gen !== heroSnowGen){ ro.disconnect(); return; }
+      const r = hero.getBoundingClientRect();
+      if (Math.abs(r.height - H) > 2 || Math.abs(r.width - W) > 2){ size(); draw(); }
+    });
+    ro.observe(hero);
+  }
+  const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduced) return;
+  let running = true, last = 0;
+  function frame(t){
+    if (gen !== heroSnowGen || !canvas.isConnected) return;
+    requestAnimationFrame(frame);
+    if (!running) return;
+    if (t - last < 33) return;
+    last = t;
+    for (const f of flakes){
+      f.y += f.s; f.ph += 0.012; f.x += Math.sin(f.ph) * f.sw * 0.4;
+      if (f.y - f.r > H){ f.y = -f.r; f.x = Math.random() * W; }
+      if (f.x < -4) f.x = W + 4; else if (f.x > W + 4) f.x = -4;
+    }
+    draw();
+  }
+  requestAnimationFrame(frame);
+  if ("IntersectionObserver" in window){
+    const io = new IntersectionObserver((es) => {
+      if (gen !== heroSnowGen){ io.disconnect(); return; }
+      running = es[0].isIntersecting;
+    }, { threshold: 0.02 });
+    io.observe(hero);
+  }
+}
+function continueCard(b){
+  const pct = bookProgressPct(b);
+  return '<div class="bookCard" data-resume="' + esc(b.id) + '">' + coverHTML(b) + '<div class="bt">' + esc(b.title) + '</div><div class="ba">' + esc(b.author) + '</div><div class="progBar"><i style="width:' + pct + '%"></i></div><div class="ba" style="margin-top:4px">' + pct + '% · continuar</div></div>';
+}
+function resumeBook(id){
+  // Abre o livro já na posição salva: player no capítulo/segundo guardado
+  // (áudio) ou leitor na página guardada — conforme o último tipo de uso.
+  const b = books.find(x => x.id === id); if (!b) return;
+  const p = getProgress()[id] || {};
+  if (p.type === "ebook" && b.ebookPages && b.ebookPages.length) return openReader(id);
+  if (b.chapters && b.chapters.length) return openPlayer(id, p.chapter || 0);
+  if (b.ebookPages && b.ebookPages.length) return openReader(id);
+  openDetail(id);
+}
+function homeRecommend(pool, heroId, excludeIds){
+  // "Indicado para você": mesma base de gosto do assistente Escuta
+  // (escutaRecommend) — cada livro do histórico pesa na sua área
+  // (iniciado = 1, concluído = 2). Prioriza livros NÃO começados das
+  // áreas mais consumidas; os em andamento ficam na faixa Continuar.
+  // Sem histórico: destaques do catálogo, na ordem do catálogo.
+  const prog = getProgress();
+  const skip = new Set([heroId].concat(excludeIds || []));
+  const taste = {};
+  visibleBooks().forEach(b => {
+    if (!prog[b.id]) return;
+    const c = b.category || "Biblioteca";
+    taste[c] = (taste[c] || 0) + (bookProgressPct(b) >= 100 ? 2 : 1);
+  });
+  const cand = pool.filter(b => !skip.has(b.id) && !prog[b.id]);
+  if (!Object.keys(taste).length) return cand.slice(0, 10);
+  return cand.slice().sort((a, b) => (taste[b.category || "Biblioteca"] || 0) - (taste[a.category || "Biblioteca"] || 0)).slice(0, 10);
 }
 function renderHome(){
   renderThemeChips();
   const all = visibleBooks();
   const list = currentTheme === "Todos" ? all : all.filter(b => (b.category || "") === currentTheme);
+  const prog = getProgress();
+  // 1) Continuar de onde parou — abre a home quando há histórico (Netflix):
+  //    progresso real da conta, mais recente primeiro; tocar retoma na
+  //    posição salva (resumeBook).
+  const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100)
+    .sort((a, b) => new Date(prog[b.id].lastAt || 0) - new Date(prog[a.id].lastAt || 0));
+  const contSlot = document.getElementById("continueSlot");
+  contSlot.innerHTML = cont.length ?
+    '<h3 class="rowTitle">Continuar de onde parou</h3><div class="scroller">' + cont.map(continueCard).join("") + '</div>' : "";
+  contSlot.querySelectorAll("[data-resume]").forEach(el => el.onclick = () => resumeBook(el.dataset.resume));
+  // 2) Destaque compacto (fundo preto + neve azul).
   const hero = currentTheme === "Todos" ? (all.find(b => b.id === "o-caibalion") || all[0]) : list[0];
   document.getElementById("heroSlot").innerHTML = hero ? heroHTML(hero) : '<p class="empty">Nenhum livro publicado ainda neste tema.</p>';
   if (hero) document.getElementById("heroOpen").onclick = () => openDetail(hero.id);
-  const prog = getProgress();
-  const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100);
-  document.getElementById("continueSlot").innerHTML = cont.length ?
-    '<h3 class="rowTitle">Continuar de onde parou</h3><div class="scroller">' + cont.map(bookCard).join("") + '</div>' : "";
+  initHeroSnow();
+  // 3) Indicado para você — recomendações pelo gosto da conta.
+  const recs = homeRecommend(list, hero ? hero.id : null, cont.map(b => b.id));
+  document.getElementById("recsSlot").innerHTML = recs.length ?
+    '<h3 class="rowTitle">Indicado para você</h3><div class="scroller">' + recs.map(bookCard).join("") + '</div>' : "";
+  // 4) Fileiras por área (abaixo).
   let rows = "";
   if (currentTheme === "Todos"){
     const favIds = getFavorites();
