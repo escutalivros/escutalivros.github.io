@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.6">
+<meta name="build" content="20261218.7">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -170,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.6</footer>
+  <footer class="build">Audiobooks · build 20261218.7</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +259,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.6</footer>
+      <footer class="build">Audiobooks · build 20261218.7</footer>
     </section>
 
     <!-- DETAIL -->
@@ -337,7 +337,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.6";
+const BUILD = "20261218.7";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -347,7 +347,7 @@ const LS = {
 const SEED = [];
 // Catalog cleanup (builds 20261218.4–.6): titles with no real file (text or
 // audio) were removed from the visible catalog — the last two, "antimedo" and
-// "essencialismo", left in build 20261218.6 at the admin's request. Removed
+// "essencialismo", left in build 20261218.7 at the admin's request. Removed
 // ids stay filtered out even when an older copy of the catalog is still saved
 // on this device; the full backup of the removed entries lives outside the
 // app package for a future restore.
@@ -651,6 +651,7 @@ function renderPlayerHead(){
   document.getElementById("playerChapters").innerHTML = b.chapters.map((c, i) =>
     '<button class="chapRow" data-pchap="' + i + '"><b>' + esc(c.title) + '</b><span>' + (i === currentChapter ? "Tocando" : "Ouvir ›") + '</span></button>').join("");
   document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
+  updateMediaSession();
 }
 function loadChapter(idx, startAt){
   currentChapter = idx; const b = currentBook; const ch = b.chapters[idx]; if (!ch) return;
@@ -703,6 +704,50 @@ document.querySelectorAll("#speedRow button").forEach(b => b.onclick = () => {
   audio.playbackRate = parseFloat(b.dataset.speed);
 });
 document.getElementById("btnPlayerBack").onclick = () => { if (currentBook) openDetail(currentBook.id); else showTab("home"); };
+/* ---------- MEDIA SESSION + BACKGROUND PLAYBACK (build 20261218.7) ----------
+   The MP3 player uses ONE persistent <audio id="audioEl"> element for every
+   book and chapter, and NOTHING in this app pauses it on visibilitychange
+   (the only visibilitychange handler just re-checks for updates when the app
+   becomes visible again). Playback therefore continues with the app
+   minimized, another app in focus or the screen off. The Media Session API
+   publishes the current book, chapter and cover to the Android media
+   notification / lock screen, with play/pause, previous/next chapter and
+   seek controls wired to the same player. */
+function updateMediaSession(){
+  if (!("mediaSession" in navigator) || !currentBook) return;
+  const b = currentBook; const ch = b.chapters[currentChapter];
+  try{
+    const art = [];
+    if (b.cover) art.push({ src: b.cover, sizes: "512x512", type: /\.png($|\?)/i.test(b.cover) ? "image/png" : "image/jpeg" });
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: ch ? ch.title : b.title,
+      artist: b.author || "",
+      album: b.title,
+      artwork: art
+    });
+  }catch(e){}
+}
+if ("mediaSession" in navigator){
+  const msSet = (action, fn) => { try{ navigator.mediaSession.setActionHandler(action, fn); }catch(e){} };
+  msSet("play", () => { if (audio.src) audio.play(); });
+  msSet("pause", () => { audio.pause(); });
+  msSet("previoustrack", () => {
+    if (!currentBook) return;
+    if (isSingleFile(currentBook)) loadChapter(Math.max(0, currentChapter - 1), 0);
+    else if (currentChapter > 0) loadChapter(currentChapter - 1, 0);
+    if (audio.src) audio.play();
+  });
+  msSet("nexttrack", () => {
+    if (!currentBook) return;
+    if (currentChapter < currentBook.chapters.length - 1) loadChapter(currentChapter + 1, 0);
+    if (audio.src) audio.play();
+  });
+  msSet("seekbackward", d => { audio.currentTime = Math.max(0, audio.currentTime - ((d && d.seekOffset) || 15)); });
+  msSet("seekforward", d => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + ((d && d.seekOffset) || 15)); });
+  msSet("seekto", d => { if (d && typeof d.seekTime === "number"){ try{ audio.currentTime = d.seekTime; }catch(e){} } });
+  audio.addEventListener("play", () => { try{ navigator.mediaSession.playbackState = "playing"; }catch(e){} updateMediaSession(); });
+  audio.addEventListener("pause", () => { try{ navigator.mediaSession.playbackState = "paused"; }catch(e){} });
+}
 /* ---------- READER ---------- */
 function openReader(id){
   currentBook = books.find(b => b.id === id); if (!currentBook) return;
@@ -727,8 +772,9 @@ document.getElementById("btnReaderBack").onclick = () => { stopNarration(); if (
    Two honest listening modes in this app:
    - "Áudio com voz de IA": pre-rendered neural MP3 files (player, chapters).
    - "Narração do aparelho": this section — speechSynthesis of the device,
-     improved with best-voice selection, stanza/sentence chunking and real
-     pauses between chunks. Per-area profiles:
+     improved with MALE-ONLY voice selection (admin rule: only male pt-BR
+     voices are accepted; see pickNarratorVoice), stanza/sentence chunking
+     and real pauses between chunks. Per-area profiles:
      Cordel = contador de causo (slower, longer pauses between stanzas);
      other areas = grave, paused narrator. No regional accent is promised:
      free voices are neutral pt-BR. */
@@ -736,12 +782,21 @@ let narr = { active: false, paused: false, bookId: null, page: -1, chunks: [], c
 let voiceCache = [];
 function refreshVoices(){ try{ voiceCache = speechSynthesis.getVoices() || []; }catch(e){ voiceCache = []; } }
 if ("speechSynthesis" in window){ try{ refreshVoices(); speechSynthesis.onvoiceschanged = refreshVoices; }catch(e){} }
+/* MALE VOICES ONLY (admin rule, build 20261218.7): the device narration
+   accepts only male pt-BR voices (e.g. Microsoft Antonio and other male
+   voices installed on the device). Female voices are never selected.
+   If the device has NO identifiable male pt-BR voice, the least high-pitched
+   option available is used with an extra-low pitch — the app does not
+   promise a male voice the device does not have. */
+const MALE_VOICE_RE = /ant[oô]nio|antonio|daniel|felipe|ricardo|paulo|marcos|lucas|rafael|thiago|tiago|bruno|diego|fernando|gustavo|leonardo|rodrigo|andr[eé]|carlos|jo[aã]o|jorge|miguel|pedro|raul|ot[aá]vio|humberto|masculin|\bmale\b|\bhomem\b/;
+const FEMALE_VOICE_RE = /francisca|maria|luciana|vit[oó]ria|camila|fernanda|beatriz|larissa|let[ií]cia|bruna|aline|raquel|patr[ií]cia|fernanda|gabriela|manuela|rafaela|carolina|juliana|j[uú]lia|\bana\b|feminin|\bfemale\b|\bmulher\b|\bwoman\b/;
+let narrVoicePitchMul = 1;
 function pickNarratorVoice(){
   try{
     const vs = (voiceCache && voiceCache.length) ? voiceCache : (speechSynthesis.getVoices() || []);
     const ptBR = vs.filter(v => /^pt[-_]BR/i.test(v.lang || ""));
     const pool = ptBR.length ? ptBR : vs.filter(v => /^pt/i.test(v.lang || ""));
-    if (!pool.length) return null;
+    if (!pool.length){ narrVoicePitchMul = 0.55; return null; }
     const score = v => {
       const n = (v.name || "").toLowerCase(); let s = 0;
       if (n.indexOf("google") >= 0) s += 50;
@@ -750,7 +805,15 @@ function pickNarratorVoice(){
       if (v.localService === false) s += 5;
       return s;
     };
-    return pool.slice().sort((a, b) => score(b) - score(a))[0];
+    const byScore = (a, b) => score(b) - score(a);
+    const male = pool.filter(v => MALE_VOICE_RE.test((v.name || "").toLowerCase()));
+    if (male.length){ narrVoicePitchMul = 1; return male.sort(byScore)[0]; }
+    const unknown = pool.filter(v => !FEMALE_VOICE_RE.test((v.name || "").toLowerCase()));
+    if (unknown.length){ narrVoicePitchMul = 0.8; return unknown.sort(byScore)[0]; }
+    // Only female-named voices exist on this device: use the best one with
+    // the lowest pitch available instead of promising a male voice.
+    narrVoicePitchMul = 0.55;
+    return pool.slice().sort(byScore)[0];
   }catch(e){ return null; }
 }
 function narrProfile(b){
@@ -819,7 +882,7 @@ function speakChunk(){
   const u = new SpeechSynthesisUtterance(c.text);
   const voice = pickNarratorVoice();
   if (voice){ u.voice = voice; u.lang = voice.lang || "pt-BR"; } else u.lang = "pt-BR";
-  u.pitch = narr.prof.pitch; u.rate = narr.prof.rate;
+  u.pitch = Math.max(0.5, Math.min(2, narr.prof.pitch * narrVoicePitchMul)); u.rate = narr.prof.rate;
   u.onend = () => {
     if (!narr.active || narr.paused) return;
     narr.ci++;
