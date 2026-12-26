@@ -1576,5 +1576,403 @@ window.CORDELS = [
     "duration": 63.288
    }
   ]
+ },
+ {
+  "id": "costumes-e-usos-antigos",
+  "title": "Costumes e Usos Antigos",
+  "author": "Antônio Batista Guedes",
+  "category": "Cordel",
+  "cover": "cover-costumes-e-usos-antigos.png",
+  "description": "Sátira em setilhas de Antônio Batista Guedes (1880–1918), discípulo de Silvino Pirauá, comparando os costumes antigos com os do seu tempo.",
+  "source": "Domínio público — Wikisource",
+  "sourceUrl": "https://pt.wikisource.org/wiki/Costumes_e_Usos_Antigos",
+  "pages": [
+   "Leitor não vos enfadeis\nEm ler a apreciação\nQue sobre usos e costumes\nFaço com toda atenção\nE depois direis comigo\nQue os usos do tempo antigo\nBem diferente hoje são\n\nEste mundo, antigamente\nUma lei só o regia\nEra outra educação\nO tempo melhor corria\nMas cresceram as vaidades\nE hoje se vê novidades\nQue dantes jamais se via\n\nPara provas do que digo\nTemos o nosso Brasil\nFoi monarquia é república\nSuas leis são mais de mil\nDelas a que é mais certa\nE que mais o povo aperta\nÉ o casamento civil\n\nQualquer homem sem escrúpulo\nQue se casa atualmente\nSó com o poder – como dizem,\nOs matutos geralmente –\nDa mulher se abusando\nE de outra se agradando\nPode casar civilmente\n\nE o que abusar da lei\nE casar só com efeito\nNo casamento católico\nAo governo está sujeito\nMorrendo milionário\nFilho e mulher no inventário\nA nada têm direito\n\nNão se via antigamente\nTão grande devassidão\nOs pais de família usavam\nA mais séria educação\nAs famílias que criavam\nA bailes não freqüentavam\nTemiam a religião\n\nUm menino antigamente\nSe por um caminho ia\nE um velho encontrava\nLogo a bênção lhe pedia\nHoje em lugar de a bênção\nEles fazem é mangação\nAté da mãe que os cria!…",
+   "Se estavam duas pessoas\nConversando em um salão\nUm menino não passava\nEntre elas, isto não,\nE se na conversa entrasse\nSem que alguém o chamasse\nSofria repreensão\n\nHoje, estão duas pessoas\nConversando em uma sala\nPassa um menino entre elas\nO pai vê porém não fala,\nSe fala o filho lhe diz\nQue ali passou foi porque quis\nO pai o ouve e se cala\n\nHoje um pai faz o cigarro\nO filho pede e acende\nNão o achando bem feito\nDa forma que ele entende\nDiz ao pai pilheriando\nQue ele morre fumando\nE a fumar não aprende!\n\nOs filhos antigamente\nRespeitavam muito aos pais\nNão fumavam em sua vista\nNão diziam ditos tais\nBrinquedo algum freqüentavam\nE jogo, os que jogavam\nEra oculto demais\n\nHoje o pai vai para o jogo\nLá o filho está primeiro\nE os dois na mesma roda\nSe põem a jogar dinheiro\nDito vem, pilhéria vai\nEntre ambos, filho e pai\nUm do outro é pariceiro\n\nOs irmãos antigamente\nNão eram tão desunidos\nArengar uns com os outros\nPelos pais eram proibidos\nE os que eram teimosos\nPor castigos rigorosos\nEntão eram repelidos",
+   "Hoje um irmão com outro\nQuestiona, faz afronta\nOs pais ralham, ameaçam\nEles não os levam em conta\nNão têm aos pais atenção\nSomente a malcriação\nTrazem da língua na ponta\n\nAntigamente os pais\nTinham mais religião\nA família que criavam\nTinha a obrigação\nDe aprender a doutrina\nE respeitar a lei divina\nCom jejum e confissão\n\nHoje então, o que é que vemos?\nSão os tais pais de família\nProibir a confissão\nE levar filhos e filhas\nPra teatros imorais\nE cinemas inda mais\nE, indecentes quadrilhas\n\nNo povo dos tempos idos\nHavia mais inocência,\nNo de hoje só há maldade\nVaidade e experiência\nPelo que enfim traduzo\nHoje o namoro e o uso\nSão artes de bem ciência\n\nOs tais namoros modernos\nSão em si tão corrompidos\nAs namoradas são falsas\nOs namorados fingidos!\nQuanto ao uso então os povos\nVão descobrindo usos novos\nOs velhos foram esquecidos\n\nDe primeiro uma senhora\nFazia um bom vestido\nCom nove covados de chita\nE dizia ao marido:\nNão deu seu dinheiro à toa\nPorque a fazenda é boa\nDe um pano largo e fornido",
+   "Hoje qualquer mulherzinha\nCompra quinze e dezesseis\nCovados de chita bem larga\nE inda acha escassez\nNo pano e diz ao marido:\nNão saiu o meu vestido\nComo o que fulana fez\n\nAntigamente os casacos\nNas saias eram pregados\nTudo muito simplesmente\nSem rodapés nem babados\nEram uso inocente\nQue faziam igualmente\nOs pobres e os ilustrados\n\nHoje as senhoras fazem\nO casaco decotado\nA saia com bico e renda\nE às vezes mais de um babado\nCamiseta e saiote\nGola, ponta e decote\nE o mais que achar de agrado\n\nAs fitas antigamente\nEram para anjo e santo\nHoje as senhoras moças\nCom fitas se enfeitam tanto\nBotam fita com fartura\nNo cabelo, na cintura\nNo casaco em todo canto\n\nAntigamente usavam\nBotão, anquinha e corpinho\nHoje, é o espartilho\nE um cinto apertadozinho\nQuem viu na antiga data\nMulher andar de gravata\nPunhos, chapéu, colarinho?\n\nSão inúmeros os usos\nQue pelo mundo se espalham\nCom os quais mulheres pobres\nCom as ricas o uso igualham\nEnfim ricos e pobres\nGastam com usos os cobres\nQue a alguns maridos trapalham",
+   "Além dos usos de roupa\nElas fazem igualmente\nTantos usos no cabelo\nDe admirar a gente\nEu digo sempre comigo\nQue o uso do tempo antigo\nEra em tudo diferente\n\nAntigamente as mulheres\nUsavam trança e cocó\nHoje é as tais pastinhas\nGuaribado e bendegó\nE tem alguma que gosta\nDe uma trança suposta\nQuando o cabelo é cotó\n\nMoças de cabelo bom\nEu vejo hoje enfim\nEncrespá-lo com papel\nPara ficar pixaim!\nQue uso mal entendido\nDevia Deus ser servido\nDe cabelo ficar ruim!\n\nEnfim são tantos os usos\nQue faz a gente pensar\nQue ainda se vai ver coisa\nDo diabo se admirar\nEu digo e ninguém se ofenda\nJá vi homem fazer renda\nE mulher almocrevar\n\nO certo é que todo uso\nÉ sempre um gosto perdido\nPorqu vexa quem é pai\nAperta quem é marido\nFaz irmão comprar fiado\nCom isso o pobre coitado\nDos bolsos fica abatido"
+  ],
+  "emPreparacao": false,
+  "audioFile": "audio/costumes-e-usos-antigos.mp3",
+  "audioDuration": 546.648,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 125.256
+   },
+   {
+    "title": "Parte 2",
+    "start": 125.256,
+    "duration": 110.76
+   },
+   {
+    "title": "Parte 3",
+    "start": 236.016,
+    "duration": 110.616
+   },
+   {
+    "title": "Parte 4",
+    "start": 346.632,
+    "duration": 111.456
+   },
+   {
+    "title": "Parte 5",
+    "start": 458.088,
+    "duration": 88.56
+   }
+  ]
+ },
+ {
+  "id": "a-sogra-enganando-o-diabo",
+  "title": "A Sogra Enganando o Diabo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-a-sogra-enganando-o-diabo.png",
+  "description": "Folheto cômico de Leandro Gomes de Barros em décimas: a história da sogra Quebra-Quengo, que conseguiu enganar até o diabo.",
+  "source": "Domínio público — poeteiro.com (transcrição de Iba Mendes)",
+  "sourceUrl": "http://www.poeteiro.com/2023/03/a-sogra-enganando-o-diabo-cordel-de.html",
+  "pages": [
+   "Dizem, não sei se é ditado,\nQue ao diabo ninguém logra;\nPorém vou contar o caso\nQue se deu com minha sogra.\nAs testemunhas são eu,\nMeu sogro, que já morreu,\nE a velha, que é falecida.\nEsse caso foi passado\nNa rua do Pé Quebrado\nDa vila Corpo Sem Vida.\n\nChamava-se Quebra-Quengo\nA mãe de minha mulher,\nQue se chamava Aluada\nDa Silva Quebra-Colher,\nFilha do Zé Cabeludo.\nIrmã de Vítor Cascudo\nE de Marcelino Brabo,\nPai de Corisco Estupor;\nMas ouça agora o senhor\nQue fez a velha ao diabo.\n\nMinha sogra era uma velha\nBem carola e rezadeira,\nTinha seu quengo lixado,\nEra audaz e feiticeira;\nPara ela tudo era tolo,\nPorque ela dava bolo\nNo tipo mais estradeiro.\nEra assim o seu serviço:\nEla virava o feitiço\nPor cima do feiticeiro!\n\nDisse o demo: — Quebra-Quengo,\nQual é a tua virtude?\nDizem que és azucrinada\nE que a ti ninguém ilude?\nDisse a velha: — Inda mais esta!\nVocê parece que é besta!\nQue tem você com o que faço?\nDisse ele: — Tudo desmancho,\nNem Santo Antônio com gancho\nTe livra hoje do meu laço!",
+   "Ela indagou: — Quem és tu?\nRespondeu: — Sou o demônio,\nNem me espanto com milagre,\nNem com reza a Santo Antônio!\nPretendo entrar no teu couro!\nE nisto ouviu-se um estouro!\nGritou a velha: — Jesus!\nLigeira se ajoelhou\nE, depois, se persignou\nE rezou o Credo em cruz!\n\nNisto, o diabo fugiu.\nE, quando a velha se ergueu,\nEle chegou de mansinho,\nDizendo logo: — Sou eu!\nAgora sou teu amigo\nQuero andar junto contigo,\nMostrar-te que sou fiel.\nMinha carta, queres ver?\nA velha pediu pra ler\nE apossou-se do papel.\n\n— Dê-me isto! grita o diabo,\nEm tom de quem sofre agravo.\nDiz a velha: — Não dou mais!\nTu, agora, és o meu escravo!\nDisse o diabo: — Danada!\nMeteu-me numa quengada!\nSou agora escravo dela!\nE disse com humildade:\n— Dê-me a minha liberdade,\nQue esticarei a canela!\n\nDisse a velha: — Pé de pato,\nFarás o que te mandar?\nRespondeu: — Pois sim, senhora,\nPode me determinar,\nPorque estou no seu cabresto\nCarregarei água em cesto,\nTransformarei terra em massa,\nQue para isso tenho estudo;\nAfinal, eu farei tudo\nQue a senhora disser — faça!",
+   "Disse a velha: — Vá na igreja,\nTraga a imagem de Jesus.\nRespondeu: — Posso trazê-la,\nMas ela vem sem a cruz,\nPorque desta tenho medo!\nDisse a velha: — Volte cedo!\nEle seguiu a viagem\nE ao sacristão iludiu:\nUma estampa lhe pediu\nQue só tivesse uma imagem.\n\nA velha, então, conheceu\nDo cão o quengo moderno,\nE, receando que um dia\nA levasse para o inferno,\nPara algum canto o mandou\nE em sua ausência traçou\nCom giz uma cruz na porta.\nVoltou o cão sem demora,\nViu a cruz, ficou de fora,\nGritando com a cara torta.\n\nGritou o cão no terreiro:\n— Aqui não posso passar!\nVenha me dar minha carta,\nQuero pro inferno voltar!\nDisse a velha que não dava,\nMas ele continuava\nA rinchar como uma besta.\n— Pois fecha os olhos! ela diz.\nEle fechou e, com giz,\nFez-lhe outra cruz bem na testa!\n\nAí entregou-lhe a carta\nE o demo pôs-se na estrada,\nDizendo com seus botões:\n— Não quero mais caçoada\nCom velha que seja sogra,\nPorque ela sempre nos logra!\nFoi, assim, a murmurar.\nQuando no inferno chegou,\nO maioral lhe gritou:\n— Aqui não podes entrar!",
+   "— Então, já não me conhece?\nPerguntou ao maioral.\n— Conheço, porém, aqui\nNão entras com tal sinal:\nEstás com uma cruz na testa!\nDisse ele: — Que história é esta?\nQue é que estás aí dizendo?\nMirou-se dum espelho à luz:\nQuando distinguiu a cruz,\nSaiu danado, correndo!\n\nE, na carreira em que ia,\nPrecipitou-se no abismo,\nPerdeu o ser diabólico,\nVirou-se no caiporismo,\nPela terra se espalhou,\nEm todo lugar se achou,\nAo caipora encaiporando,\nEmbaraçando seus passos\nE com traiçoeiros laços\nAs sogras auxiliando…\n\nDeste fato as testemunhas\nJá disse todas quais são.\nAgora, quer o senhor\nSaber se é exato ou não?\nInvoque no espiritismo\nOu pergunte ao caiporismo,\nEste que sempre nos logra,\nSe sua origem não veio\nDo diabo imundo e feio\nE do quengo duma sogra!"
+  ],
+  "emPreparacao": false,
+  "audioFile": "audio/a-sogra-enganando-o-diabo.mp3",
+  "audioDuration": 407.304,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 104.832
+   },
+   {
+    "title": "Parte 2",
+    "start": 104.832,
+    "duration": 111.6
+   },
+   {
+    "title": "Parte 3",
+    "start": 216.432,
+    "duration": 109.584
+   },
+   {
+    "title": "Parte 4",
+    "start": 326.016,
+    "duration": 81.288
+   }
+  ]
+ },
+ {
+  "id": "o-principe-roldao-no-leao-de-ouro",
+  "title": "O Príncipe Roldão no Leão de Ouro",
+  "author": "João Melquíades Ferreira da Silva",
+  "category": "Cordel",
+  "cover": "cover-o-principe-roldao-no-leao-de-ouro.png",
+  "description": "Romance de cavalaria do ciclo de Carlos Magno por João Melquíades Ferreira da Silva: Roldão, escondido num leão de ouro, liberta a princesa prisioneira.",
+  "source": "Domínio público — CyanZine nº 12 (transcrição digitada)",
+  "sourceUrl": "https://archive.org/details/cyanzine-12",
+  "pages": [
+   "Leitores, matai o tempo\nQue é boa distração\nSaber como uma princesa\nEstava numa prisão\nE Roldão pôde roubá-la\nEscondido num leão\n\nApós que o rei Carlos Magno\nVenceu a grande campanha\nFez a Igreja de Santiago\nPadroeira da Espanha\nE a de Nossa Senhora\nEm Aquisgran, na Alemanha\n\nTomo 16 cidades\nDa guerra saiu feliz\nDeu muitas graças a Deus\nPor conquistar um país\nFoi visitar a Alemanha\nDaí tornou a Paris\n\nAcompanhado dos pares\nReinaldo de Montalvão\nDe Gui duque de Borgonha\nOliveiros e Roldão\nGuarim duque de Lorenda\nE o conde Galalão\n\nDe Lamberto de Bruxelas\nFriza, rei de Guardenoa\nTríete, duque de Dardanha\nGeraldo e Urgel Danoa\nBuzim, duque de Gênova\nCompanhia franca e boa\n\nO duque de Regner\nAngelo de Almirante\nNoeme de Baviera\nOel e Riol de Nante\nRonaldo e Jeff, Bordéus\nOrlando, príncipe d’Anglante\n\nDaí passou Carlos Magno\nSete anos sem campanha\nAquartelou os exércitos\nDa Itália, França, Alemanha\nQuando vem-lhe uma embaixada\nNova guerra na Espanha\n\nRegressando da Turquia\nGui, o duque de Borgonha\nCom a irmã de Ferrabraz\nRei de toda Babilônia\nA França deu uma festa\nCom a maior cerimônia",
+   "Reuniu-se os doze pares\nNa grande festa pomposa\nQuando entrou um mensageiro\nPela praça luxuosa\nCom um baú de retratos\nTudo de dama formosa\n\nRoldão comprou um retrato\nDo mais formoso que havia\nDa princesa dona Angélica\nFilha do rei da Turquia\nQue reinava em Timorante\nDisse o mouro que vendia\n\nRoldão achou no retrato\nA rainha da formosura\nContemplava em seu palácio\nDia e noite a tal pintura\nE foi lhe tomando amor\nPara ser sua ama futura\n\nA festa continuava\nEntre par e cortesão\nCavalheiros estrangeiros\nDivididos por nação\nMas os pares tavam tristes\nPorque faltava Roldão\n\nCarlos Magno na varanda\nDo seu palácio decente\nPerguntou porque Roldão\nNão se achava presente\nResponderam os cavalheiros\nQue Roldão estava doente\n\nRicarte da Normandia\nFoi ao palácio de Roldão\nAchou-o doente de amor\nCom um retrato na mão\nAí contou-lhe o segredo\nQue tinha em seu coração\n\nDisse Roldão a Ricarte\n— Comprei a um mensageiro\n“O retrato duma dama\nFilha dum rei estrangeiro\nEntão perdi o sossego\nQue goza um príncipe solteiro”",
+   "“Perguntei-lhe de quem era\nO retrato tão galante\nDisse: <De Dona Angélica\nPrincesa de Timorante\nFilha de Abderaman\nO pagão mais arrogante>”\n\n“Tomei amor à princesa\nNas asas da formosura\nAqui passo dia e noite\nOlhando a sua pintura\nSe não for a minha esposa\nFindarei numa loucura”\n\n“Porém, eu acho custoso\nA minha resolução\nComo é que pode ser\nUm cavaleiro cristão\nGenro de um inimigo\nAlém disso, um rei pagão?”\n\nRicarte disse a Roldão:\n— Deixa lá esta tristeza\n“Que mais tarde ou mais cedo\nCasarás com a princesa\nContra o rei de Timorante\nEstou pronto à tua defesa”\n\nCarlos Magno com o exército\nNuma segunda bem cedo\nAssim que findou a festa\nCom os 12 pares sem medo\nFoi ajudar na Espanha\nGalafre, rei de Toledo\n\nCarlos Magno deu licença\nAos pares irem adiante\nChegaram no Rio Latéu\nMataram um grande gigante\nPassaram o caudaloso\nDas terras de Timorante\n\nEsses pares encontraram\nO general Almandrol\nTrazia vinte mil homens\nTudo soldado espanhol\nEntão travou-se um combate\nTremendo aos raios do Sol\n\nO general Almendrol\nEnfrentou com Oliveiros\nOfereceu fazer paz\nCom o nobre cavalheiro\nMas perdeu 12 mil homens\nE foi logo prisioneiro",
+   "Prometeram de o soltar\nPorém com a condição\nDe contar de Timorante\nSua praça e guarnição\nAí entraram com ele\nDebaixo de confissão\n\nAqui falou Almendrol:\n— Senhores, prestem atenção\n“O reino de Timorante\nÉ de grande guarnição\nTem uma légua de muro\nSoldados, mais de um milhão”\n\nOs cavalheiros disseram:\n— Já sabemos desde outrora\n“Que o rei Abderaman\nÉ seguro onde mora\nDiga-nos com quais soldados\nE aonde ele marcha agora”\n\n— O rei Abderaman\n“Sem campo fez estadia\nHá oito dias partiu\nCom soldados da Turquia\nLevou trezentos mil homens\nSem dizer pra onde ia”\n\n“Levou consigo a rainha\nE os vassalos importantes\nNa frente de seu exército\nVão 20 mil elefantes\nQue dando no inimigo\nEstrangula-o num instante”\n\n“E a mim deu suas ordens\nMe obrigando a seguir\nJunto a estes mil guerreiros\nQue acabais de destruir\nQue todo tempo de guerra\nReforça o ponto dali”\n\nAqui terminou os pares\nSua interrogação\nAlmendrol fez uma pausa\nE virou-se pra Roldão\nQue perguntou por Angélica\nLhe pedindo informação\n\nContinuou Almendrol:\n— Cavalheiro, essa princesa\n“Está na cova Tristefea\nUma enorme fortaleza\nÉ por causa da madrasta\nQue a enteada vive presa”",
+   "“A madrasta de Angélica\nSonhou que o príncipe estrangeiro\nSe enamorava de Angélica\nE vinha como um guerreiro\nE ela havia de ser\nA mulher deste guerreiro”\n\n“Que o rei de Timorante\nReparasse o que fazia\nMeter aquela princesa\nNa fortaleza que havia\nPor ela um príncipe estrangeiro\nUm grande mal lhe trazia”\n\n“O rei prendeu a princesa\nE botou-a na prisão\nNa cova da Tristefea\nQue é um grande alçapão\nE por causa da madrasta\nVive a moça em aflição”\n\n“É a cova Tristefea\nEspaçosa e adornada\nDe corredor, quarto e sala\nTem galeria preparada\n50 torres à roda\nLá Angélica está trancada”\n\n“Todo homem que for lá\nTem que morrer enforcado\nSomente o governador\nÉ quem vai, sendo chamado\nMas ouve fora da porta\nDe Angélica o recado”\n\n“Já completaram 3 anos\nQue ela foi sentenciada\nOs soldados mais valentes\nSão os que servem de guarda\nEstá servida de damas\nE da velha Zalabarda”\n\n“Angélica não tem crime\nPorém foi sentenciada\nSua distração é chorar\nPor viver encarcerada\nA rainha Fredegundes\nCom isto está consolada”\n\n“Daqui a 40 léguas\nÉ a praça Timorante\nO governador da praça\nÉ um soberbo gigante\nMuito teimoso e valente\nFeroz e mui vigilante”",
+   "Aqui findou Almendrol\nCom sua verbosidade\nOs seus interlocutores\nO puseram em liberdade\nFielmente agradeceram-lhe\nPor ter falado a verdade\n\nDisse Roldão: “Companheiros\nA minha resolução\nÉ seguir por Timorante\nCreio que é esta ocasião\nOu eu perco a minha vida\nOu a tiro da prisão”\n\n“Eu vivo desconsolado\nPorque Angélica está presa\nIgual uma criminosa\nNa prisão da fortaleza\nConfiado em minha espada\nVou defender a princesa”\n\nOs cavalheiros pararam\nTiveram muita alegria\nEm medir as suas armas\nCom o poder da Turquia\nDesembainharam as espadas\nA ver o que parecia\n\nAbderaman quando viu\nO grupo de cavalheiros\nConheceu ser inimigos\nPelas roupas de estrangeiros\nMandou logo vinte homens\nBuscá-los prisioneiros\n\nOs paladinos ao verem\nOs turcos em tal proposta\nJá estavam preparados\nUniram costa com costa\nAli não deixaram vivo\nQuem lhe levasse a resposta\n\nAbderaman zangou-se\nMandou de um regimento\nIr prender os cavalheiros\nTirar-lhes o atrevimento\nCem homens todos montados\nDar forte conhecimento\n\nOs valentes paladinos\nPras tantas lanças armadas\nAvançaram nos cem homens\nCom suas cortantes espadas\nMataram então todos cem\nLogo em poucas cuteladas",
+   "Dissera Abderaman:\n— Nossa luta está ruim\n“Estes são os 12 pares\nSem outros iguais assim\nEm valor tão semelhantes\nMas eu hoje dou-lhes fim”\n\nAbderaman soltou\nMil e setenta animais\nPara devorar os pares\nEm lutas descomunais\nOs pares mataram tudo\nFicaram pedindo mais\n\nAbderaman mandou\nTodo exército se mover\nFormar uma meia-lua\nCom os lados a volver\nFicando os pares no meio\nNenhum podia correr\n\nResistiram os paladinos\nComo leões enraivados\nSe lançaram no exército\nDerrubando nos dois lados\n45 mil turcos\nDeixaram mortos estirados\n\nEntão Abderaman\nVendo o mal que lhe causou\nEm ter cercado os pares\nArrependido ficou\nAtendendo a Fredegundes\nÀ noite se retirou\n\nVamos falar em Roldão,\nRicarte, amigo constante\nNo quarto dia de viagem\nAvistaram Timorante\nE Roldão só conversava\nEm libertar sua amante\n\nRoldão encontrou uns turcos\nNa manhã do outro dia\nMatou-os, vestiu as roupas\nCom o outro de Normandia\nEntraram como dois turcos\nCom linguagem da Turquia\n\nViram uma grande fumaça\nExalando dos fogões\nCozinhavam em seiscentos\nE cinquenta caldeirões\nComidas para os soldados\nQue ali faziam instruções",
+   "Viram ainda o exército\nQue fez muito admirá-los\nAos tigres e elefantes\nEnsinavam a matar cavalos\nPara atacar inimigos\nPrecisavam exercitá-los\n\nViram trinta mil soldados\nSoldados dos batalhões\nE uns dez mil cavaleiros\nDivididos os esquadrões\nViram a cova Tristefea\nFechada em dois alçapões\n\nAlugaram uma casa\nMais perto da fortaleza\nPois Roldão só trabalhava\nPra libertar a princesa\nMas achou muito custoso\nDar começo à sua empresa\n\nRicarte da Normandia\nConservou-se em lealdade\nCom o ourives mais rico\nQue havia na cidade\nComo lhe deu muito ouro\nPôde comprar-lhe amizade\n\nDisse Ricarte ao ourives\nQue era um mercador\nLá das terras do Egito\nOnde era morador\nQueria que lhe fizesse\nUma obra de valor\n\nPor este meio, Ricarte\nDescobriu uma traição\nE juntando muito ouro\nMandou fazer um leão\nDo tamanho de um homem\nComo primeira invenção\n\nEsse leão tinha juntas\nQue andava e se movia\nTodo de barriga oca\nNele um homem cabia\nE tinha os olhos furados\nQue escondido tudo via\n\nDisse Ricarte a ele\nQue somente pretendia\nDepois do leão já feito\nA Abderaman o vendia\nO segredo do leão\nA ninguém o descobria",
+   "Quando o leão estava pronto\nRicarte chamou Roldão\nE mandou que ele entrasse\nNa barriga do leão\nPois só assim ele via\nDona Angélica na prisão\n\nRicarte disse a Roldão\nQue tinha plena certeza\nDe vender a Abderaman\nO leão pela beleza\nO qual seria comprado\nPra divertir a princesa\n\nLogo que Ricarte visse\nSair de volta o leão\nSabia que dentro dele\nVinha Angélica ou Roldão\nComprava-o por todo preço\nE ficava em prontidão\n\nRoldão entrou no leão\nCom todo seu armamento\nDesta cena o ourives\nNão teve conhecimento\nQue a amizade de Ricarte\nEra um grande fingimento\n\nRicarte saiu à rua\nPuxando o seu leão\nJuntou gente para ver\nComo uma procissão\nBrutamonte quando viu\nChamou com muita ambição\n\nForam tratar do negócio\nComprou-o por um milhão\nE mandou levar à Angélica\nQue estava na prisão\nAssim adentrou Tristefea\nO cavalheiro Roldão\n\nAngélica recebeu\nO grande leão de ouro\nEla puxava, ele andava\nAchou que era um tesouro\nFoi guardado no seu quarto\nPra dar alívio a seu choro\n\nQuando foi a meia noite\nSaltou pra fora Roldão\nE quando Angélica viu\nSair homem do leão\nFoi atacada de medo\nDesmaiou, caiu no chão",
+   "Roldão levantou Angélica\nSentou-a numa cadeira\nAchou ainda mais formosa\nMais linda e mais fagueira\nDo que o lindo retrato\nQue ele tinha na carteira\n\nQuando Angélica tornou\nRoldão lhe falou primeiro\nDisse: “Angélica, não temas\nQue sou um príncipe estrangeiro\nSobrinho do Carlos Magno\nImperador mui guerreiro”\n\n“Eu comprei o teu retrato\nQue em meu peito repousa\nPara que fiques sabendo\nNão venho ver outra cousa\nO que me trouxe à Turquia\nFoi te fazer minha esposa”\n\nEla disse: “Cavalheiro\nEu só temo uma traição\nQue teu tio Carlos Magno\nCom meu pai vive em questão\nSe vens contra a minha sorte\nTu voltas no teu leão”\n\nDisse Roldão: “Pois Angélica\nMe julgas contra tua sorte\nMe mata com esta espada\nQue tem o aço tão forte\nEu morto por tua mão\nDe gosto perdoo a morte”\n\nEla disse: “Nobre príncipe\nSe é este teu mister\nSe queres ser meu esposo\nEu serei tua mulher\nMe roubas da Tristefea\nO mais breve que puder”\n\n“Se prometes respeitar\nA minha honestidade\nTu aqui na Tristefea\nGuarda a minha virgindade\nNão tentes contra meu crédito\nQue te consagro amizade”",
+   "Com esta doce resposta\nQue ela deu a Roldão\nConheceu o cavalheiro\nQue ganhou seu coração\nPassaram os primeiros dias\nFazendo combinação\n\nRoldão junto com Angélica\nDavam palestra ociosa\nO sair da Tristefea\nEra coisa perigosa\nAngélica se lastimava\nFicava toda chorosa\n\nViu Roldão passar o tempo\nDe libertar a princesa\nPois tinha vindo da França\nTirá-la da fortaleza\nSe dispuseram a sofrer\nA favor da sua empresa\n\nZalabarda viu Angélica\nA seus pés banhada em pranto\nPedindo com muitas lágrimas\nComo quem roga a um santo\nDizendo: “Se não valer-me\nDos teus pés não me levanto”\n\nDisse para Zalabarda:\n— Eu te dou muito dinheiro\n“Se deixares eu fugir\nDaqui com um cavalheiro\nQue entrou no leão de ouro\nSendo um príncipe estrangeiro”\n\nZalabarda refugou\nDizendo: “Não pode ser\nUma trama desta forma\nNunca se ouviu dizer\nEu devia descobrir\nPro governador saber”\n\nAngélica ficou branca\nDa frieza de Zalabarda\nPrivada da liberdade\nNuma masmorra trancada\nSeu desgosto foi tão grande\nQue ali ficou prostrada\n\nZalabarda condoeu-se\nAngélica não merecia\nComo uma filha sem mãe\nNuma prisão padecia\nDisse quando ela tornou\nQue seu pedido fazia",
+   "Com Angélica e Roldão\nCombinaram nesse dia\nQue dentro desse leão\nPrimeiro Angélica saía\nComprava por todo preço\nRicarte da Normandia\n\nComo não cabia os dois\nNa barriga do leão\nEra obrigado ficar\nNa Tristefea, Roldão\nAventurar a saída\nQue se deu em aflição\n\nNa noite que se ouvisse\nDa sineta uma chamada\nObrigava a Brutamonte\nLevantar de madrugada\nVir abrir a Tristefea\nPra ouvir a Zalabarda\n\nQuando o turco abrisse a porta\nCom a velha conversava\nRoldão nessa hora escura\nIa ver se enganava\nSe o turco desse fé\nEntão nas armas lutava\n\nRoldão para conseguir\nSua custosa jornada\nDeixou o amor em Angélica\nDinheiro em Zalabarda\nE ela avisava a Ricarte\nA noite precipitada\n\nAngelica entrou no leão\nE Zalabarda guiou\nEntão tocou a sineta\nO grandão se apresentou\nA velha deu-lhe o recado\nQue Angelica lhe mandou\n\n— Mandou dizer Angélica\n“Visto ter se assombrado\nCom este leão de ouro\nEm sonho lhe viu mudado\nVendesse, não o queria\nTemendo um mal resultado”\n\nE o leão saiu fora\nBrutamonte fez leilão\nRicarte da Normandia\nComprou-o por um milhão\nDizendo: “Vou à Lepônia\nVender ao rei meu leão”",
+   "Ricarte chegou em casa\nAbriu depressa o leão\nTirou Angélica fora\nFez-lhe uma saudação\nDeu-se logo a conhecer\nE perguntou por Roldão\n\nDisse Angélica: “Prepara\nÀs duas da madrugada\nVá à cova Tristefea\nPrevenido com a espada\nQue é quando Roldão sai\nDa Tristefea falada”\n\nAssim mesmo aconteceu\nFoi grande a revolução\nQuando a sineta tocou\nDespertou a guarnição\nBrutamonte saiu fora\nCom seu alfange na mão\n\nAbriu logo a Tristefea\nTemendo mau ocorrido\nA sineta parou logo\nO seu tocar sustenido\nZalabarda começou\nDando um recado fingido\n\nRoldão que ia passando\nTinha subido a escada\nMas o gigante deu fé\nEmbaraçou-lhe a passada\nBotou-lhe o alfange no peito\n— Quem é você, camarada?\n\nRoldão disse em língua turca:\n— Sou um soldado da guarda\n“Acordei pela sineta\nEstá tocando chamada\nVenho aqui te ajudar\nPor causa desta zuada”\n\nBrutamonte então gritou:\n— Me prendam este soldado\n“E o levem para a forca\nQue vai morrer enforcado!”\nRoldão puxou a espada\nDeu tudo por acabado\n\nEntão chegou a patrulha\nA guarnição investia\nUniu-se logo o Roldão\nRicarte da Normandia\nEles só dois paladinos\nLutando com a Turquia",
+   "Brutamonte já estava\nVendo os mortos pelo chão\nNão esperou que dois homens\nBrigassem com uma nação\nParou a luta e a braços\nSe atracou com Roldão\n\nRoldão pegou o gigante\nComo o mais enfurecido\nRolaram da escada abaixo\nCom tal estrondo e ruído\nQuando findaram os degraus\nFicaram sem os sentidos\n\nAcudindo Zalabarda\nCom bálsamo em prontidão\nEnganou-se no escuro\nEm vez de curar Roldão\nDeu no nariz do gigante\nQue se levantou do chão\n\nBrutamonte foi covarde\nPorque nessa ocasião\nDeu pegando seu alfange\nQuatro golpes em Roldão\nE deixou-o ali por morto\nQuase sem respiração\n\nRicarte da Normandia\nSustentava com a espada\nÀ porta da Tristefea\nUma luta encarniçada\nE corria sangue em bica\nQue parecia lavada\n\nBrutamonte então foi ver\nO que havia na guarnição\nE lastimou quando viu\nOs mortos fazer montão\nRicarte da Normandia\nMatando como Sansão\n\nRicarte cansou na luta\nDe fazer tanta destreza\nCaiu da escada abaixo\nProcurando uma defesa\nZalabarda fechou logo\nO portão da fortaleza\n\nZalabarda mais Ricarte\nForam tratar de Roldão\nCuraram suas feridas\nCom bálsamo ficou são\nRoldão pensando em Angélica\nNão tinha consolação",
+   "A esse tempo o ourives\nQue tinha feito o leão\nFoi descobrir o segredo\nTemendo sofrer prisão\nE disse que o cavalheiro\nQue o comprou era cristão\n\nBrutamonte então correu\nCom praças de guarnição\nCercou a casa de Ricarte\nMandou abrir o leão\nAchou Angélica dentro\nE deu-lhe voz de prisão\n\nAngélica ao se ver\nPresa ali por uma guarda\nComo uma moça donzela\nChorava injuriada\nE pediu a Brutamonte\nQue a matasse enforcada\n\nDiz Brutamonte: “Senhora\nVenho atrás de informação\nExaminar este caso\nDescobrir uma traição\nNão sabia que a senhora\nFugia neste leão”\n\n— És um gigante atrevido\n“Muito cheio de ousadia\nPois prender uma princesa\nCom soldado, é covardia\nPorém no tempo futuro\nTalvez me pagues um dia”\n\n— Pois já que foi descoberta\n“Para a prisão não recua\nDeixe pela minha conta\nFalar o povo da rua\nEu só digo que está presa\nE vai pra torre da lua”\n\nDisse ela: “Brutamonte\nAté quando é meu sofrer?\nContra mim é tanto algoz\nQue não me deixam viver\nEm vez de mãe é madrasta\nA que me faz padecer”\n\nZalabarda quando viu\nAngélica em direção\nDe ir pra torre da lua\nOnde era sua prisão\nComeçou logo a explicar\nO que fazia Roldão",
+   "Ensinou o subterrâneo\nCom um grande boqueirão\nSó Zalabarda sabia\nDeste cano pelo chão\nDava na torre da lua\nCom um restinho de escavação\n\nOs pares entram no cano\nQual dois homens esforçados\nAté de cinquenta arrobas\nPenhascos foram arrancados\nA fim de livrar Angélica\nDas mãos de tantos malvados\n\nBrutamonte então entrou\nNuma desesperação\nCaçou toda fortaleza\nCorredor, quarto e salão\nSua vontade só era\nMatar Ricarte e Roldão\n\nComo não achou os pares\nCom seu desejo tirano\nQuis matar a Zalabarda\nQue ocultava o engano\nA velha temendo a morte\nMostrou a boca do cano\n\nBrutamonte então mandou\nComo mais feroz gigante:\n— Matem estes dois soldados\n“De um modo extravagante\nQue se atreveram evadir\nA praça de Timorante”\n\nOs soldados embocaram\nNo cano em direção\nMorreram como um tingui\nNaquela situação\nOs pares mataram todos\nCom grande disposição\n\nBrutamonte quando viu\nA sua luta perdida\nDeixou a boca do cano\nCom barro e pedra entupida\nFicando os dois paladinos\nLá enterrados com vida\n\nOs paladinos no caso\nSofrendo a dor mais forte\nNão comiam e nem bebiam\nLastimando a triste sorte\nConsolando um ao outro\nEsperando pela morte",
+   "Nesse dia em Timorante\nChegam dois presos amarrados\nEram Urgel de Danoa\nE Guarim, um dos falados\nVieram presos da guerra\nE ficaram encarcerados\n\nDepois que Abderaman\nChegou todo esfarrapado\nVinha num cavalo manco\nTodo ele ensanguentado\nPor Carlos Magno e Galafre\nTinha sido derrotado\n\nChegou o nobre Oliveiros\nCom muita disposição\nE entrou em Timorante\nDisfarçado, no portão\nSó vinha a fim de livrar\nOs amigos da prisão\n\nNa mesma noite Oliveiros\nTomou logo a posição\nE subiu na fortaleza\nPor cima do paredão\nDegolou os sentinelas\nE penetrou na prisão\n\nGuarim e Urgel de Danoa\nQuando viram Oliveiros\nO seu colega de guerra\nAbraçaram o companheiro\nQue tinha vindo tirá-los\nDas garras do estrangeiro\n\nOliveiros quebrou os ferros\nE com muita ligeireza\nFez escadas das correntes\nEm cima da fortaleza\nE desceu os companheiros\nFez um ato de firmeza\n\nNa mesma hora Oliveiros\nCaçou Ricarte e Roldão\nNos canos da Tristefea\nCorredor, quarto e salão\nEncontrou foi muito sangue\nDerramado pelo chão\n\nChegou à boca do cano\nViu diversos espoliados\nO cano estava entupido\nCom muitos argamassados\nDesconfiou que os pares\nEstavam ali sepultados",
+   "Abriram a boca do cano\nLimparam bem a batida\nTiveram muita alegria\nFoi um gosto sem medida\nPorque Ricarte e Roldão\nAcharam ainda com vida\n\nNum quarto da fortaleza\nAcharam muito alimento\nComeram bem à vontade\nCoraram novo talento\nSe apossaram da Tristefea\nPra lutar em seguimento\n\nFicaram três de sentinelas\nNa porta da fortaleza\nE dois entraram no cano\nPara findar a empresa\nE dar na torre da lua\nOnde Angélica está presa\n\nQuando o dia amanheceu\nAumentou mais a zuada\nOs presos tinham fugido\nA prisão foi arrombada\nVieram a Tristefea\nAcharam a porta tomada\n\nConheceu Abderaman\nCom muita admiração\nQue já dois daqueles pares\nTinha visto na questão\nMas achou desconhecido\nO cavalheiro Roldão\n\nAbderaman investiu\nCom batalha desusada\nE perdeu muitos soldados\nNa Tristefea apertada\nPorém não pôde ganhar\nUm plano na sua estrada\n\nNesta hora foi o cano\nArrombado com certeza\nRicarte roubou Angélica\nE trouxe pra fortaleza\nMas incendiou a torre\nQuando tirou a princesa\n\nAbderaman ouviu gritar:\n— A praça está alarmada!\n“Fogo na torre da lua\nCom Angélica trancada!”\nAbderaman correu\nCom todo povo na guarda",
+   "Quando chegaram na torre\nJá estava devorada\nO telhado foi abaixo\nFicou a porta tapada\nLamentou Abderaman\n— Oh! Angélica foi queimada!\n\nEsta hora os paladinos\nAproveitaram mui bem\nPorque foram ao comércio\nArrombaram um armazém\nPreveniram a fortaleza\nCom comidas que convém\n\nMandou Abderaman\nO seu poder que não erra\nChamar todos os exércitos\nDas fronteiras de sua terra\n600 mil homens vieram\nCom seus generais de guerra\n\nO general Talamarte\nDa Etiópia que não falha\nCloromel, Mesopotâmia\nO Francião de Natália\nE Astaxus de Numídia\nPara vencer a batalha\n\nTodos eles combinaram\nQue era muita fraqueza\nAbderaman de inimigos\nNuma sua fortaleza\nAlém disso cinco homens\nSem auxílio de defesa\n\nAbderaman mandou\nFazer um grande vulcão\nNa boca de Tristefea\nDe breu, enxofre e alcatrão\nMas os pares se livraram\nFoi perdida a invenção\n\nInventou Abderaman\nFazer forjos pelo chão\nÀ roda de Tristefea\nQue saísse no portão\nAssim cairia os pares\nUm por um na sua mão\n\nSeria grande o perigo\nA Tristefea arrombada\nQue os pares não sabiam\nSe Angélica fosse achada\nPelas mãos do próprio pai\nHavia de ser queimada",
+   "Na hora que a Tristefea\nEstava quase fechando\nNa praça tocou rebate\nClarins, tambores ruflando:\nCarlos Magno e Galafre\nCom cem mil homens chegando\n\nCarlos Magno mandou logo\nEmbaixada de grandeza\nQue Abderaman se rendesse\nQue não contasse proeza\nE lhe mandasse os pares\nQue tinha na fortaleza\n\nAbderaman alertou\nAs colunas desencerra\nOrgulhoso na melhor\nDas praças de sua terra\nApresentou oitocentos\nMil homens, pra fazer guerra\n\nOs reis entraram em batalha\nForçaram de parte a parte\nAbderaman foi vencido\nCom três dias de combate\nE fugiu para a Etiópia\nJunto com o Talamarte\n\nBrutamonte quando viu\nQue a praça estava vencida\nChamou 50 mil homens\nFez uma boa fugida\nA rainha Fredegundes\nFicou nos campos perdida\n\nCarlos Magno tomou posse\nDaquele país pagão\nDistribui os tesouros\nCom a sua expedição\nCidades obedeceram\nAo imperador cristão\n\nTratou a princesa Angélica\nCom terna estimação\nPorque ia se casar\nCom seu sobrinho Roldão\nAngélica contou tudo\nQuanto sofreu na prisão\n\nMagno achou Fredegundes\nMulher de seu inimigo\nPrendeu essa feiticeira\nTrazendo do bosque abrigo\nQuis levá-la pra Angélica\nVingar-se e dar-lhe castigo",
+   "Fredegundes lhe pediu\nPra não levá-la escoltada\nÀ presença de Angélica\nSua maior intrigada\nComo não foi atendida\nMorreu lá desesperada\n\nAchou justo Carlos Magno\nQue uma rainha impura\nQue fez uma princesa órfã\nSofrer a maior injúria\nMorresse de hidrofobia\nNão quis dar-lhe sepultura\n\nGalafre tinha uma filha\nQue de Toledo era a flor\nJustou logo o casamento\nCom o grande imperador\nUm general de Galafre\nTeve ciúme abrasador\n\nO general Brutamonte\nAo rei Galafre engana\nConcordou com Salgueirão\nUma conspiração profana\nMarcharam para Toledo\nPara roubar Galiana\n\nToledo ao ver-se cercado\nResiste o cerco em defesa\nBrutamonte com as forças\nApertou o cerco em surpresa\nBrutamonte e Salgueirão\nForam roubar a princesa\n\nGaliana quando viu\nBrutamonte e Salgueirão\nJulgou Toledo vencido\nCom a sua guarnição\nSe dispôs heroicamente\nFalar na sua razão\n\nDisse ela: “Brutamonte\nEsta hora o que vem ver\nContra mim no meu palácio\nComo quem vem me ofender?\nTe retira, se não mando\nMinha guarda te prender”\n\nBrutamonte, atrevido:\n— Senhora, não estremeça\n“Se gritar por sua guarda\nTal coisa não aconteça\nPorque eu com este alfange\nHei de cortar-lhe a cabeça.”",
+   "“Ciúme de Carlos Magno\nContigo jurei casar\nTrouxe 50 mil homens\nToledo mandei cercar\nÀ força hás de ser minha\nHoje hei de te levar”\n\nGaliana o desengana\n— Inimigo de amor real\n“Se der um passo daí\nMato-me com este punhal\nCarlos Magno há de saber\nQue só a ele fui leal”\n\nE do cerco de Toledo\nDesertou algum soldado\nFora avisar a Galafre\nQue estava em guerra ocupado\nCarlos Magno quando soube\nFoi quem ficou mais vexado\n\nCarlos Magno mandou\nA volta de Timorante\nMandou que os 12 pares\nPra Toledo fossem adiante\nQue ele, Galafre e Angélica\nIam em marcha triunfante\n\nPartiram os cavalheiros\nE chegaram justamente\nNo bosque que Fredegundes\nMorrera raivosamente\nSeu corpo exposto ao Sol\nTinha virado serpente\n\nEssa serpente atacou\nCom uma luta raivosa\nPara devorar os pares\nComo fera venenosa\nMas os pares se livraram\nDesta batalha asquerosa\n\nChegaram pois em Toledo\nNos cavalos galopando\nDeram uma encontroada\nNos turcos, foram matando\nMataram logo cinquenta\nAssim que foram chegando\n\nAlarmou-se todo exército\nBrutamonte com arrogância\nMontou um bravo cavalo\nTomou uma grossa lança\nQueria tirar a fama\nDos 12 pares de França",
+   "Oliveiros deu na testa\nDesse soberbo gigante\nConheceu que na revolta\nEra ele o comandante\nPartiram um para o outro\nPara um combate importante\n\nPuseram as lanças no peito\nDeram grande encontroada\nRebentaram os escudos\nCada lança foi quebrada\nBrutamonte puxou o alfange\nOliveiros puxou a espada\n\nTrocaram um com o outro\nGrandes golpes reforçados\nO alfange topou a espada\nEram golpes tão pesados\nQue esbarraram se olhando\nCom braços atormentados\n\nOliveiros nessa hora\nTinha o escudo partido\nO capacete do grande\nTinha desaparecido\nFalaram um para o outro\nCada qual mais destemido\n\nO gigante botou um golpe\nEm Oliveiros, com esforço\nOliveiros foi na testa\nCom a espada até o pescoço\nO exército esmoreceu\nEntão tornou-se um destroço\n\nForam achar Brutamonte\nJunto com o Salgueirão\nNo palácio de Galiana\nForam mortos no salão\nBrutamonte por Oliveiros\nE Salgueirão por Roldão\n\nEntão foram os cavalheiros\nA Carlos Magno encontrar\nDeram parte que Toledo\nEstava em paz circular\nE a princesa Galiana\nEm festa estava a esperar",
+   "Às duas horas da tarde\nFoi a chegada decente\nDe Carlos Magno e Galafre\nCom seu exército valente\nForam cobertos de flores\nTratados garbosamente\n\nA princesa dona Angélica\nDivinamente trajada\nComo noiva de Roldão\nVinha bem acompanhada\nGaliana de alegria\nChorou com ela abraçada\n\nCarlos Magno foi à Roma\nVenceu em guerra o sultão\nDefendeu a Inglaterra\nDos combates de Olão\nAbderaman voltou\nCom a grande expedição\n\nE depois que Carlos Magno\nTerminou toda vingança\nPrendeu Abderaman\nNos mouros fez a matança\nCasou igual com Roldão\nTornaram feliz a França"
+  ],
+  "emPreparacao": false,
+  "audioFile": "audio/o-principe-roldao-no-leao-de-ouro.mp3",
+  "audioDuration": 2858.568,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 126.576
+   },
+   {
+    "title": "Parte 2",
+    "start": 126.576,
+    "duration": 108.48
+   },
+   {
+    "title": "Parte 3",
+    "start": 235.056,
+    "duration": 123.936
+   },
+   {
+    "title": "Parte 4",
+    "start": 358.992,
+    "duration": 123.504
+   },
+   {
+    "title": "Parte 5",
+    "start": 482.496,
+    "duration": 123.744
+   },
+   {
+    "title": "Parte 6",
+    "start": 606.24,
+    "duration": 124.968
+   },
+   {
+    "title": "Parte 7",
+    "start": 731.208,
+    "duration": 124.632
+   },
+   {
+    "title": "Parte 8",
+    "start": 855.84,
+    "duration": 123.072
+   },
+   {
+    "title": "Parte 9",
+    "start": 978.912,
+    "duration": 121.392
+   },
+   {
+    "title": "Parte 10",
+    "start": 1100.304,
+    "duration": 110.424
+   },
+   {
+    "title": "Parte 11",
+    "start": 1210.728,
+    "duration": 123.216
+   },
+   {
+    "title": "Parte 12",
+    "start": 1333.944,
+    "duration": 120.672
+   },
+   {
+    "title": "Parte 13",
+    "start": 1454.616,
+    "duration": 121.896
+   },
+   {
+    "title": "Parte 14",
+    "start": 1576.512,
+    "duration": 123.504
+   },
+   {
+    "title": "Parte 15",
+    "start": 1700.016,
+    "duration": 121.368
+   },
+   {
+    "title": "Parte 16",
+    "start": 1821.384,
+    "duration": 124.296
+   },
+   {
+    "title": "Parte 17",
+    "start": 1945.68,
+    "duration": 124.968
+   },
+   {
+    "title": "Parte 18",
+    "start": 2070.648,
+    "duration": 121.488
+   },
+   {
+    "title": "Parte 19",
+    "start": 2192.136,
+    "duration": 122.928
+   },
+   {
+    "title": "Parte 20",
+    "start": 2315.064,
+    "duration": 125.376
+   },
+   {
+    "title": "Parte 21",
+    "start": 2440.44,
+    "duration": 122.88
+   },
+   {
+    "title": "Parte 22",
+    "start": 2563.32,
+    "duration": 123.984
+   },
+   {
+    "title": "Parte 23",
+    "start": 2687.304,
+    "duration": 109.368
+   },
+   {
+    "title": "Parte 24",
+    "start": 2796.672,
+    "duration": 61.896
+   }
+  ]
+ },
+ {
+  "id": "juvenal-e-o-dragao",
+  "title": "História de Juvenal e o Dragão",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-juvenal-e-o-dragao.png",
+  "description": "Romance de cordel de Leandro Gomes de Barros em que o herói Juvenal, com seus três cachorros fiéis, enfrenta um dragão.",
+  "source": "Domínio público — Biblioteca Átila Almeida/UEPB (ed. Tupynanquim), OCR conferido",
+  "sourceUrl": "https://pt.wikisource.org/wiki/Autor:Leandro_Gomes_de_Barros",
+  "pages": [
+   "Quem ler esta história toda\nDo jeito que foi passada\nVê logo que o falso e vil\nNunca nos serve de nada\nQue a honra e fidelidade\nSempre foi recompensada.\n\nMorava um camponês\nNo subúrbio dum ducado\nJá faziam sete anos\nQue ele tinha enviuvado\nSó ficou com dois filhinhos\nNo que mais tinha cuidado.\n\nO velho adoeceu muito\nConhecendo que morria\nUm casebre e três carneiros\nSó era o que possuia\nDeu como herança a seus filhos\nE morreu no outro dia.\n\nFicaram ambos sozinhos\nUma moça e um rapaz\nDisse ela ao irmão:\n— A partilha você faz,\nFica lá com os carneiros\nQue no valor são iguais.\n\nFicou ela na choupana\nCumprindo a sina fatal\nO seu nome era Sofia\nO dele era Juvenal\nQue pensava em aventuras\nAtrás do bem ou do mal.\n\nJuvenal disse à irmã:\n— Não posso mais ter demora,\nVá viver com seu padrinho\nEu amanhã vou embora\nJunto com meus três carneiros\nPor este mundo afora.\n\nQuando foi no outro dia\nLimpou dos carneiros a lã\nPreveniu o necessário\nDespediu-se da irmã\nSeguiu com os três carneiros\nÀs seis horas da manhã.",
+   "Quando bateu meio-dia\nEle estava descansando\nNa sombra de um arvoredo\nOs três carneiros pastando\nViu que um sujeito estranho\nPerto dele ia chegando.\n\nAquele sujeito estranho\nTinha saído bem cedo\nCaçando com três cachorros\nNo penhasco dum rochedo\nFoi descansar nesse dia\nNaquele mesmo arvoredo.\n\nChegando no arvoredo\nFoi dizendo: — Oh! Meu rapaz\nSão seus aqueles carneiros\nQue eu vejo ali por trás?\nQuer trocar por meus cachorros?\nVeja o negócio que faz!\n\nJuvenal lhe respondeu:\n— Nós não podemos trocar\nOs meus carneiros no mato\nProcuram se alimentar\nAo passo que seus cachorros\nÉ preciso eu sustentar.\n\nLhe disse o desconhecido:\n— Nenhum dos três é ruim\nNa hora que estou com fome\nSó basta dizer assim:\nRompe-Ferro mãos à obra\nTraz pra ele e para mim.\n\n— Cada um destes cachorros\nÉ um grande defensor\nSe acaba, morre lutando\nEm defesa do senhor\nSão chamados: Rompe-Ferro,\nVentania e Provedor.\n\nJuvenal pensou um pouco\nDe ficar sem os carneiros\nMas lembrou-se que os cães\nSão amigos verdadeiros\nLhe disse: — Está feito a troca\nOs cães são mais companheiros. .",
+   "Dizia o rapaz consigo:\n— Na troca não fiz vantagem\nAndar com estes três cães\nPrecisa muita coragem\nÀs duas horas da tarde\nSeguiu a sua viagem.\n\nMais tarde chegou-lhe a fome\nNão tinha-aonde comprar\nFez como o sujeito disse\nNo momento de trocar:\n— Rompe-Ferro, mãos à obra!\nE cachorro foi buscar.\n\nToda ordem que ele dava\nO cachorro obedecia\nMandou ele às cinco horas\nAntes que findasse o dia\nTrouxe-lhe uma linda cesta\nCheia de comedoria.\n\nJuvenal pegou a cesta\nQuando acabou de jantar\nDeu ele aos cães dizendo:\n— Comam até se fartar!\nEu com três amigos destes\nNão temo de viajar.\n\nE quando os cães acabaram\nDavam pulos de alegria\nUm corria atrás do outro\nEm tresloucada folia\nFazendo festas ao moço\nQue satisfeito sorria.\n\nJuvenal seguiu viagem\nCada vez mais animado\nNaquela zona esquisita\nCom seus cachorros ao lado\nFoi dormir no outro dia\nNas terras de outro reinado.\n\nJá fazia um mês e tanto\nQue ele andava de viagem\nNo pé de uma grande serra\nAvistou uma carruagem\nAté para os dois cavalos\nEra difícil a passagem.",
+   "Ele vendo a carruagem\nFoi logo se aproximando\nViu dentro uma linda moça\nVinha de longe chorando\nO cocheiro muito triste\nSuspirava vez em quando.\n\nJuvenal viu a princesa\nEm pranto sem se calar\nDirigiu-se ao cocheiro:\n— Desculpe eu lhe perguntar,\nQue vem ver esta princesa\nNas brenhas deste lugar?\n\nQuase sem poder falar\nO cocheiro respondeu:\n— À princesa está chorando\nO culpado não fui eu\nDê licença, eu vou contar\nO caso como se deu:\n\n— Daqui a cinquenta léguas\nExiste um grande reinado\nQue passou mais de cem anos\nSendo o povo devorado\nPor um monstro horrendo e feio\nMisterioso e encantado.\n\n— É impossível contar\nA força que a fera tinha\nNão respeitava princesa\nDuque, nem rei, nem rainha\nDevorou toda polícia\nO exército e a marinha...\n\n— O povo todo alarmado\nMorrendo sem remissão\nPra toda parte que ia\nNão achava proteção\nO rei não tinha recurso\nPara remir a nação.\n\n— O rei já muito nervoso\nSó esperava morrer\nUm dia estava dormindo\nOuviu uma voz dizer:\n“— Vou te propor um negócio,\nResponda se quer fazer...",
+   "Eu sou a tirana fera\nQue venho me despedir\nPretendo dar-lhe um descanso\nE deixar de perseguir\nSe o senhor me prometer\nFazer o que lhe pedir.\n\nSe acaso aceitar o negócio\nDesde já fique avisado\nPra me mandar todo ano\nNum lugar determinado\nUma das moças bonitas\nQue tiver no seu reinado.\n\nEu só faço este negócio\nPra cessar a mortandade\nSe o senhor não cumprir\nE usar da falsidade Es\nEu venho de lá da furna\nDevorar toda cidade.”\n\n— Diante dessa ameaça\nO rei ficou sem ação,\nComo ele enfrentaria,\nTão grave situação?\nO jeito era dar apoio\nÀs propostas do dragão.\n\n— Então o rei sujeitou-se\nA todo ano mandar,\nUma das moças bonitas\nQue tivesse no lugar,\nDaqui vai ela pra furna\nPara a fera devorar.\n\n— É este o motivo justo\nDa nossa grande tristeza\nPra aqui já tenho trazido\nMuitas filhas da pobreza\nMas hoje tocou por sorte\nA esta infeliz princesa.\n\nJuvenal ficou imóvel,\nVendo a triste narração...\nPerguntou logo ao cocheiro:\n— Onde habita esse dragão?\n— Numa furna dessa serra\nE apontou-a com a mão.\n\nJuvenal disse ao cocheiro:\n— Vou fazer uma loucura\nAndo percorrendo terras\nEm busca duma aventura\nNão vou deixar essa fera\nComer esta criatura.",
+   "— Não digo por pabulagem,\nNunca temi inimigo,\nEu junto com meus três cães,\nSó Deus poderá comigo!\nEnfrento um cento de feras\nNão digo que vi perigo.\n\nDisse o cocheiro à princesa:\n— Acho bom se apear\nTodas que vem parar aqui\nVão a ele se entregar\nSe vossa alteza não for\nO monstro vem lhe buscar.\n\nEla aí desceu do carro,\nTrespassada de tristeza,\nJuvenal com muita pena\nDessa morte sem defesa,\nChamou os seus três cachorros\nAcompanhou a princesa.\n\nO cocheiro como estava\nQuase morto de pavor,\nGritou para Juvenal:\n— Aonde vai meu senhor?\nVolte daí, não prossiga\nQue o monstro é devorador.\n\nJuvenal nem deu ouvidos\nAo que ele estava dizendo,\nPorém de repente viu\nA montanha estremecendo,\nConheceu no mesmo instante\nQue a fera vinha descendo.\n\nIa a princesa na frente\nJuvenal mais atrasado!\nQuando a fera viu a moça\nDeu um urro agigantado\nAté os três cães ficaram\nCom o cabelo arrepiado.\n\nAí a fera avançou\nPara agarrar a princesa,\nJuvenal tomou a frente,\nPorém não mostrou fraqueza\nDepois gritou: — Rompe-Ferro,\nPreciso de tua defesa!",
+   "Quando Rompe-Ferro ouviu\nO grito do seu senhor,\nQue tinha enfrentado a fera,\nSem ter medo nem pavor,\nPartiu pra cima do monstro,\nComo um raio abrasador.\n\nO moço era destemido,\nCada cão o mais valente,\nAli bem incorporados\nLutando contra a serpente\nJuvenal no ferro frio\nE Rompe-Ferro no dente.\n\nEra um monstro sem feitio\nDe um corpo descomunal,\nTodo coberto de escamas,\nMais duro do que metal,\nTudo era mole na ponta\nDo ferro de Juvenal.\n\nA moça vendo o embrulho\nPender pro fundo da gruta\nDando cada rabiçaca\nCom uma força absoluta\nVendo a hora que o rapaz\nTambém morria na luta.\n\nAjoelhou-se por terra\nImplorando ao Criador:\n— Valei-me Pai Poderoso\nLivrai-me deste terror\nSalvai também esse moço\nDo Dragão devorador!\n\n— Também prometo, Senhor\nMeu pranto não é fingido\nSe nessa luta sangrenta\nO jovem não for vencido,\nQuando voltar ao meu reino\nFarei dele meu marido.\n\nE lá no fundo da gruta\nA luta era tenebrosa,\nA serpente dava urros\nE rabiçacas raivosas\nFazendo tremer a terra\nNaquela gruta rochosa.\n\nEsse mosntro possuía\nNo grande corpo um lugar\nDebaixo da asa esquerda\nQue quem pudesse acertar\nCom um pequeno ferimento\nEra capaz de matar.",
+   "Rompe-Ferro, experiente\nNesse lugar farejou\nDebaixo da asa esquerda\nDe repente mergulhou\nNo lugar mais perigoso\nO cachorro abocanhou.\n\nViu-se logo a diferença,\nQuando o cachorro mordeu\nO monstro deu um esturro,\nQue toda serra tremeu\nNa segunda abocanhada\nA serpente esmoreceu.\n\nAssim que Juvenal viu\nA fera dasanimar,\nSentou-se pra outro lado\nDizendo: — Vou descansar!..\nE deu ordem a Rompe-Ferro\nPara acabar de matar.\n\nDisse o rapaz: — Para que\nNinguém duvide da história\nQue lutei com esse monstro\nE na luta alcancei vitória;\nTiro dois dentes da fera\nPara servir de memória.\n\nQuando a moça se viu livre\nDaquele horrendo animal,\nFoi ajoelhar-se chorando,\nDiante de Juvenal\nPedindo pra acompanhá-la\nAté à corte imperial.\n\n— Exijo que vá comigo\nPra meu pai lhe conhecer\nEsse moço destemido\nQue me salvou de morrer\nMesmo pra recompensá-lo\nDa forma que merecer.\n\n— Terás lá no meu reinado\nTeu nome reconhecido\nPor todos da minha corte\nHá de ser bem recebido\nO mundo terá ciência\nDo teu valor merecido.\n\n— Tu salvaste a minha vida,\nEnfrentando este dragão,\nComo também te arriscando,\nSalvaste minha nação\nPortanto aqui te entrego\nAlma, vida e coração.",
+   "Disse ele: — Eu nada quero,\nDo benefício que fiz,\nDesejo que sua alteza\nSiga em paz, seja feliz,\nVou vê-la de hoje a três anos\nNa capital do páis.\n\nO cocheiro que pensava\nAo moço a fera matar,\nEle que estava de longe\nOuvindo a serra zoar,\nQuase morria de medo\nNem se moveu do lugar.\n\nJuvenal muito vexado,\nNão podia ter demora,\nDisse à princesa: — Desculpe\nEu não ir com a senhora!..\nBotou-a na carruagem,\nDespediu-se e foi embora.\n\nA imagem do rapaz,\nGravou-se divinamente,\nAnte os olhos da princesa\nTão casta, linda, inocente\nE uma paixão sublime\nGerminou rapidamente.\n\nJuvenal nunca pensou\nQue a sua protegida\nFosse cair novamente\nNas mãos da fera homicida...\nQue o tal cocheiro imundo,\nQuisesse tirar-lhe a vida.\n\nO cocheiro seguiu com ela\nAdiante lhe perguntou:\n— Vossa alteza pagou bem\nAquele que lhe salvou?\nDisse ela: — Eu quis pagar-lhe\nMas ele não aceitou.\n\nCom olhos de traidor\nFalou, assim, o cocheiro:\n— Aquele que lhe salvou\nÉ um grande aventureiro,\nAnda vagando no mundo\nNão precisa de dinheiro.\n\n— Se vossa alteza quisesse\nCom muita facilidade\nPode fazer num momento\nA minha felicidade\nDizer que matei a fera\nQuando chegar na cidade.",
+   "— A senhora nada perde\nMe fazendo este favor,\nPois aquele aventureiro\nÉ bruto não tem valor,\nVossa alteza perde tempo\nSe for dedicar-lhe amor.\n\nDisse a princesa ao cocheiro:\n— Eu não sou desconhecida!\nNão vou contar uma história\nQue não foi acontecida,\nTornar-me facinorosa\nPra quem salvou minha vida.\n\n— Nem permito que um Judas\nCovarde, vil, descabido,.\nInsulte desta maneira\nUm moço tão destemido,\nQue não sendo Deus e ele\nAgora eu tinha morrido.\n\nIam passando uma ponte\nO cocheiro disse assim:\n— O fulano não precisa,\nArranje isto para mim...\nSe a senhora não fizer,\nAqui mesmo dou-lhe fim!\n\n— Lhe atiro da ponte abaixo,\nO diabo tem de a levar,\nQuando eu chegar na corte,\nSe alguém me perguntar\nEu digo “a fera comeu-a”\nNinguém vai mais procurar.\n\nAquela infeliz princesa,\nConhecendo que morria,\nJurou perante o cocheiro,\nFazer como ele queria\nE aquele horrendo segredo\nPor ela ninguém sabia.\n\n— Eu juro perante a Deus\nQue negarei a verdade!\nQuando chegar lá na corte,\nFarei a vossa vontade...\nDigo que mataste a fera,\nQue devorava a cidade.",
+   "O cocheiro olhou pra ela\nRiu-se de satisfação:\n— Agora sim, princesinha\nSou um grande cidadão,\nSerei perante o monarca\nO grande herói da nação.\n\nQuando chegaram na corte\nA cidade estremeceu,\nDizia o povo em delírio:\n“ À princesa não morreu,\nO cocheiro trouxe ela\nA fera não a comeu! ”\n\nQuando o rei viu a princesa,\nQuase morre de alegria,\nAí contaram a história\nComo o cocheiro queria,\nDisse o rei: — És um fidalgo\nDa alta aristocracia.\n\nDisse o cocheiro ao monarca:\n— Dê-me licença narrar\nQuando chegamos à furna\nQue fiz o carro parar\nEu disse para a princesa:\n— Acho bom se apear!\n\n— Ela aí desceu do carro,\nTrespassada de tristeza...\nEu fiquei com muita pena\nDessa morte sem defesa,\nSaquei pelo meu punhal\nE acompanhei a princesa.\n\n— À princesa como estava\nQuase morta de pavor\nMe disse: “ deixe-me só\nVolte à corte por favor\nVolte daqui, não prossiga\nO monstro é devorador! ”\n\n— Eu aí não dei ouvidos\nAo que ela foi dizendo,\nPorém de repente ouvi\nA montanha estremecendo,\nConheci no mesmo instante\nQue a fera vinha descendo.",
+   "— la a princesa na frente,\nEu ia mais atrasado,\nQuando a fera viu a moça,\n- Deu um urro agigantado,\nConfesso que até fiquei\nDe cabelo arrepiado.\n\n— Mas uma coisa dizia:\nNão deixe a moça morrer,\nSe salvares a princesa,\nMuito feliz há de ser:\nPortanto enfrente o perigo,\nRepare o que vai fazer.\n\n— Aí a fera avançou\nPara agarrar a princesa,\nLigeiro tomei a frente,\nPorém não mostrei fraqueza,\nNunca pensei majestade,\nPossuir tanta destreza!\n\n— Era um monstro sem feitio\nDe um corpo descomunal,\nTodo coberto de escamas,\nMais duro do que metal\nPorém tudo ficou mole\nNa ponta do meu punhal.\n\n— Danei-lhe uma punhalada\nQue até seu corpo rangeu,\nA fera deu um esturro\nQue toda terra tremeu,\nNa segunda punhalada\nA serpente esmoreceu.\n\n— Acabei de lhe matar\nComo quem não fez vantagem,\nBotei a linda princesa\nSem força na carruagem,\nDeixei a fera estendida,\nVoltei então da viagem.\n\nO povo todo deu crença\nAo que o cocheiro dizia\nO rei disse: — És um herói,\nMostraste ter valentia!\nVou promover-te a fidalgo\nDa alta aristocracia.",
+   "Apertou ele nos braços\nCheio de contentamento\nDizendo: — Minha filha vive\nPelo teu merecimento,\nComo não posso pagar-te\nDou-te ela em casamento.\n\nA princesa quando ouviu\nFalar em tal casamento\nMudou de cor de repente\nQuase dá-lhe um passamento\nOh, meu Deus! — dizia ela:\nPra que fiz tal juramento?\n\nE correndo pra seu quarto\nNum pranto desensofrido\nExclamava: — Meu bom Pai!\nOh! Quanto tenho sofrido,\nMande Juvenal meu Deus\nCoitado, ele foi traído!\n\n— Pelo ódio e ambição\nDe um imundo cocheiro,\nVou perder o meu amado,\n“O meu herói verdadeiro,\nDá-lhe um aviso meu Pai\nDeste plano traiçoeiro!\n\n— Ah! Se eu pudesse agora,\nContar tudo à majestade...\nDizer que esse cocheiro\n“Não quer falar a verdade,\nMas devido a minha jura,\nPerdi a felicidade!..\n\nLeitor, deixamos aqui\nFechada em seu aposento\nA bela e meiga princesa\nLamentando o seu tormento\nE vamos ver Juvenal\nOnde está neste momento.\n\nDepois de salvar a moça\nO belo rapaz seguiu\nEm busca doutra aventura\nÀ viagem prosseguiu\nJunto com os três cachorros\nEm outro reino dormiu.",
+   "Naquela noite sonhou\nQue estava num reinado\nEm uma linda manhã,\nO castelo engalanado\nDe rosas e finas flores\nEra o solo atapetado.\n\nUm perfume inebriável\nRecendia no espaço\nBelas damas sorridentes\nTinha ele em cada braço\nVestindo finas fazendas\nDuma beleza sem jaço.\n\nNum lindo trono de ouro\nSe via a linda princesa\nTrajando um vestido branco\nDe fulgurante beleza\nTrazendo véu e capela\nDeslumbrante na riqueza.\n\nNisto chega a majestade\nO bispo e um escrivão\nDisseram então para ele:\n“ Se apresse cidadão!\nPra receber da princesa\nSua nobre e santa mão.”\n\nNesse ínterim chega um homem\nDe semblante aborrecido\nQue disse: — Parem com isso\nEsse moço é um bandido!\nQuer desfrutar uma glória\nSem a ter adquirido.\n\nE Juvenal mesmo em sonho\nFez uso do seu punhal\nSeu inimigo também\nPuxou da cinta outro igual\nTravou-se uma luta horrenda\nSangrenta, cruel, brutal.\n\nNo fim da luta ele viu\nAs flores todas pisadas\nAs damas por sobre o solo\nSe sentindo desmaiadas\nEle preso na parede\nSobre lanças e espadas.\n\nSeu inimigo sorrindo\nDe braço com a princesa\nO povo lhe dando vaias\nEle preso sem defesa\nNisto o rapaz acordou-se\nAssustado com certeza.",
+   "Juvenal ficou pensando\nNesse sonho aborrecido\nE disse consigo mesmo:\n— Que terá acontecido?\nA princesa que salvei\nTalvez tenha me traído.\n\nMas depois disse consigo:\n— Não posso temer traição\nSei mesmo que a princesa\nMe ama de coração\nSaberei toda verdade\nAo regressar à nação.\n\n— E se algum atrevido,\nUm covarde ou traidor\nTiver forçado a princesa\nÀ recusar meu amor\nNesse dia fico louco\nBebo o sangue do impostor.\n\nConfiado na princesa\nNo punhal e no Divino\nJuvenal seguiu viagem\nSempre como peregrino\nCom seus cachorros de um lado\nProtegendo seu destino.\n\nE assim passou um ano\nE Juvenal prosseguia,\nSua vida aventurosa\nPensando voltar um dia,\nPois ele disse à princesa\nCom três anos voltaria.\n\nDeixemos ele um instante\nE voltemos ao reinado\nOnde o cocheiro covarde\nViu seu plano coroado\nEra agora herói do rei\nSó faltava ter casado.\n\nÀ princesa em casamento\nNão queria ouvir falar,\nO rei marcou para um ano,\nPara se realizar,\nNo tempo ela adoeceu,\nSomente pra não casar.\n\nFoi uma doença séria\nAcompanhada de dor,\nMas tudo isso arranjado\nPor conhecido doutor,\nBem pago pela princesa\nFilha do imperador.",
+   "O cocheiro aperreado,\nSempre junto a majestade\nPedia para apressar\nEsse laço de amizade\nTemendo que com mais tempo\nSe descobrisse a verdade.\n\nO comentário na rua\nEra bem desencontrado\nUm dizia que o cocheiro\nDe fato tinha lutado\nCom a fera desumana\nQue devorava o reinado.\n\nOutro porém respondia\nQue era combinação\nO rei não queria dar\nA filha para o Dragão\nE mais tarde quem pegava\nEram os filhos da nação.\n\nParemos aqui leitor\nDeixemos isso pra frente\nVamos saber como passa\nA princesinha doente\nSeu pai estava ficando\nSevero e muito exigente.\n\nAssim passou mais dois anos\nCom mais um fazia três\nPisse o rei à sua filha:\n— Há de casar este mês\nEu garanti a teu noivo\nPra não passar desta vez.\n\nA moça mais uma vez\nLembrou-se de Juvenal\nExclamou: — Tudo acabou-se\nMinha sina foi fatal,\nVou casar-me com um monstro,\nTraidor como um chacal.\n\nFaltavam apenas dois dias\nPara o grande casamento\nO castelo em reboliço\nEra grande o movimento:\nEnfeites, bolos, comidas\nTudo estava em andamento.\n\nNa véspera do casamento\nViu-se entrar um viajante\nLevando mais três cachorros\nDum tamanho estravagante\nEra Juvenal que vinha\nEm busca de sua amante.",
+   "Juvenal ouviu dizer:\n“ Por uma felicidade,\nCasa hoje um grande herói\nCom a filha do majestade,\nPorque matou o dragão\nQue devorava a cidade.”\n\nJuvenal cego de raiva\nNa mesma hora rompeu:\n— Esse homem é mentiroso\nSem ver o monstro correu\nO dragão de quem se fala,\nQuem matou ele foi eu!\n\nOs praças ouvindo falar\nDaquele “nobre” senhor,\nDisseram logo: — Está preso\nInfame conspirador\nMaltratando em praça pública\nO genro do imperador!\n\nJuvenal pulou pra trás\nBateu palma para um cão,\nPartiu pros guardas dizendo:\n— Sou filho de outra nação,\nAinda vindo o exército\nNão me entrego à prisão!\n\nAí travou-se uma luta\nOs cães entraram no meio\nEm menos de meia hora\nEra um estandarte feio\nQue o rei lá do palácio\nEstava ouvindo o tiroteio.\n\nForam dar parte ao rei\nDa grande calamidade\nDizendo: — Aí tem um moço\nQue hoje entrou na cidade\nTem morto tanto soldado\nQue é uma barbaridade.\n\n— Ele conduz três cachorros\nSão três panteras iguais,\nO homem briga por dez,\nPula mais que Satanás,\nDa sua espada sai fogo\nComo as chamas infernais.",
+   "O noivo com a notícia\nDoeu-lhe no pensamento\nDisse o rei aos convidados:\n— Demorem aí um momento\nEsperem a minha chegada\nPra fazer o casamento.\n\nO rei chegou foi entrando\nNo meio da multidão\nGritou: — Está garantido\nQuem fez a revolução\nQuero saber como foi\nO princípio da questão.\n\nCom a chegada do rei\nO povo todo acalmou\nJuvenal com seus três cães\nUm arranhão não levou,\nChegou pra perto do rei\nPor esta forma falou:\n\n— Sua alteza vá sabendo\nNunca fui homem malvado,\nPretendo contar-lhe tudo\nDa forma que foi passado,\nMas quero que minha história\nSeja ouvida no reinado.\n\nDali mesmo o rei levou\nJuvenal para o salão\nPra contar de que maneira\nPrincipiou a questão\nQuando o moço entrou na sala\nTudo mudou de feição.\n\nÀ moça ao ver seu amante\nChorou de tanta alegria\nPor saber que todo falso\nEle agora descobria\nE finalmente depois\nCom ele se casaria.\n\nMas quando o cocheiro viu\nAquele recém chegado,\nConheceu logo os cachorros,\nFicou da cor de um finado,\nE disse consigo mesmo:\n— Agora estou desgraçado!",
+   "Disse Juvenal ao rei:\n— Me disseram sem maldade:\n“ Hoje casa um grande herói\nCom a filha do majestade\nPorque matou um dragão\nQue devorava a cidade.”\n\n— Eu fiquei cego de raiva\nPorque isso não se deu,\nE disse: ele é mentiroso,\nSem ver o monstro correu!\nO dragão de que se fala,\nQuem matou ele foi eu!\n\n— Aí os soldados todos\nMe deram voz de prisão,\nEu gritei por meus cachorros\nE fiquei de prontidão,\nPor este grande motivo\nPrincipiou a questão.\n\n— Lutei pelo meu direito\nComo qualquer um lutava,\nMe acabava lutando\nMas eu não me entregava\nO céu virava fumaça\nA terra se desmanchava.\n\n— Estou contando a história\nQue a condição me obrigou,\nA fera de que se fala\nFoi este homem que matou\nA princesa é testemunha\nDe tudo que se passou.\n\nO rei chamou a princesa\nPra contar o que sabia\nEla prontamente veio\nTrespassada de alegria\nDesabafar essa mágoa\nQue há três anos sofria.\n\nEla aí continuou\nPara todo mundo ver:\n— Meu pai está perguntando\nPorque deseja saber...\nSim senhor, foi esse o homem\nQuem me salvou de morrer!",
+   "— Quando eu fiquei no bosque\nOnde o cocheiro deixou\nQue ia subindo a serra\nEsse homem me acompanhou\nFoi lutar com o dragão\nEu vi quando ele matou.\n\n— Quando ele matou o monstro\nNessa mesma ocasião,\nArrancou dois grandes dentes,\nJulgando ter precisão,\nSe não perdeu ainda tem\nOs dois dentes do dragão.\n\n— Depois o moço levou-me\nBotou-me na carruagem,\nMuito decente e modesto\nComo quem não fez vantagem,\nAli apertou-me a mão\nE seguiu sua viagem.\n\n— Agora o cocheiro sim,\nFez verdadeira traição!\nEle pensava, meu paí\nQue não tinha punição,\nMas vou contar a miúdo\nToda sua narração.\n\n— O cocheiro saiu comigo\nAdiante me perguntou:\n“ Vossa alteza pagou bem\nAquele que lhe salvou? ”\nEu lhe disse: fui pagar\nMas ele não aceitou.\n\n— Disse ele: “sendo assim\nMe dê vossa proteção,\nDizendo em casg a seu pai\nQue eu matei o dragão\nTodo mundo lhe acredita\nNinguém lhe dirá que não!”\n\n— Então eu disse para ele:\nNunca fui desconhecida,\nNão vou contar uma história\nQue não foi acontecida.\nUsando da falsidade\nPra quem salvou minha vida.",
+   "— Nem permito que um Judas\nCovarde, vil, descabido,\nInsulte desta maneira\nUm homem tão destemido,\nQue não sendo Deus e ele\nAgora eu tinha morrido.\n\n— famos passando uma ponte\nQuando ele disse assim:\n“ Abra os seus olhos princesa,\nArranje isto pra mim!\nSe a senhora negar isto\nAqui mesmo dou-lhe fim! ”\n\n“ Lhe atiro da ponte embaixo\nO Diabo tem de a levar,\nQuando eu chegar na corte\nQue alguém me perguntar,\nEu digo: a fera comeu-a!\nNinguém mais vai procurar. ”\n\n— Eu que me achava sozinha,\nConhecendo que morria,\nJurei perante o cocheiro,\nFazer como ele queria...\nJurando mais que o segredo\nPor mim não se descobria.\n\n— E foi assim meu bom pai\nQue pude me defender,\nDe ser lançada da ponte\nDecidida a não morrer,\nMas Deus protegeu-nos pai,\nFez a verdade vencer!\n\nAí descobriu-se tudo\nO rei ficou se mordendo\nDisse ali mesmo ao cocheiro:\n— Você vai morrer sabendo!\nMandou por quatro carrascos\nTirar-lhe o couro ele vendo.\n\nCasou-se a linda princesa\nCom o valente Juvenal,\nRepercutiu a notícia\nPelo o mundo universal,\nRolou festa quinze dias\nNo palácio imperial.",
+   "Juvenal no outro dia\nÀs seis horas da manhã,\nMandou um grande cortejo\nBuscar sua linda irmã,\nAquela menina esbelta\nDas faces cor de romã.\n\nQuando os cães viram a menina\nFicaram de prontidão\nE disseram a Juvenal:\n— Está finda a nossa missão\nQueríamos ver se a riqueza\nMudava teu coração.\n\nOs cães eram encantados,\nNão podiam ter demora,\nSe transformaram em três pássaros\nAlvos da cor da aurora,\nDisseram: — Adeus Juvenal!\nVoaram, se foram embora."
+  ],
+  "emPreparacao": false,
+  "audioFile": "audio/juvenal-e-o-dragao.mp3",
+  "audioDuration": 2427.816,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 108.312
+   },
+   {
+    "title": "Parte 2",
+    "start": 108.312,
+    "duration": 112.368
+   },
+   {
+    "title": "Parte 3",
+    "start": 220.68,
+    "duration": 109.992
+   },
+   {
+    "title": "Parte 4",
+    "start": 330.672,
+    "duration": 108
+   },
+   {
+    "title": "Parte 5",
+    "start": 438.672,
+    "duration": 121.896
+   },
+   {
+    "title": "Parte 6",
+    "start": 560.568,
+    "duration": 109.008
+   },
+   {
+    "title": "Parte 7",
+    "start": 669.576,
+    "duration": 121.92
+   },
+   {
+    "title": "Parte 8",
+    "start": 791.496,
+    "duration": 122.568
+   },
+   {
+    "title": "Parte 9",
+    "start": 914.064,
+    "duration": 124.512
+   },
+   {
+    "title": "Parte 10",
+    "start": 1038.576,
+    "duration": 107.064
+   },
+   {
+    "title": "Parte 11",
+    "start": 1145.64,
+    "duration": 107.64
+   },
+   {
+    "title": "Parte 12",
+    "start": 1253.28,
+    "duration": 107.496
+   },
+   {
+    "title": "Parte 13",
+    "start": 1360.776,
+    "duration": 113.016
+   },
+   {
+    "title": "Parte 14",
+    "start": 1473.792,
+    "duration": 124.44
+   },
+   {
+    "title": "Parte 15",
+    "start": 1598.232,
+    "duration": 119.952
+   },
+   {
+    "title": "Parte 16",
+    "start": 1718.184,
+    "duration": 123.672
+   },
+   {
+    "title": "Parte 17",
+    "start": 1841.856,
+    "duration": 108.984
+   },
+   {
+    "title": "Parte 18",
+    "start": 1950.84,
+    "duration": 107.04
+   },
+   {
+    "title": "Parte 19",
+    "start": 2057.88,
+    "duration": 106.464
+   },
+   {
+    "title": "Parte 20",
+    "start": 2164.344,
+    "duration": 106.92
+   },
+   {
+    "title": "Parte 21",
+    "start": 2271.264,
+    "duration": 109.152
+   },
+   {
+    "title": "Parte 22",
+    "start": 2380.416,
+    "duration": 47.4
+   }
+  ]
  }
 ];
