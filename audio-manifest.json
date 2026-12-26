@@ -1997,5 +1997,617 @@
     "duration": 47.4
    }
   ]
+ },
+ "scientific-advertising": {
+  "chapters": [
+   {
+    "title": "Chapter 1 — How Advertising Laws Are Established",
+    "file": "audio/scientific-advertising-how-advertising-laws-are-established.mp3",
+    "duration": 633,
+    "bytes": 3798237
+   },
+   {
+    "title": "Chapter 2 — Just Salesmanship",
+    "file": "audio/scientific-advertising-just-salesmanship.mp3",
+    "duration": 562.8,
+    "bytes": 3377325
+   },
+   {
+    "title": "Chapter 3 — Offer Service",
+    "file": "audio/scientific-advertising-offer-service.mp3",
+    "duration": 285.3,
+    "bytes": 1711965
+   },
+   {
+    "title": "Chapter 4 — Mail Order Advertising – What It Teaches",
+    "file": "audio/scientific-advertising-mail-order-advertising-what-it-teaches.mp3",
+    "duration": 684.2,
+    "bytes": 4105533
+   },
+   {
+    "title": "Chapter 5 — Headlines",
+    "file": "audio/scientific-advertising-headlines.mp3",
+    "duration": 516.1,
+    "bytes": 3096813
+   },
+   {
+    "title": "Chapter 6 — Psychology",
+    "file": "audio/scientific-advertising-psychology.mp3",
+    "duration": 693.6,
+    "bytes": 4161549
+   },
+   {
+    "title": "Chapter 7 — Being Specific",
+    "file": "audio/scientific-advertising-being-specific.mp3",
+    "duration": 437,
+    "bytes": 2622189
+   },
+   {
+    "title": "Chapter 8 — Tell Your Full Story",
+    "file": "audio/scientific-advertising-tell-your-full-story.mp3",
+    "duration": 434.2,
+    "bytes": 2605197
+   },
+   {
+    "title": "Chapter 9 — Art In Advertising",
+    "file": "audio/scientific-advertising-art-in-advertising.mp3",
+    "duration": 499.3,
+    "bytes": 2996013
+   },
+   {
+    "title": "Chapter 10 — Things Too Costly",
+    "file": "audio/scientific-advertising-things-too-costly.mp3",
+    "duration": 554.9,
+    "bytes": 3329517
+   },
+   {
+    "title": "Chapter 11 — Information",
+    "file": "audio/scientific-advertising-information.mp3",
+    "duration": 394.7,
+    "bytes": 2368173
+   },
+   {
+    "title": "Chapter 12 — Strategy",
+    "file": "audio/scientific-advertising-strategy.mp3",
+    "duration": 535.2,
+    "bytes": 3211437
+   },
+   {
+    "title": "Chapter 13 — Use Of Samples",
+    "file": "audio/scientific-advertising-use-of-samples.mp3",
+    "duration": 685.8,
+    "bytes": 4115325
+   },
+   {
+    "title": "Chapter 14 — Getting Distribution",
+    "file": "audio/scientific-advertising-getting-distribution.mp3",
+    "duration": 449.8,
+    "bytes": 2698797
+   },
+   {
+    "title": "Chapter 15 — Test Campaigns",
+    "file": "audio/scientific-advertising-test-campaigns.mp3",
+    "duration": 563.9,
+    "bytes": 3383805
+   },
+   {
+    "title": "Chapter 16 — Leaning On Dealers",
+    "file": "audio/scientific-advertising-leaning-on-dealers.mp3",
+    "duration": 259.1,
+    "bytes": 1554717
+   },
+   {
+    "title": "Chapter 17 — Individuality",
+    "file": "audio/scientific-advertising-individuality.mp3",
+    "duration": 208.3,
+    "bytes": 1250301
+   },
+   {
+    "title": "Chapter 18 — Negative Advertising",
+    "file": "audio/scientific-advertising-negative-advertising.mp3",
+    "duration": 160.5,
+    "bytes": 963165
+   },
+   {
+    "title": "Chapter 19 — Letter Writing",
+    "file": "audio/scientific-advertising-letter-writing.mp3",
+    "duration": 385.2,
+    "bytes": 2311725
+   },
+   {
+    "title": "Chapter 20 — A Name That Helps",
+    "file": "audio/scientific-advertising-a-name-that-helps.mp3",
+    "duration": 232.7,
+    "bytes": 1396605
+   },
+   {
+    "title": "Chapter 21 — Good Business",
+    "file": "audio/scientific-advertising-good-business.mp3",
+    "duration": 354.5,
+    "bytes": 2127405
+   }
+  ],
+  "duration": 9530.1,
+  "bytes": 57185793
+ },
+ "my-life-in-advertising": {
+  "chapters": [
+   {
+    "title": "Preface",
+    "file": "audio/my-life-in-advertising-preface.mp3",
+    "duration": 153,
+    "bytes": 918381
+   },
+   {
+    "title": "Chapter 1 — Early Influences",
+    "file": "audio/my-life-in-advertising-capitulo-01.mp3",
+    "duration": 1555.2,
+    "bytes": 9331581
+   },
+   {
+    "title": "Chapter 2 — Lessons in Advertising and Selling",
+    "file": "audio/my-life-in-advertising-capitulo-02.mp3",
+    "duration": 1272.9,
+    "bytes": 7637709
+   },
+   {
+    "title": "Chapter 3 — My Start in Business",
+    "file": "audio/my-life-in-advertising-capitulo-03.mp3",
+    "duration": 1123,
+    "bytes": 6738429
+   },
+   {
+    "title": "Chapter 4 — How I Got My Start in Advertising",
+    "file": "audio/my-life-in-advertising-capitulo-04.mp3",
+    "duration": 1365.2,
+    "bytes": 8191389
+   },
+   {
+    "title": "Chapter 5 — Larger Fields",
+    "file": "audio/my-life-in-advertising-capitulo-05.mp3",
+    "duration": 1335.6,
+    "bytes": 8013981
+   },
+   {
+    "title": "Chapter 6 — Personal Salesmanship",
+    "file": "audio/my-life-in-advertising-capitulo-06.mp3",
+    "duration": 1053.9,
+    "bytes": 6323709
+   },
+   {
+    "title": "Chapter 7 — Medical Advertising",
+    "file": "audio/my-life-in-advertising-capitulo-07.mp3",
+    "duration": 1412.3,
+    "bytes": 8473917
+   },
+   {
+    "title": "Chapter 8 — My Liquozone Experience",
+    "file": "audio/my-life-in-advertising-capitulo-08.mp3",
+    "duration": 1069.7,
+    "bytes": 6418173
+   },
+   {
+    "title": "Chapter 9 — The Start of My Seventeen Years with an Advertising Agency",
+    "file": "audio/my-life-in-advertising-capitulo-09.mp3",
+    "duration": 1348.4,
+    "bytes": 8090589
+   },
+   {
+    "title": "Chapter 10 — Automobile Advertising",
+    "file": "audio/my-life-in-advertising-capitulo-10.mp3",
+    "duration": 1454.9,
+    "bytes": 8729661
+   },
+   {
+    "title": "Chapter 11 — Tire Advertising",
+    "file": "audio/my-life-in-advertising-capitulo-11.mp3",
+    "duration": 836.7,
+    "bytes": 5020365
+   },
+   {
+    "title": "Chapter 12 — Early History of Palmolive",
+    "file": "audio/my-life-in-advertising-capitulo-12.mp3",
+    "duration": 1237,
+    "bytes": 7422285
+   },
+   {
+    "title": "Chapter 13 — Puffed Grains and Quaker Oats",
+    "file": "audio/my-life-in-advertising-capitulo-13.mp3",
+    "duration": 873.9,
+    "bytes": 5243853
+   },
+   {
+    "title": "Chapter 14 — Pepsodent",
+    "file": "audio/my-life-in-advertising-capitulo-14.mp3",
+    "duration": 630.6,
+    "bytes": 3783837
+   },
+   {
+    "title": "Chapter 15 — Some Mail-Order Experiences",
+    "file": "audio/my-life-in-advertising-capitulo-15.mp3",
+    "duration": 1113.5,
+    "bytes": 6681261
+   },
+   {
+    "title": "Chapter 16 — Reasons for Success",
+    "file": "audio/my-life-in-advertising-capitulo-16.mp3",
+    "duration": 863.8,
+    "bytes": 5182797
+   },
+   {
+    "title": "Chapter 17 — Scientific Advertising",
+    "file": "audio/my-life-in-advertising-capitulo-17.mp3",
+    "duration": 1545.2,
+    "bytes": 9271533
+   },
+   {
+    "title": "Chapter 18 — My Great Mistake",
+    "file": "audio/my-life-in-advertising-capitulo-18.mp3",
+    "duration": 986.6,
+    "bytes": 5920077
+   },
+   {
+    "title": "Chapter 19 — Some Things Personal",
+    "file": "audio/my-life-in-advertising-capitulo-19.mp3",
+    "duration": 778.7,
+    "bytes": 4672173
+   }
+  ],
+  "duration": 22010.1,
+  "bytes": 132065700
+ },
+ "reason-why-advertising": {
+  "chapters": [
+   {
+    "title": "Chapter 1 — You Must Do the Sum to Prove It",
+    "file": "audio/reason-why-advertising-you-must-do-the-sum-to-prove-it.mp3",
+    "duration": 261.5,
+    "bytes": 1568973
+   },
+   {
+    "title": "Chapter 2 — To Whom Are You Advertising?",
+    "file": "audio/reason-why-advertising-to-whom-are-you-advertising.mp3",
+    "duration": 368.7,
+    "bytes": 2212365
+   },
+   {
+    "title": "Chapter 3 — The Responsive Chord in Advertising",
+    "file": "audio/reason-why-advertising-the-responsive-chord-in-advertising.mp3",
+    "duration": 530,
+    "bytes": 3180333
+   },
+   {
+    "title": "Chapter 4 — “Let There Be Light”",
+    "file": "audio/reason-why-advertising-let-there-be-light.mp3",
+    "duration": 504,
+    "bytes": 3024093
+   },
+   {
+    "title": "Chapter 5 — They Who Blindly Follow the Blind",
+    "file": "audio/reason-why-advertising-they-who-blindly-follow-the-blind.mp3",
+    "duration": 430.9,
+    "bytes": 2585469
+   },
+   {
+    "title": "Chapter 6 — Fortunes Wasted in Following “Will-o’-the-Wisps”",
+    "file": "audio/reason-why-advertising-fortunes-wasted-in-following-will-o-the-wisps.mp3",
+    "duration": 560.7,
+    "bytes": 3364653
+   },
+   {
+    "title": "Chapter 7 — Why Some Advertisers Grow Wealthy While Others Fail",
+    "file": "audio/reason-why-advertising-why-some-advertisers-grow-wealthy-while-others-f.mp3",
+    "duration": 503.5,
+    "bytes": 3021069
+   },
+   {
+    "title": "Chapter 8 — Making Sure of Results from General Advertising",
+    "file": "audio/reason-why-advertising-making-sure-of-results-from-general-advertising.mp3",
+    "duration": 478.1,
+    "bytes": 2868573
+   },
+   {
+    "title": "Chapter 9 — How Mail Order Advertising Is Tested",
+    "file": "audio/reason-why-advertising-how-mail-order-advertising-is-tested.mp3",
+    "duration": 369.5,
+    "bytes": 2217261
+   },
+   {
+    "title": "Chapter 10 — How to Test Out General Advertising",
+    "file": "audio/reason-why-advertising-how-to-test-out-general-advertising.mp3",
+    "duration": 214.9,
+    "bytes": 1289757
+   }
+  ],
+  "duration": 4221.8,
+  "bytes": 25332546
+ },
+ "the-art-of-money-getting": {
+  "chapters": [
+   {
+    "title": "Introduction",
+    "file": "audio/the-art-of-money-getting-introduction.mp3",
+    "duration": 1411.8,
+    "bytes": 8470749
+   },
+   {
+    "title": "Don't Mistake Your Vocation",
+    "file": "audio/the-art-of-money-getting-don-t-mistake-your-vocation.mp3",
+    "duration": 184.2,
+    "bytes": 1105725
+   },
+   {
+    "title": "Select the Right Location",
+    "file": "audio/the-art-of-money-getting-select-the-right-location.mp3",
+    "duration": 288.6,
+    "bytes": 1731837
+   },
+   {
+    "title": "Avoid Debt",
+    "file": "audio/the-art-of-money-getting-avoid-debt.mp3",
+    "duration": 322.8,
+    "bytes": 1937325
+   },
+   {
+    "title": "Persevere",
+    "file": "audio/the-art-of-money-getting-persevere.mp3",
+    "duration": 217.9,
+    "bytes": 1307469
+   },
+   {
+    "title": "Whatever You Do, Do It with All Your Might",
+    "file": "audio/the-art-of-money-getting-whatever-you-do-do-it-with-all-your-might.mp3",
+    "duration": 161.3,
+    "bytes": 968061
+   },
+   {
+    "title": "Depend Upon Your Own Personal Exertions",
+    "file": "audio/the-art-of-money-getting-depend-upon-your-own-personal-exertions.mp3",
+    "duration": 309.3,
+    "bytes": 1856253
+   },
+   {
+    "title": "Use the Best Tools",
+    "file": "audio/the-art-of-money-getting-use-the-best-tools.mp3",
+    "duration": 145.7,
+    "bytes": 874461
+   },
+   {
+    "title": "Don't Get Above Your Business",
+    "file": "audio/the-art-of-money-getting-don-t-get-above-your-business.mp3",
+    "duration": 621.9,
+    "bytes": 3731565
+   },
+   {
+    "title": "Learn Something Useful",
+    "file": "audio/the-art-of-money-getting-learn-something-useful.mp3",
+    "duration": 25,
+    "bytes": 150285
+   },
+   {
+    "title": "Let Hope Predominate, but Be Not Too Visionary",
+    "file": "audio/the-art-of-money-getting-let-hope-predominate-but-be-not-too-visionary.mp3",
+    "duration": 30.5,
+    "bytes": 183405
+   },
+   {
+    "title": "Do Not Scatter Your Powers",
+    "file": "audio/the-art-of-money-getting-do-not-scatter-your-powers.mp3",
+    "duration": 50.6,
+    "bytes": 303789
+   },
+   {
+    "title": "Be Systematic",
+    "file": "audio/the-art-of-money-getting-be-systematic.mp3",
+    "duration": 274.9,
+    "bytes": 1649613
+   },
+   {
+    "title": "Read the Newspapers",
+    "file": "audio/the-art-of-money-getting-read-the-newspapers.mp3",
+    "duration": 30,
+    "bytes": 180381
+   },
+   {
+    "title": "Beware of “Outside Operations”",
+    "file": "audio/the-art-of-money-getting-beware-of-outside-operations.mp3",
+    "duration": 136.2,
+    "bytes": 817293
+   },
+   {
+    "title": "Don't Indorse Without Security",
+    "file": "audio/the-art-of-money-getting-don-t-indorse-without-security.mp3",
+    "duration": 286.9,
+    "bytes": 1721613
+   },
+   {
+    "title": "Advertise Your Business",
+    "file": "audio/the-art-of-money-getting-advertise-your-business.mp3",
+    "duration": 333.6,
+    "bytes": 2001549
+   },
+   {
+    "title": "“Don't Read the Other Side”",
+    "file": "audio/the-art-of-money-getting-don-t-read-the-other-side.mp3",
+    "duration": 206.3,
+    "bytes": 1238205
+   },
+   {
+    "title": "Be Polite and Kind to Your Customers",
+    "file": "audio/the-art-of-money-getting-be-polite-and-kind-to-your-customers.mp3",
+    "duration": 159.1,
+    "bytes": 954813
+   },
+   {
+    "title": "Be Charitable",
+    "file": "audio/the-art-of-money-getting-be-charitable.mp3",
+    "duration": 123.8,
+    "bytes": 743277
+   },
+   {
+    "title": "Preserve Your Integrity",
+    "file": "audio/the-art-of-money-getting-preserve-your-integrity.mp3",
+    "duration": 292.5,
+    "bytes": 1755165
+   }
+  ],
+  "duration": 5612.9,
+  "bytes": 33682833
+ },
+ "guia-definitivo-do-marketing-digital": {
+  "chapters": [
+   {
+    "title": "Introdução",
+    "file": "audio/guia-definitivo-do-marketing-digital-introducao.mp3",
+    "duration": 82.1,
+    "bytes": 492861
+   },
+   {
+    "title": "Capítulo 01 — A evolução do e-mail marketing",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-01.mp3",
+    "duration": 793.9,
+    "bytes": 4763613
+   },
+   {
+    "title": "Capítulo 02 — O poder das mídias sociais",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-02.mp3",
+    "duration": 774,
+    "bytes": 4644237
+   },
+   {
+    "title": "Capítulo 03 — Guia completo de como criar uma página no Facebook",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-03.mp3",
+    "duration": 525,
+    "bytes": 3150093
+   },
+   {
+    "title": "Capítulo 04 — Produzindo conteúdo para o Facebook",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-04.mp3",
+    "duration": 444.3,
+    "bytes": 2666109
+   },
+   {
+    "title": "Introdução — Parte 2",
+    "file": "audio/guia-definitivo-do-marketing-digital-introducao-parte-2.mp3",
+    "duration": 79.9,
+    "bytes": 479469
+   },
+   {
+    "title": "Capítulo 05 — Facebook Ads — Entenda como funcionam os anúncios na rede social",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-05.mp3",
+    "duration": 978.4,
+    "bytes": 5870685
+   },
+   {
+    "title": "Capítulo 06 — Como criar uma campanha no Google Adwords",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-06.mp3",
+    "duration": 1511.4,
+    "bytes": 9068781
+   },
+   {
+    "title": "Capítulo 07 — Entenda como funciona a busca orgânica do Google",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-07.mp3",
+    "duration": 1166.8,
+    "bytes": 7001085
+   },
+   {
+    "title": "Capítulo 08 — Conheça as vantagens do Marketing de Conteúdo",
+    "file": "audio/guia-definitivo-do-marketing-digital-capitulo-08.mp3",
+    "duration": 832.6,
+    "bytes": 4996029
+   },
+   {
+    "title": "Conclusão",
+    "file": "audio/guia-definitivo-do-marketing-digital-conclusao.mp3",
+    "duration": 72.2,
+    "bytes": 433533
+   }
+  ],
+  "duration": 7260.6,
+  "bytes": 43566495
+ },
+ "sua-empresa-nas-redes-sociais": {
+  "chapters": [
+   {
+    "title": "Carta do Sebrae",
+    "file": "audio/sua-empresa-nas-redes-sociais-carta-do-sebrae.mp3",
+    "duration": 85.3,
+    "bytes": 512157
+   },
+   {
+    "title": "Apresentação",
+    "file": "audio/sua-empresa-nas-redes-sociais-apresentação.mp3",
+    "duration": 80.4,
+    "bytes": 482637
+   },
+   {
+    "title": "As redes sociais são boas para o meu negócio?",
+    "file": "audio/sua-empresa-nas-redes-sociais-as-redes-sociais-são-boas-para-o-meu-negócio.mp3",
+    "duration": 269.8,
+    "bytes": 1619085
+   },
+   {
+    "title": "Como avaliar se as redes sociais são boas para o seu negócio?",
+    "file": "audio/sua-empresa-nas-redes-sociais-como-avaliar-se-as-redes-sociais-são-boas-para-o.mp3",
+    "duration": 533.4,
+    "bytes": 3200925
+   },
+   {
+    "title": "Por onde começar?",
+    "file": "audio/sua-empresa-nas-redes-sociais-por-onde-começar.mp3",
+    "duration": 771.8,
+    "bytes": 4631133
+   },
+   {
+    "title": "Para que usar as redes sociais?",
+    "file": "audio/sua-empresa-nas-redes-sociais-para-que-usar-as-redes-sociais.mp3",
+    "duration": 315.8,
+    "bytes": 1895133
+   },
+   {
+    "title": "Publicando conteúdos nas redes sociais",
+    "file": "audio/sua-empresa-nas-redes-sociais-publicando-conteúdos-nas-redes-sociais.mp3",
+    "duration": 558.5,
+    "bytes": 3351117
+   },
+   {
+    "title": "Os diferentes tipos de redes sociais",
+    "file": "audio/sua-empresa-nas-redes-sociais-os-diferentes-tipos-de-redes-sociais.mp3",
+    "duration": 772.8,
+    "bytes": 4636749
+   },
+   {
+    "title": "O que e como publicar?",
+    "file": "audio/sua-empresa-nas-redes-sociais-o-que-e-como-publicar.mp3",
+    "duration": 527.6,
+    "bytes": 3165645
+   },
+   {
+    "title": "Como saber se minhas postagens estão dando certo?",
+    "file": "audio/sua-empresa-nas-redes-sociais-como-saber-se-minhas-postagens-estão-dando-certo.mp3",
+    "duration": 705.1,
+    "bytes": 4230669
+   },
+   {
+    "title": "Encerramento",
+    "file": "audio/sua-empresa-nas-redes-sociais-encerramento.mp3",
+    "duration": 164.3,
+    "bytes": 985773
+   },
+   {
+    "title": "Todo empreendedor quer saber",
+    "file": "audio/sua-empresa-nas-redes-sociais-todo-empreendedor-quer-saber.mp3",
+    "duration": 503.5,
+    "bytes": 3021213
+   },
+   {
+    "title": "Glossário",
+    "file": "audio/sua-empresa-nas-redes-sociais-glossário.mp3",
+    "duration": 154.6,
+    "bytes": 927597
+   }
+  ],
+  "duration": 5442.9,
+  "bytes": 32659833
  }
 }
