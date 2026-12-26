@@ -6,7 +6,7 @@
 <title>Audiobooks</title>
 <meta name="description" content="Audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.5">
+<meta name="build" content="20261218.6">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -170,7 +170,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">Audiobooks · build 20261218.5</footer>
+  <footer class="build">Audiobooks · build 20261218.6</footer>
 </section>
 
 <!-- APP -->
@@ -259,7 +259,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">Audiobooks · build 20261218.5</footer>
+      <footer class="build">Audiobooks · build 20261218.6</footer>
     </section>
 
     <!-- DETAIL -->
@@ -334,31 +334,24 @@ select.coverPick{width:100%}
 
 <script src="cordels.js"></script>
 <script src="caibalion.js"></script>
+<script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.5";
+const BUILD = "20261218.6";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
   set(k, v){ try{ localStorage.setItem("ab_" + k, JSON.stringify(v)); }catch(e){ toast("Espaço do aparelho cheio para salvar isso."); } },
   del(k){ localStorage.removeItem("ab_" + k); }
 };
-const SEED = [{
-  id: "antimedo", title: "Antimedo", author: "Pablo Marçal", category: "Desenvolvimento Pessoal",
-  color: "wine", published: true,
-  description: "Um livro sobre encarar o medo de frente e agir apesar dele. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
-  chapters: [], ebookPages: [], ebookUrl: ""
-}, {
-  id: "essencialismo", title: "Essencialismo", author: "Greg McKeown", category: "Desenvolvimento Pessoal",
-  color: "wine", coverImg: "cover-essencialismo.jpg", published: true,
-  description: "A disciplinada busca por menos. O essencialista não faz mais coisas em menos tempo: ele faz apenas as coisas certas. Neste livro, Greg McKeown apresenta um método para identificar o que é vital, eliminar todo o resto e dar a maior contribuição possível àquilo que realmente importa, recuperando o poder de escolha sobre o próprio tempo e a própria energia. Edição brasileira da Editora Sextante (2015), 272 páginas, tradução de Beatriz Medina. Os capítulos em áudio e o texto do ebook serão adicionados pelo administrador.",
-  chapters: [], ebookPages: [], ebookUrl: ""
-}];
-// Catalog cleanup (build 20261218.5): titles with no real file (text or audio)
-// were removed from the visible catalog. They stay filtered out even when an
-// older copy of the catalog is still saved on this device; the full backup of
-// the removed entries lives outside the app package for a future restore.
-const REMOVED_IDS = ["juvenal-e-o-dragao", "mulher-roubada", "sofrimentos-de-alzira", "viagem-ao-ceu", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha"];
+const SEED = [];
+// Catalog cleanup (builds 20261218.4–.6): titles with no real file (text or
+// audio) were removed from the visible catalog — the last two, "antimedo" and
+// "essencialismo", left in build 20261218.6 at the admin's request. Removed
+// ids stay filtered out even when an older copy of the catalog is still saved
+// on this device; the full backup of the removed entries lives outside the
+// app package for a future restore.
+const REMOVED_IDS = ["juvenal-e-o-dragao", "mulher-roubada", "sofrimentos-de-alzira", "viagem-ao-ceu", "pavao-misterioso", "ze-garcia", "quatro-orfas-de-portugal", "antonio-silvino-chagas-batista", "zezinho-e-mariquinha", "antimedo", "essencialismo"];
 function cordelBooks(){
   const list = (typeof window !== "undefined" && Array.isArray(window.CORDELS)) ? window.CORDELS : [];
   return list.map(c => ({
@@ -371,17 +364,19 @@ function cordelBooks(){
     ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
   }));
 }
-function caibalionBook(){
-  const c = (typeof window !== "undefined") ? window.CAIBALION : null;
-  if (!c) return [];
-  return [{
-    id: c.id, title: c.title, author: c.author, category: c.category || "Ocultismo",
-    color: "navy", coverImg: c.cover || "", published: true,
+function extraBooks(){
+  if (typeof window === "undefined") return [];
+  const raw = [];
+  if (window.CAIBALION) raw.push(window.CAIBALION);
+  if (Array.isArray(window.LIVROS)) raw.push.apply(raw, window.LIVROS);
+  return raw.map(c => ({
+    id: c.id, title: c.title, author: c.author, category: c.category || "Biblioteca",
+    color: c.color || "navy", coverImg: c.cover || "", published: true,
     description: c.description || "", source: c.source || "", sourceUrl: "",
     audioDuration: 0,
     chapters: (Array.isArray(c.chapters) ? c.chapters : []).map(ch => ({ title: ch.title || "Capítulo", audio: ch.audio || "", dur: ch.dur || 0 })),
     ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: ""
-  }];
+  }));
 }
 let session = LS.get("session", null);
 let books = loadBooks();
@@ -389,7 +384,7 @@ let currentBook = null, currentChapter = 0, currentPage = 0, fontSize = 17;
 const audio = document.getElementById("audioEl");
 
 function loadBooks(){
-  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks()).concat(caibalionBook()).filter(b => !REMOVED_IDS.includes(b.id));
+  const builtins = JSON.parse(JSON.stringify(SEED)).concat(cordelBooks()).concat(extraBooks()).filter(b => !REMOVED_IDS.includes(b.id));
   const stored = LS.get("books", null);
   if (!Array.isArray(stored) || !stored.length) return builtins;
   const byId = {};
@@ -551,7 +546,7 @@ function renderHome(){
   renderThemeChips();
   const all = visibleBooks();
   const list = currentTheme === "Todos" ? all : all.filter(b => (b.category || "") === currentTheme);
-  const hero = currentTheme === "Todos" ? (all.find(b => b.id === "antimedo") || all[0]) : list[0];
+  const hero = currentTheme === "Todos" ? (all.find(b => b.id === "o-caibalion") || all[0]) : list[0];
   document.getElementById("heroSlot").innerHTML = hero ?
     '<div class="hero"><div class="cat">Destaque · ' + esc(hero.category || "") + '</div><h2>' + esc(hero.title) + '</h2><p>' + esc(hero.author) + '</p><button class="btn gold" id="heroOpen" style="max-width:220px">Abrir livro</button></div>' : '<p class="empty">Nenhum livro publicado ainda neste tema.</p>';
   if (hero) document.getElementById("heroOpen").onclick = () => openDetail(hero.id);
