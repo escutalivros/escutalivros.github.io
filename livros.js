@@ -2656,12 +2656,12 @@ window.LIVROS = [
  },
  {
   "id": "scientific-advertising",
-  "title": "Scientific Advertising",
+  "title": "Publicidade Científica",
   "author": "Claude C. Hopkins",
   "category": "Marketing",
   "color": "wine",
   "cover": "cover-scientific-advertising.jpg",
-  "description": "O clássico de 1923 que fundou a publicidade baseada em testes e mensuração: títulos, cupons, amostras e ofertas medidos venda a venda. Claude C. Hopkins, o maior redator publicitário de sua época, apresenta os princípios que aprendeu anunciando para as maiores marcas dos Estados Unidos. Edição original em inglês, em domínio público.",
+  "description": "O clássico de 1923 que fundou a publicidade baseada em testes e mensuração: títulos, cupons, amostras e ofertas medidos venda a venda. Claude C. Hopkins, o maior redator publicitário de sua época, apresenta os princípios que aprendeu anunciando para as maiores marcas dos Estados Unidos. Edição original em inglês, em domínio público. Título original: Scientific Advertising.",
   "source": "Edição original em inglês (Lord & Thomas, 1923) · domínio público · texto do Internet Archive",
   "chapters": [
    {
@@ -2901,12 +2901,12 @@ window.LIVROS = [
  },
  {
   "id": "my-life-in-advertising",
-  "title": "My Life in Advertising",
+  "title": "Minha Vida na Publicidade",
   "author": "Claude C. Hopkins",
   "category": "Marketing",
   "color": "wine",
   "cover": "cover-my-life-in-advertising.jpg",
-  "description": "A autobiografia de negócios de Claude C. Hopkins (1927): da infância pobre às campanhas que criaram marcas como Pepsodent e Palmolive. Um relato direto de como a publicidade aprendeu a vender com método, contado por quem ajudou a inventá-la. Edição original em inglês, em domínio público.",
+  "description": "A autobiografia de negócios de Claude C. Hopkins (1927): da infância pobre às campanhas que criaram marcas como Pepsodent e Palmolive. Um relato direto de como a publicidade aprendeu a vender com método, contado por quem ajudou a inventá-la. Edição original em inglês, em domínio público. Título original: My Life in Advertising.",
   "source": "Edição original em inglês (Harper & Brothers, 1927) · domínio público",
   "chapters": [
    {
@@ -3294,12 +3294,12 @@ window.LIVROS = [
  },
  {
   "id": "reason-why-advertising",
-  "title": "Reason Why Advertising",
+  "title": "Razão para Anunciar",
   "author": "John E. Kennedy",
   "category": "Marketing",
   "color": "wine",
   "cover": "cover-reason-why-advertising.jpg",
-  "description": "O manifesto que mudou a publicidade em 1905: John E. Kennedy ensinou à agência Lord & Thomas que anunciar é vendas impressas, e que todo anúncio precisa dar ao leitor um motivo concreto para comprar — a famosa publicidade reason-why, testada anúncio a anúncio. Edição original em inglês, em domínio público.",
+  "description": "O manifesto que mudou a publicidade em 1905: John E. Kennedy ensinou à agência Lord & Thomas que anunciar é vendas impressas, e que todo anúncio precisa dar ao leitor um motivo concreto para comprar — a famosa publicidade reason-why, testada anúncio a anúncio. Edição original em inglês, em domínio público. Título original: Reason Why Advertising.",
   "source": "Artigos de 1905 (Judicious Advertising) · edição Lord & Thomas · domínio público",
   "chapters": [
    {
@@ -3427,12 +3427,12 @@ window.LIVROS = [
  },
  {
   "id": "the-art-of-money-getting",
-  "title": "The Art of Money Getting",
+  "title": "A Arte de Ganhar Dinheiro",
   "author": "P. T. Barnum",
   "category": "Marketing",
   "color": "wine",
   "cover": "cover-the-art-of-money-getting.jpg",
-  "description": "As regras de ouro para ganhar dinheiro de P. T. Barnum (1880), o maior showman e publicitário do século XIX: vocação, ponto certo, perseverança, boas ferramentas e um capítulo clássico sobre como anunciar o próprio negócio. Edição original em inglês, em domínio público.",
+  "description": "As regras de ouro para ganhar dinheiro de P. T. Barnum (1880), o maior showman e publicitário do século XIX: vocação, ponto certo, perseverança, boas ferramentas e um capítulo clássico sobre como anunciar o próprio negócio. Edição original em inglês, em domínio público. Título original: The Art of Money Getting.",
   "source": "Edição original em inglês (1880) · domínio público · texto do Project Gutenberg nº 8581",
   "chapters": [
    {
@@ -3979,12 +3979,12 @@ window.LIVROS = [
  },
 {
  "id": "as-a-man-thinketh",
- "title": "As a Man Thinketh",
+ "title": "O Homem É Aquilo que Ele Pensa",
  "author": "James Allen",
  "category": "Desenvolvimento Pessoal",
  "color": "navy",
  "cover": "cover-as-a-man-thinketh.jpg",
- "description": "O clássico de 1903 que deu origem a toda a literatura moderna de desenvolvimento pessoal: o pensamento molda o caráter, as circunstâncias, a saúde e o destino. James Allen mostra, capítulo a capítulo, como a mente serena e disciplinada constrói a vida que deseja. Edição original em inglês, em domínio público.",
+ "description": "O clássico de 1903 que deu origem a toda a literatura moderna de desenvolvimento pessoal: o pensamento molda o caráter, as circunstâncias, a saúde e o destino. James Allen mostra, capítulo a capítulo, como a mente serena e disciplinada constrói a vida que deseja. Edição original em inglês, em domínio público. Título original: As a Man Thinketh.",
  "source": "Edição original em inglês, em domínio público · Project Gutenberg eBook #4507 (As a Man Thinketh, 1903)",
  "chapters": [
   {
@@ -4065,12 +4065,12 @@ window.LIVROS = [
 },
 {
  "id": "self-reliance",
- "title": "Self-Reliance",
+ "title": "A Confiança em Si Próprio",
  "author": "Ralph Waldo Emerson",
  "category": "Desenvolvimento Pessoal",
  "color": "navy",
  "cover": "cover-self-reliance.jpg",
- "description": "O ensaio mais famoso de Ralph Waldo Emerson, publicado em 1841 em Essays: First Series: um manifesto atemporal pela confiança em si mesmo, contra o conformismo e a imitação. Confiar no próprio pensamento, diz Emerson, é a essência do gênio. Edição original em inglês, em domínio público.",
+ "description": "O ensaio mais famoso de Ralph Waldo Emerson, publicado em 1841 em Essays: First Series: um manifesto atemporal pela confiança em si mesmo, contra o conformismo e a imitação. Confiar no próprio pensamento, diz Emerson, é a essência do gênio. Edição original em inglês, em domínio público. Título original: Self-Reliance.",
  "source": "Edição original em inglês, em domínio público · Project Gutenberg eBook #2944 (Essays: First Series, 1841) — ensaio Self-Reliance integral",
  "chapters": [
   {
