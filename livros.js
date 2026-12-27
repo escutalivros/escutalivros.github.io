@@ -1,4 +1,4 @@
-const LIVROS = [
+window.LIVROS = [
  {
   "id": "das-dividas-ao-milhao",
   "title": "Das Dívidas ao Milhão",
