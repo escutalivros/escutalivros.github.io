@@ -1974,5 +1974,897 @@ window.CORDELS = [
     "duration": 47.4
    }
   ]
+ },
+ {
+  "id": "as-proezas-de-antonio-silvino",
+  "title": "As Proezas de Antonio Silvino",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-as-proezas-de-antonio-silvino.png",
+  "description": "Leandro Gomes de Barros canta as façanhas de Antonio Silvino: as brigas com a força, as fugas impossíveis e a fama do rei dos cangaceiros. Folheto de 1907, 147 versos em setilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_As_proezas_de_Antonio_Silvino;_Os_calculos_de_Antonio_Silvino_(1907).pdf",
+  "pages": [
+   "Eu como já estou perdido\nMinha vida não tem jeito\nVou mesmo com a desgraça\nQue dela tiro o proveito\nCom ela já não espanto\nDa desgraça almoço e janto\nCom ela como e me deito.\n\nNa Paraíba do Norte\nEu sou vigário colado,\nNo Rio Grande do Norte\nEu sirvo de advogado,\nEm Pernambuco eu sou tudo,\nLá já fiz falar um mudo\nFiz correr um aleijado.\n\nEu hoje podia ser\nUm distinto cavalheiro\nMas a justiça faltou-me",
+   "Devido a não ter dinheiro,\nMeu pai foi assassinado\nEu para me ver vingado\nFiquei sendo cangaceiro.\n\nEu achei um desaforo\nE uma falta de ação\nUm cabra matar meu pai\nE nem dar satisfação,\nMatei e o fiz em postas\nAbri ele pelas costas\nArranquei-lhe o coração.\n\nEntão desse tempo em diante\nPegaram a me perseguir\nEu que me vi desgraçado\nNão tinha mais que fugir,\nFiz trincheira do sertão\nAcochei o pau na mão\nE bato enquanto bulir.\n\nDe cabra falso e chaleira\nEu dele não tenho dó,\nTenho machucado a pés\nQue se perde até o pó;\nQuando estou de cara feia\nTenho dado surra de peia\nQue a peia fica sem nó.",
+   "De forma que aqui há homens\nDe alta categoria\nEsses me rendem homenagens\nMe tratam com cortesia,\nAinda na minha ausência\nMeu nome tem continência\nE honra de fidalguia.\n\nEu faço velho usurário\nPerder amor a dinheiro\nJá tenho feito rasgar-se\nPatuá de feiticeiro,\nA tudo tenho dado cabo\nJá tenho amansado brabo\nQue fica como um cordeiro.\n\nPorque no lugar que eu passo\nOutro duro não faz rancho,\nSe fizer pela manhã\nA tarde eu vou e desmancho,\nEle corre ou vai embora\nPode olhar, mas é de fora,\nNão vai nem puxado a gancho.\n\nQuando eu pego um cangaceiro\nTiro-lhe o nó da guela\nO fígado sai pelas costas,\nO bofe pela canela,\nAs tripas pelo pescoço",
+   "O sangue que sai é grosso\nQue parece cabidela.\n\nA ligeireza que eu tenho\nEstá muito acima de gato,\nCobra, veado e tatu\nPerdem comigo no mato.\nHomem nenhum me dá fim\nPorque perseguir a mim\nÉ jogar leite de pato.\n\nExistem diversos santos\nCom quem tenho me pegado\nSão Ligeiro, São Esperto,\nSão Corredor, São Cuidado,\nSão Dorme Pouco, São Forte,\nNão gosto de Santa Morte\nRezo a São Desconfiado.\n\nPerdi um oficial\nDe raça muito cruzada,\nGrande falta me tem feito\nMeu ajudante Cocada,\nEste era bravio e fiel\nBrincava com cascavel\nQuando ela estava assanhada.\n\nNós estávamos em um fogo\nE teve uma ocasião",
+   "Que a bala furou-lhe o bucho\nBotou-lhe o fato no chão,\nFoi sangue que encheu três pipas\nEle aí tirou as tripas\nE fez delas cinturão.\n\nEntão tirou uma embira\nE deu três pontos no bucho\nDizendo fiquei maneiro,\nPosso aguentar repuxo,\nPosso correr bem no mato\nEsse negócio de fato\nNão vem a ser mais do que luxo.\n\nAí gritou para a força\nA fortuna aqui amarga\nA felicidade fede,\nA paz para mim é praga\nJá vinha ensanguentado\nEstava comendo um soldado\nE dizendo a praça está magra.\n\nAí deram-lhe outro tiro\nEm cima do coração\nPelo buraco da bala\nO bofe caiu no chão\nEle disse essa pinoia",
+   "Me trouxe agora uma boia\nQue eu tinha até precisão.\n\nEntão apanhou o bofe\nDizendo tem meia libra\nNão há mais nada que mate-me\nNem qualquer ferro me vibra,\nQuando acabar-se a campanha\nCom este pego piranha\nNo rio da Paraíba.\n\nMas alguém já me tem dito\nQue o governo aceita paz\nEu vou ver como me dizem\nQuero ver ele o que faz,\nPrimeiro vou preparar-lhe\nPrevenir-me, segurar-me\nQue a coisa aqui está demais.\n\nSe fizerem paz comigo\nDeixo de ser cangaceiro\nPlanto fava, crio bode\nA mim não falta dinheiro\nBoto o cangaço num canto\nCobro imposto mas não tanto\nFica o imposto maneiro.\n\nÉ o que tenho a fazer\nSe o plano não for errado",
+   "Pois o governo aceitando\nFica o Brasil descansado\nMeu braço é pesado e forte\nEu sou um mestre de morte\nTrago tudo amedrontado."
+  ],
+  "audioFile": "audio/as-proezas-de-antonio-silvino.mp3",
+  "audioDuration": 379.056,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 43.488
+   },
+   {
+    "title": "Parte 2",
+    "start": 43.488,
+    "duration": 62.976
+   },
+   {
+    "title": "Parte 3",
+    "start": 106.464,
+    "duration": 66.96
+   },
+   {
+    "title": "Parte 4",
+    "start": 173.424,
+    "duration": 65.376
+   },
+   {
+    "title": "Parte 5",
+    "start": 238.8,
+    "duration": 61.776
+   },
+   {
+    "title": "Parte 6",
+    "start": 300.576,
+    "duration": 64.944
+   },
+   {
+    "title": "Parte 7",
+    "start": 365.52,
+    "duration": 13.536
+   }
+  ]
+ },
+ {
+  "id": "os-calculos-de-antonio-silvino",
+  "title": "Os Cálculos de Antonio Silvino",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-os-calculos-de-antonio-silvino.png",
+  "description": "Na voz do próprio Silvino, Leandro soma as contas do cangaço: praças, balas, cercos e vitórias, num inventário debochado da própria lenda. Segundo poema do folheto de 1907, 217 versos em setilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_As_proezas_de_Antonio_Silvino;_Os_calculos_de_Antonio_Silvino_(1907).pdf",
+  "pages": [
+   "Leitores, me resolvi\nAgora mudar de assunto;\nTenho crime há treze anos,\nJá tenho sofrido muito,\nSendo que ninguém me ofenda,\nEu acabo até a tenda,\nNão faço mais um defunto;\n\nVou escrever para o Rio\nAo governo federal,\nVou fazer mais outro ofício\nAo governo estadual,\nConforme seja a resposta,\nEu faço outra proposta\nAqui ao municipal.\n\nTambém se ele não quiser,\nEu pego a vida de novo;\nEsta vida para mim\nTem menos que um ovo.\nNão reservo nem meu pai...\nNem o Lopes em Paraguai\nCausou tanto mal ao povo.",
+   "Preparo meus cachorrinhos\nE grito: rapazeada,\nDefunto é minha lavoura,\nEsse rifle é minha enxada...\nA chuva é esse facão,\nEu sou filho do sertão,\nNunca errei uma caçada.\n\nPorque no lugar que eu ando\nTudo ali fica valente;\nPreá insulta cachorro,\nCarneiro fica imprudente,\nMacaco briga de foice,\nCururu mata de coice\nLagartixa engole gente.\n\nEu tenho seis cangaceiros\nTodos são bem escolhidos,\nTirados mesmo por mim\nDe grupos bem conhecidos.\nSão seis leões muito fortes,\nSeis máquinas de fazer mortes,\nSeis fundições de gemidos.\n\nO primeiro é um caboclo\nSem dentes, boca de fole,\nA bala do rifle dele\nAcha toda pedra mole...\nEsse se vendo em perigo",
+   "Pega qualquer inimigo\nE antes de matar engole.\n\nO segundo é um mulato,\nDe cabelo um tanto grosso,\nTem cinquenta e seis anos,\nE força de um homem moço.\nMata o inimigo sorrindo,\nTira o fígado inda bulindo,\nNem bota sal, come ensosso.\n\nO terceiro é um rapaz,\nSua testa é um rochedo.\nEsse quando está danado,\nA todo mundo faz medo.\nFica tão enfurecido,\nQue bebe chumbo derretido,\nEm vez de café bem cedo.\n\nO quarto é um guagirú,\nDo nariz achamurrado\nOs beiços grossos e roxos,\nE o olhar muito espantado...\nNão há piedade nele,\nAté o próprio pai dele\nFoi por ele assassinado.\n\nO quinto é um rapazinho,\nMuito brando no falar,",
+   "Que mata sem fazer sangue,\nEngole sem mastigar,\nEsse de nada faz conta,\nO rifle dele onde aponta,\nMata antes de atirar.\n\nO sexto é um homem alto,\nTem um tropeço na fala\nDiz que, quando está em paz,\nSente saudade de bala.\nNo dia em que ele gagueja\nO rifle dele troveja\nQue só um raio quando exala.\n\nE eu, o povo já sabe,\nQual é a minha vidinha,\nQuando estou azucrinado,\nTiro o punhal da bainha,\nBoto o rifle na agulha\nAí o tempo se embrulha\nE sempre a vitória é minha.\n\nO capitão José Augusto,\nDesejava me colher;\nPelejou, porém, não pôde,\nA paixão satisfazer...\nCercou-me com mil parolas\nTrocamos balas seis horas,\nFugi sem ninguém me ver.",
+   "Parece ser uma fábula\nO ataque do surrão,\nCento e vinte nove praças\nVinham nessa ocasião.\nUm alferes e um tenente,\nVinham especialmente\nÀ minha capturação.\n\nPodiam ser 8 horas\nQuando a casa foi cercada;\nO capitão Angelim\nGritou-me da retaguarda:\nAqui ninguém lhe socorre,\nVocê hoje é preso ou morre,\nDas duas veja a que agrada.\n\nE eu lhe disse, capitão,\nPreso, ninguém me leva...\nPois eu não sou flor de couve,\nQue alguém me bote em conserva\nMeu rifle também tem bala,\nQue quando a agulha estala\nDerriba, mata ou entreva.\n\nO capitão José Augusto,\nGritou-me de lá de fora,\nAtire como quiser,\nQue você não vai embora,\nPrepare o rifle e se afunde.",
+   "Hoje não é no Fagunde,\nChegou também sua hora.\n\nRespondi-lhe, capitão,\nMinha hora não chegou,\nO futuro é uma coisa,\nQue nunca se calculou.\nFaça tudo que puder,\nGuarneça como quiser,\nE veja depois se não vou.\n\nE disse com os seus botões,\nSe morrer, morro lá fora...\nO futuro a Deus pertence,\nO homem morre na hora;\nAtirei na sentinela,\nPulei por uma janela,\nNa fumaça fui embora.\n\nO capitão José Augusto,\nDisse ao alferes Paulino,\nNão há outro cangaceiro,\nSagaz, ligeiro e tão fino,\nE disse: estou convencido,\nÉ um trabalho perdido\nPerseguir Antonio Silvino.\n\nOutra luta desmarcada.\nTive eu no Trapiá,",
+   "Ainda hoje se vê\nSangue nas pedras de lá...\nPortas, paredes furadas,\nPropriedades queimadas,\nNum século se falará.\n\nHavia no Trapiá,\nUm inspetor atrevido,\nDava em uns, matava a outros,\nDali era o mais temido,\nDisse que se eu fosse lá,\nDe hora em diante o Trapiá,\nFicava mais conhecido.\n\nUm dia, casualmente,\nEntrei no tal povoado,\nNão quis entrar com o grupo,\nDeixei tudo acautelado...\nE disse, rapazeiada\nSe virem qualquer zoada\nCorram lá que eu estou cercado.\n\nEntrei, cheguei numa venda,\nSentei-me até descuidado,\nChegou o tal inspetor,\nSe dirigiu ao meu lado...\nPerguntou o meu destino:\n— O senhor é o Silvino?\nRespondi-lhe: — um seu criado...",
+   "Antes que eu fechasse a boca\nEle atirou sem demora...\nEu aí neguei-lhe o corpo,\nO tiro passou por fora:\nEu disse Nicácio velho,\nJuro pelo Evangelho:\n— Perdeste um tiro agora...\n\nAí lancei mão do rifle,\nPus em frente o pé direito\nE disse, agora vou ver,\nSe nossa luta tem feito,\nSegure o ferro na mão,\nAperte seu cinturão,\nQue meu trabalho é bem feito.\n\nQuando os rapazes chegaram,\nEle já tinha morrido,\nOutro valente que tinha\nJá eu o tinha lambido...\nAí eu ganhei a feira,\nCobri tudo com poeira,\nQuem não morreu foi ferido...\n\nO capitão Zacarias,\nAnda atrás de mim no mato,\nAinda agora, há poucos dias,\nNão morri devido a um gato...\nE os soldados correram,",
+   "Só se não me conheceram,\nOu eram filhos de rato...\n\nPois eu estava na fazenda\nDo major Maracujá...\nFaziam dois ou três dias,\nQue estava hospedado lá,\nVi a tropa, de repente\nBotei o major na frente\nE me escapuli por cá...\n\nPara evitar isso tudo,\nÉ que quero fazer paz...\nSe não bulirem comigo,\nDe mim ninguém sofre mais.\nMas se alguém me perseguir\nÉ como uma alma cair\nNas garras de Satanás."
+  ],
+  "audioFile": "audio/os-calculos-de-antonio-silvino.mp3",
+  "audioDuration": 564.264,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 53.856
+   },
+   {
+    "title": "Parte 2",
+    "start": 53.856,
+    "duration": 69.336
+   },
+   {
+    "title": "Parte 3",
+    "start": 123.192,
+    "duration": 64.248
+   },
+   {
+    "title": "Parte 4",
+    "start": 187.44,
+    "duration": 68.448
+   },
+   {
+    "title": "Parte 5",
+    "start": 255.888,
+    "duration": 67.512
+   },
+   {
+    "title": "Parte 6",
+    "start": 323.4,
+    "duration": 64.968
+   },
+   {
+    "title": "Parte 7",
+    "start": 388.368,
+    "duration": 68.376
+   },
+   {
+    "title": "Parte 8",
+    "start": 456.744,
+    "duration": 66.36
+   },
+   {
+    "title": "Parte 9",
+    "start": 523.104,
+    "duration": 41.16
+   }
+  ]
+ },
+ {
+  "id": "antonio-silvino-se-despedindo-do-campo",
+  "title": "Antonio Silvino se Despedindo do Campo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-antonio-silvino-se-despedindo-do-campo.png",
+  "description": "Da cadeia, Silvino se despede dos companheiros, das serras e dos caminhos do sertão, prometendo voltar. Poema de Leandro Gomes de Barros, 84 versos em sextilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_Antonio_Silvino_na_cadeia;_Antonio_Silvino_se_despedindo_do_campo_(1910).pdf",
+  "pages": [
+   "Adeus adeus Pajeú\nNatural de um desgraçado\nEm teu solo foi nascido\nO mais desaventurado\nUm Napoleão pequeno\nEm tuas plagas criado.\n\nEm ti nasci e criei-me\nSó enquanto fui criança\nA cruel sorte apagou\nA luz da minha esperança\nSe fui feliz não me lembro\nMinha miséria não cansa\n\nAdeus serra da colônia\nCampo fagueiro e bonito\nVaras, Flores, Ingazeira\nBelmonte, Exu, Granito\nPovoação d'água branca\nE S. José do Egito",
+   "Quando em ti brotarem flores\nDiz ao pereiro cheiroso\nTeu irmão encarcerado\nNo presídio rigoroso\nPediu-me que desse em ti\nUm adeus triste saudoso.\n\nQuando naquela floresta\nPipitar o beija-flor\nAbrindo as asas douradas\nCom meiga e fulgente cor\nDiga que Antonio Silvino\nManda-lhe um beijo de amor\n\nDiga que sou irmão dele\nNasci onde ele nasceu\nDe mim a própria fortuna\nPor ingrata se esqueceu\nUma vida desgraçada\nComo presente me deu\n\nIrei morar entre feras\nQue ninguém deseja vê-las\nOnde os bons espavoridos\nNão desejam conhecê-las\nOnde o sol nunca se viu\nNinguém conhece as estrelas.",
+   "Onde o homem sem futuro\nPassa sozinho exilado\nTriste como o rouxinol\nQuando ver-se engaiolado,\nDar-lhe síncope quando ouve\nFalar-se no seu passado.\n\nAh! liberdade de outrora!\nQue já desapareceu\nGozo soberbo infinito\nPrazer que me pertenceu,\nQuando eu olhava tranquilo\nDizendo: isso tudo é meu.\n\nVoavam alto as araras\nEm busca de seu destino\nQuando me viam, dos ares\nTangiam saudoso hino\nDizendo aos meus companheiros\nÉ este Antonio Silvino.\n\nSe essas hoje me virem\nAlteram o voo com medo\nDizendo não é aquele\nQue andava no rochedo\nAquele é um desgraçado\nQue está ali em degredo.",
+   "Desta masmorra hoje envio\nUm adeus ao meu sertão,\nApenas para mostrá-lo\nUm sinal de gratidão\nTambém creio em poucos dias\nMeus crimes me acabarão.\n\nEnvio um adeus às serras\nTerra, pedra, árvores em massa\nA brisa que pelos campos\nNaquela floresta passa\nTudo isso é testemunha\nDa minha eterna desgraça.\n\nMas também tenho um consolo\nDe ser meu nome uma glória\nPorque outro cangaceiro\nNão contou outra vitória\nO Brasil com meu nome\nEnfeitou mais sua história."
+  ],
+  "audioFile": "audio/antonio-silvino-se-despedindo-do-campo.mp3",
+  "audioDuration": 222.048,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 47.808
+   },
+   {
+    "title": "Parte 2",
+    "start": 47.808,
+    "duration": 62.112
+   },
+   {
+    "title": "Parte 3",
+    "start": 109.92,
+    "duration": 63.936
+   },
+   {
+    "title": "Parte 4",
+    "start": 173.856,
+    "duration": 48.192
+   }
+  ]
+ },
+ {
+  "id": "antonio-silvino-no-juri",
+  "title": "Antonio Silvino no Júri",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-antonio-silvino-no-juri.png",
+  "description": "O debate do advogado de defesa de Antonio Silvino diante do júri, em 402 versos de Leandro Gomes de Barros (1911): a vida do cangaceiro contada para absolver o réu.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_Antonio_Silvino,_no_jury_(1911).pdf",
+  "pages": [
+   "Era 26 de Outubro\nO dia designado\nPara o célebre cangaceiro\nNo tribunal ser julgado\nPerante a justiça pública\nE o seu advogado.\n\nJá na torre da igreja\nAnunciava meio-dia\nEntão Antonio Silvino\nCabisbaixo triste ia\nVer a última sentença\nQue por sorte lhe cabia.\n\nNo salão do tribunal\nEntrou ele amedrontado\nPorque conheceu que ali\nHavia de ser julgado\nDizia-lhe a consciência:\n— É triste teu resultado.\n\nO juiz lhe perguntou\nQual é todo nome seu\nManoel Baptista de Moraes",
+   "Silvino lhe respondeu\nMe chamam Antonio Silvino\nPorém não é nome meu.\n\nSabe o réu por que está preso?\nO juiz lhe perguntou\nDisse Silvino: por falso\nQue o povo me levantou,\nServindo-se de meu nome\nNão foi um só que roubou.\n\nMas os horrorosos crimes\nQue se vê em seus processos?\nRespondeu Silvino: muitos\nEscreveram com excessos\nOnde eu passava já via\nOs rastros de outros perversos.\n\nDiz o juiz você sabe\nPor que está sendo julgado?\nDisse Silvino: é porque\nDizem que eu sou processado\nE no mais em meu lugar\nEstá meu advogado.\n\nPorém o senhor não sabe\nPor que vem ao tribunal?\nEu vim porque me trouxeram\nDisse Silvino, afinal",
+   "Sou um homem ignorante\nNão conheço bem nem mal.\n\nO juiz do tribunal\nOrdenou ele a sentar-se\nE disse ao advogado\nQue se quisesse falasse\nE dentro da justa lei\nO que tivesse alegasse.\n\nO advogado dele\nVinte minutos falou\nO que foi de atenuante\nRemexeu e esgotou\nPorém foi tudo debalde\nQue em nada remediou.\n\nO advogado dele\nEntrou da forma seguinte:\nDisse em pleno tribunal\nVejo o meu constituinte\nSer condenado em artigos\nOnde se livraram vinte.\n\nSenhores; Antonio Silvino\nNão fez tudo que se diz\nTodos nós estamos a par\nDo povo desse país\nQue vendo o pobre com o peso\nDiz carrega esse infeliz.",
+   "Eu não me refiro a isso\nPorque seja interessado,\nE nem adoto o sistema\nDe um faminto advogado\nFalo porque tenho pena\nDe um infeliz desgraçado.\n\nEu não defendo esta causa\nInteressado em dinheiro\nPorque que fortuna tem\nUm pobre prisioneiro\nVenho por ver tantos lobos\nAo redor de um só cordeiro.\n\nOra nós temos a lei\nClaramente às nossas vistas,\nE essas leis foram feitas\nPor grandes criminalistas\nNão foi pessoas baixas\nRevoltosas e anarquistas.\n\nPor exemplo uma hipótese:\nPedro disse que fulano\nLhe disse que lhe disseram\nQue Paulo matou beltrano\nNesse processo de Paulo\nNão pode dar-se um engano?\n\nParece que um ente desses\nCumpre a ordem do destino",
+   "Eu ouço falar em crimes\nCometidos por Silvino\nQuando talvez o pai dele\nAinda fosse menino.\n\nDisse o Dr. Souza Filho\nProcurador do estado\nColega, eu enxergo em si\nRazões de um advogado.\nSeu cargo hoje admite\nQue se defenda o culpado.\n\nEmbora que os crimes dele\nEnchesse o grande compêndio\nVocê como advogado\nProcura jeito e defende-o\nMas a prisão dele, evita\nA morte, o roubo e o incêndio.\n\nQuantos órfãos nesta terra\nChoram hoje desvalidos?\nQuantos homens arranchados\nAndam hoje foragidos?\nViúvas desamparadas\nQue ele matou-lhe os maridos\n\nUm desses se vendo solto\nNunca mais se regenera\nÉ feliz o brasileiro",
+   "Que não conhece tal fera\nUm coração tão perverso\nEnvergonha a nossa era.\n\nColega devemos ver\nDisse-lhe o Dr. Simões\nNos maus já tem se encontrado\nMagníficos corações.\nNão é só no homem honrado\nQue se vê boas ações\n\nNós já temos visto homens\nEm momento desgraçado,\nCair às vezes num crime\nSer por isso processado,\nMas depois que se vê livre\nTorna-se regenerado\n\nDisse o Dr. Souza Filho\nNão é isso atenuante,\nOlhe que o velho rifão\nTraz um trecho interessante,\nO cesteiro que faz um cesto\nFaz mais cem e assim por diante\n\nO advogado — Existe uma lenda antiga\nHoje se torna moderna\nMuitas pessoas adotam-na\nComo uma verdade eterna,",
+   "O cavalo por um coice\nNão deve cortar-se a perna\n\nDisse o desembargador\nMeus senhores venham cá\nEste réu onde nasceu\nFez crimes desde lá\nNo lugar onde ele estiver\nO crime perto há de estar.\n\nEle deve ter processo\nEm todo aquele sertão,\nEle nunca recusou-se\nPara qualquer agressão\nRoubo, incêndio, assassinato,\nEra sua profissão.\n\nFez ele em Caruaru\nDuas mortes em Trapiá,\nQuatro ou cinco em Canhotinho\nDuas ou três no Ingá\nFez mais uma cena horrenda\nNa usina Jundiá.\n\nPassou dezenove anos\nO norte sem garantia,\nSó morava no sertão\nO povo que ele queria,\nA força que fosse a ele,\nDesinterada saía.",
+   "Hoje por felicidade\nAlguém pôde o capturar.\nSe ele se escapulir\nQuem pode mais o pegar?\nQual é mais o fazendeiro\nQue pode negociar?\n\nAlém da terrível seca\nQue tanto tem assolado\nSolte demais um leão\nQue temos engaiolado\nVeja se todo sertão\nNão fica despovoado.\n\nO advogado disse:\nO advirto a senhoria.\nO crime figura um cego\nA lei figura uma guia\nA lei é como o compasso\nNão sendo, do que servia?\n\nO réu cometeu o crime\nE o processo foi feito\nMas quem tirou o inquérito\nNão soube tirar direito,\nArrependeu-se depois\nAgora não tem mais jeito\n\nA lei manda que se obre\nO que consta na postura",
+   "Quem foi fazer fez errado\nQuem vê e sabe censura\nDa morte para existência\nMuda muito de figura.\n\nPorque a lei diz assim\nSó poderá ser punido\nO crime que for provado\nComo foi acontecido\nTendo uma só testemunha\nInda não está garantido\n\nNão era Silvino só\nO cangaceiro que havia\nEntão do nome dele\nQualquer se prevalecia\nMuitos crimes foram dados\nOnde Silvino nem ia\n\nO conselho reuniu-se\nE fizeram votação\nNão houve um voto a favor\nNão pôde haver concessão\nA causa estava perdida\nNão havia remissão.\n\nTambém Antonio Silvino\nDe vez em quando corava\nChegava-lhe um suor frio",
+   "O rosto lhe desmaiava\nNem cascavel no sertão\nNo dia que se assanhava.\n\nQuando chegou na cadeia\nTodo corpo lhe tremia\nOlhava para a prisão\nA carne lhe estremecia\nFitava todas as paredes\nComo cobra, se mordia.\n\nArrenegava da hora\nQue a mãe dele o concebeu\nDesconjurava do dia\nE do ano em que nasceu\nAté da primeira papa\nE do tempo em que viveu\n\nDepois de tudo acalmava-se\nMas não podia dormir\nCinco minutos de sono\nNão podia conseguir\nOra ouvia-se chorar\nOutro se via-o sorrir.\n\nEle exclamava consigo\nAh! liberdade de outrora\nQuanto feliz era eu\nPodendo colher-te agora",
+   "Mas tu foste como o pássaro\nVoaste e foste embora\n\nÉs como as folhas que secam\nNos frondosos laranjais\nOu como as aves nos ninhos\nQue empenam e deixam os pais\nDizem no primeiro voo\nAdeus para nunca mais.\n\nAh! campos da minha terra\nOnde a infância passei\nAh! sombras deliciosas\nOnde dias desfrutei\nMontes cobertos de flores\nQue para sempre deixei\n\nOnde gozei mil carinhos\nDe uma mãe carinhosa\nOs dias eram uns jardins\nE cada noite uma rosa\nNasci em berços de flores\nE morro em cama espinhosa.\n\nOh morte por que demoras\nEm dar minha liberdade\nNão é o meu sofrimento\nVindo da eternidade\nEu te esperava tão cedo\nVinde embora seja tarde",
+   "Oh! campos de minha terra\nPrazeres que desfrutei\nCenas que passei por elas\nGlória com que eu sonhei\nMontanhas encantadoras\nInda hei de ver-te, não sei\n\nTalvez que inda por sonho\nEu vá num daqueles montes\nDo cume de uma das serras\nOlhe aqueles horizontes\nOu se morrer minh'alma\nVá ao pé daquelas fontes.\n\nQuem criou-se onde eu criei-me\nE nasceu onde eu nasci\nEstando em minhas condições\nPreso como estou aqui\nChora quando se lembrar\nDe muitas cenas dali\n\nA liberdade do povo\nOs encantos do sertão\nOs cantos dos passarinhos\nUm tempo de apartação\nO homem que não chorar\nNunca teve coração.\n\nEmbora fosse infeliz\nCom tudo sinto saudade",
+   "Minha pátria foi cruel\nMas eu lhe tenho amizade\nO amor e a pessoa\nAmbas são da mesma idade\n\nDepois dizia consigo\nAh! juiz! se eu te apanhasse\nEu sendo como já fui\nTalvez tu não escapasse\nTudo quanto já tem dito\nEm dez palavras negasse\n\nTudo hoje é contra mim\nNeste miserável estado\nQuatro e cinco me censuram\nPor todos sou acusado\nNove algozes de uma vez\nAcusando um condenado\n\nTalvez que alguém aqui\nFizesse tudo que eu fiz\nPorém encontrou amigo\nOu um pai como se diz\nUm desses que faz sorrindo\nDe um desgraçado feliz.\n\nMas eu sou pelo contrário\nSó alcanço acusação\nNão há um entre esses tantos",
+   "Que me procure a razão\nO que é menos contra mim\nVota por minha prisão\n\nHoje tenho a liberdade\nPor um ditado ou pilhéria\nO castigo é o comum\nO horror sentença seria\nTrago o carrasco a meu lado\nConvivo com a miséria\n\nMinha esperança é mais negra\nDo que as noites sem lua\nNas tempestades horrendas\nQue nem um astro flutua\nEstou nas condições do cão\nSem dono no meio da rua.\n\nSe hoje eu chegar na praia\nAs ondas vendo-me esbarram\nOs próprios peixes ferozes\nSe me virem não me agarram\nRepugnados de mim\nTorcem de banda e escarram\n\nProcuro um homem das letras\nQue procure meus direitos\nEsse corre meus processos\nAcha num, dois, três defeitos",
+   "Crimes de barbaridades\nQue por mim não foram feitos\n\nMas o homem preso está\nSujeito a qualquer mazela\nE quem compra numa tasca\nPaga pelo preço dela\nIsso é caso que se dá\nDesde o palácio a uma cela.\n\nSe pelo o revés da sorte\nInda eu possa me soltar\nAos quatro estados do norte\nEu hei de gratificar\nPor uns quatro ou cinco séculos\nO povo tem que falar\n\nPernambuco tem de ver\nEmbuá tocar viola\nMorcego andar no cangaço\nCom rifle faca e pistola\nParaíba fica doida\nO Rio Grande se amola\n\nAh! se chegasse esse dia!\nA que grau subia eu\nEu olhava todo norte\nDizia isso aqui é meu\nMeu avô deu ao meu pai\nMeu pai na morte me deu",
+   "Também eu juro ao meu Deus\nSe algum dia eu me soltar\nFaço coisa a cabra ruim\nQue o diabo há de chorar\nAté cascavel tem pena\nTapuru chega a exclamar\n\nDessas estradas de ferro\nDesgraço todas as linhas\nFamílias em Pernambuco\nSó escaparão as minhas\nNa Paraíba não fica\nQuem bote água às galinhas\n\nSe eu escapulir daqui\nNão há mais quem me dê fim\nPorque desse dia em diante\nEu hei de fazer assim\nEsmola nem ao meu pai\nConfiança nem em mim\n\nEu quero ver se um diabo\nMe acha de corpo aberto\nA salvação do macaco\nÉ ser ligeiro e esperto\nFaz muito bem o coelho\nDormir com olho aberto"
+  ],
+  "audioFile": "audio/antonio-silvino-no-juri.mp3",
+  "audioDuration": 1048.992,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 52.44
+   },
+   {
+    "title": "Parte 2",
+    "start": 52.44,
+    "duration": 67.056
+   },
+   {
+    "title": "Parte 3",
+    "start": 119.496,
+    "duration": 66.384
+   },
+   {
+    "title": "Parte 4",
+    "start": 185.88,
+    "duration": 68.016
+   },
+   {
+    "title": "Parte 5",
+    "start": 253.896,
+    "duration": 66.6
+   },
+   {
+    "title": "Parte 6",
+    "start": 320.496,
+    "duration": 67.608
+   },
+   {
+    "title": "Parte 7",
+    "start": 388.104,
+    "duration": 66.024
+   },
+   {
+    "title": "Parte 8",
+    "start": 454.128,
+    "duration": 65.328
+   },
+   {
+    "title": "Parte 9",
+    "start": 519.456,
+    "duration": 63.192
+   },
+   {
+    "title": "Parte 10",
+    "start": 582.648,
+    "duration": 63.456
+   },
+   {
+    "title": "Parte 11",
+    "start": 646.104,
+    "duration": 70.392
+   },
+   {
+    "title": "Parte 12",
+    "start": 716.496,
+    "duration": 68.736
+   },
+   {
+    "title": "Parte 13",
+    "start": 785.232,
+    "duration": 66.984
+   },
+   {
+    "title": "Parte 14",
+    "start": 852.216,
+    "duration": 66.672
+   },
+   {
+    "title": "Parte 15",
+    "start": 918.888,
+    "duration": 68.4
+   },
+   {
+    "title": "Parte 16",
+    "start": 987.288,
+    "duration": 61.704
+   }
+  ]
+ },
+ {
+  "id": "as-lagrimas-de-antonio-silvino-por-tempestade",
+  "title": "As Lágrimas de Antonio Silvino por Tempestade",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-as-lagrimas-de-antonio-silvino-por-tempestade.png",
+  "description": "Silvino chora a morte do companheiro Tempestade e relembra as brigas do bando, num dos poemas mais famosos de Leandro Gomes de Barros. 238 versos em setilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_As_lagrimas_de_Antonio_Silvino_por_Tempestade;_O_sorteio_militar_(1910).pdf",
+  "pages": [
+   "Eu estava na fazenda Grossos\nCom um camarada meu,\nQuando chegou um rapaz\nE um recado me deu:\n— Manda dizer meu padrinho\nQue soube que em Canhotinho\nO Tempestade morreu.\n\nEsse recado me pôs\nAté a cabeça tonta.\nExclamei: — perdi um rifle\nQue nada levava em conta!\nCangaceiro sem igual,\nPerdi agora um punhal\nQue nunca virou a ponta.\n\nTive muitos cangaceiros\nQue quando os tinha a meu lado,\nComo bem, ele e Relâmpago,\nJoão Velho e Joaquim do Gado,\nEu ia até me assentar\nPara poder escutar\nOs tiros de Pilão Deitado.",
+   "Nos cangaceiros que eu tinha\nNão havia um insolente,\nPegava-se em um daqueles\nEra uma alma inocente,\nNão sendo seus intrigados\nEram por eles tratados\nMuito delicadamente.\n\nPelo que vejo o governo\nAcaba meus companheiros,\nAcha que eu devo morar\nNos bosques e nos outeiros,\nJá não posso me atrever,\nChego ao ponto de perder\nSemente dos cangaceiros.\n\nRelâmpago está na prisão\nPara toda eternidade,\nFoi-se também Rio Preto\nPor não ter sagacidade,\nSumiu-se Manoel Novato,\nMataram Joaquim Beato,\nPerdi também Tempestade.\n\nEstava virgem de chorar\nNessa minha pouca idade.\nPorque até o presente\nNão tinha necessidade.\nMas a hora foi chegada,",
+   "Botei luto por Cocada,\nSolucei por Tempestade.\n\nPerdi um rifle de luxo,\nUm punhal de confiança,\nFuzil que não mente fogo,\n— Que perna de segurança!\nPiloto destro no giro,\nCabra que nunca errou tiro,\nA fala dele era — avança!\n\nInda vou a Garanhuns\nEmbora seja cidade,\nVou ao cemitério e abro\nA cova de Tempestade...\nVou lhe levar um punhal\nQue é apenas um sinal\nDe nossa grande amizade.\n\nChamarei a alma dele,\nLhe pergunto: — estás lembrada\nDas façanhas que fizemos\nMais Rio Preto e Cocada?\nDo negro que nós matamos\nE de uma surra que demos\nNo pai daquele anspeçada?\n\nUma vez em Imburana\nEle, eu, Relâmpago e Cocada,\nEstávamos almoçando",
+   "Quando a casa foi cercada,\nEle pulou para fora\nE brigou mais de uma hora\nMastigando carne assada.\n\nO pardavasco Relâmpago,\nEsse chegou a dizer:\n— Cubra a mesa com um pano!\nAgora tenho que fazer...\nPegou um punhal no dente,\nDisse: a comida está quente,\nBote que já venho comer.\n\nEram dezoito soldados\nQue vinham de Pajeú.\nCinco paisanos de raça,\nBrada-Mundo e Fogo-Cru,\nRiacho-Negro e Caiçara,\nE um tal de Capivara,\nTodos cinco do Exu.\n\nEsse tal Riacho Negro\nInvestiu logo Cocada,\nVibrou-lhe os olhos e disse:\n— Você morre, camarada!\nEu me criei numa serra\nE vim hoje a sua terra\nNão foi fazer caçoada.\n\nEsse eu passei-lhe uma bala\nE disse a ele — colega",
+   "Deus te ajude e não me atrasa.\nPraga também não me pega,\nBriga de tiro é um jogo,\nSe o seu rifle mente fogo\nGaranto que o meu não nega.\n\nEsse tal de Brada-Mundo\nComo uma cobra assanhada\nFoi com punhal a Relâmpago\nE atirou em Cocada...\nEu não olhei para trás\nVinham dois oficiais\nUm deu-me um golpe de espada.\n\nEntão o tal Fogo-Cru\nA Tempestade investiu,\nBaixou-lhe o rifle no peito\nQue a fumaça inda o cobriu,\nTempestade aí gritou-lhe:\n— Colega, está um que dou-lhe!\nE o bruto quieto caiu.\n\nAí dos cinco paisanos\nNós ficamos descansados,\nPorque três morreram logo\nE dois estavam baleados.\nO fogo sempre cessou,\nO que nos atropelou\nForam dezoito soldados.",
+   "O Capitão Angelim\nDisse: — eu posso me acabar,\nQuem ficar vivo me enterre\nQuem quiser pode chorar,\nNós todos somos humanos,\nPerdemos cinco paisanos\nQuem deseja mais ficar?\n\nPude dizer a Cocada:\n— Veja se pode ir saindo,\nO fogo está engrossando\nA tropa está investindo,\nCocada pôde evadir-se\nNa fumaça escapuliu-se,\nNós ficamos resistindo.\n\nMas Tempestade gritava\nComo quem estava zombando:\n— Oh! capitão Angelim,\nO senhor está demorando,\nEu não bebo sangue ensosso,\nMandei botar o almoço,\nJá há de estar esfriando.\n\nAí chegou um alferes\nDe S. José do Egito,\nCom dezessete soldados,\nCada qual o mais perito.\nEu disse: — meu camarada,",
+   "Uma boa retirada\nTorna-se um ato bonito.\n\nA fumaça tapou tudo\nPodemos nos retirar,\nEu atirei no alferes\nEle aí foi descansar,\nQuando tudo se safou\nTempestade convidou\nA todos para almoçar.\n\nEu choro a falta que faz-me\nTodos os meus companheiros,\nQual Carlos Magno chorou\nPor seus doze cavaleiros!\nNada me faz distrair\nNão deixarei de sentir\nA morte dos cangaceiros.\n\nCom eles, venci afrontas,\nGanhei somas de dinheiro,\nFiz medo a todas as classes,\nFiz figura de banqueiro,\nCom eles venci questão,\nPerdida na Relação,\nVinda do Rio de Janeiro.\n\nCom eles nunca encontrei\nPerigo que me afrontasse\nBraço que me resistisse,",
+   "Nem homem que eu não matasse,\nNem duro que não morresse,\nNem cerco que não rompesse,\nNem lugar que eu não entrasse.\n\nNunca corri em perigo\nInda que lutasse um mês,\nVinte, trinta, para mim\nEram como cinco ou seis,\nPorque as nossas proezas\nEram vinte fortalezas\nAtirando de uma vez.\n\nHoje ando no sertão\nE tenho a vida serena;\nPasso por um, esse diz:\n— Aquele fez até pena;\nNinguém me ajuda na arte,\nEstou como Bonaparte\nNa ilha de Santa Helena!\n\nMas digo como ele disse:\n— No degredo sem destino,\nInda sou Napoleão!\nSou grosseiro, já fui fino\nEmbora em grande perigo,\nOlho p'ra mim e digo:\n— Eu sou Antonio Silvino!",
+   "Os filhos perguntam às mães:\n— Quem passa com tal destino?\nEntão as mães lhe respondem:\n— Fala mais baixo, menino!\nAquele que passa ali,\nGoverna tudo isso aqui,\nÉ ele Antonio Silvino.\n\nHoje que estou sem amigos,\nNão tenho um só cangaceiro,\nFaço assustar a menino,\nVento parar no outeiro,\nQuanto mais quando eu vivia\nCom Relâmpago e Ventania,\nAssustava o mundo inteiro!\n\nUm rifle para atirar-me\nNão tinha cano nem bala,\nSoldado para prender-me\nNão tinha arma nem fala,\nDiziam: cercar aquele,\nQualquer um que for a ele,\nBote a vidinha na mala.\n\nAssim mesmo inda há lugar\nQue eu passando tocam hino,\nO preto pergunta ao branco,\nPergunta o homem ao menino:\nQuem é aquele que passa?",
+   "E responde o povo em massa:\nNão é Antonio Silvino?!\n\nPergunta o vale ao outeiro,\nO ímã à exalação,\nO vento pergunta à terra,\nE a brisa ao furacão,\nRespondem todos em coro:\nEsse é o rifle de ouro,\nGovernador do sertão!"
+  ],
+  "audioFile": "audio/as-lagrimas-de-antonio-silvino-por-tempestade.mp3",
+  "audioDuration": 620.712,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 54.408
+   },
+   {
+    "title": "Parte 2",
+    "start": 54.408,
+    "duration": 66.576
+   },
+   {
+    "title": "Parte 3",
+    "start": 120.984,
+    "duration": 68.664
+   },
+   {
+    "title": "Parte 4",
+    "start": 189.648,
+    "duration": 70.008
+   },
+   {
+    "title": "Parte 5",
+    "start": 259.656,
+    "duration": 68.16
+   },
+   {
+    "title": "Parte 6",
+    "start": 327.816,
+    "duration": 68.352
+   },
+   {
+    "title": "Parte 7",
+    "start": 396.168,
+    "duration": 66.624
+   },
+   {
+    "title": "Parte 8",
+    "start": 462.792,
+    "duration": 65.88
+   },
+   {
+    "title": "Parte 9",
+    "start": 528.672,
+    "duration": 69
+   },
+   {
+    "title": "Parte 10",
+    "start": 597.672,
+    "duration": 23.04
+   }
+  ]
+ },
+ {
+  "id": "o-sorteio-militar",
+  "title": "O Sorteio Militar",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-sorteio-militar.png",
+  "description": "Sátira de Leandro Gomes de Barros ao sorteio militar: no alistamento vale tudo, do aleijado ao padre, e ninguém escapa do juiz. 168 versos em sextilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_As_lagrimas_de_Antonio_Silvino_por_Tempestade;_O_sorteio_militar_(1910).pdf",
+  "pages": [
+   "Alerta! rapaziada!\nO tempo não está de graça,\nMoço, velho, cego e coxo,\nTudo agora assenta praça,\nBispo e vigário colado,\nVão todos ao pau de fumaça.\n\nPara que fazer soldado\nDe velho, cego e menino?\nEstá sem sal este mercado\nRói a porca e quebra o pino?\nVamos ver se alistarão\nUm, como Antonio Silvino.",
+   "Eu viajei para o norte,\nE vi um pobre aleijado.\nMe disse um vizinho dele:\nAquele está alistado.\n— Mas para que serve aquilo?\nPerguntei ao delegado.\n\nEntão ele respondeu-me:\nEsse não pode escapar,\nSó anda de quatro pés,\nMas, contudo pode andar,\nA pátria tem precisão\nDe alguém p'ra rastejar.\n\nOutro tem um filho doido\nCom uma perna cortada.\nDisse a ele o delegado:\nVocê vai, meu camarada,\nTem-se precisão de doido,\nQue é para atirar pedrada.\n\nDisse o pai do pobre doido:\n— Que faz na guerra esse tolo?\nCaiu-me na rede é peixe,\nE o que sair vai no bolo,\nLoucura não é defeito,\nNinguém briga com miolo.\n\nComo vou eu sem ter pernas?\nPerguntou-me um ancião.",
+   "Respondeu o delegado:\n— Vai na corcunda de um são,\nUm leva você nas costas\nE a espingarda na mão.\n\nUm velho catimbozeiro,\nQue tem ali no agreste,\nAté eu disse ao juiz:\n— Aquele queira Deus preste,\nDisse o juiz: vai também,\nE leva, o cachimbo mestre.\n\nTinha um filho uma viúva,\nSendo uma pobre mulher.\nDisse ao filho: ora meu filho!\nO governo não te quer.\nO juiz disse: esse eu levo,\nArrume outro se quiser.\n\nE se não estou enganado\nOs Padres também irão\nE há de ficar bonito\nUm Padre com cinturão,\nNaquela batina preta\nFica de luxo o latão.\n\nDisse um sertanejo velho:\n— Não vou, venha quem quiser,\nCompro a praça, embora gaste\nTodos os bens que tiver",
+   "Vendo as bestas das meninas\nE o melado da mulher.\n\nMe disse certa mocinha\nQue em nossa casa vai,\nEssa disse: lá em casa,\nTudo está dentro, não sai,\nNão quiseram dispensar\nNem o porco de papai.\n\nAté meu irmão mais velho\nQue quebrou o espinhaço,\nFurou o olho direito\nE o doutor cortou-lhe o braço,\nDisse o juiz: você vai,\nEmbora falte um pedaço.\n\nDisse o juiz: uma árvore,\nSe corta e deixa-se o toco,\nEla cria novos galhos\nFrutifica e não é pouco;\nUm homem cortando o braço\nBriga bem com o cotoco.\n\nA lei exige que ainda\nEstando morto e enterrado,\nArranque-se o esqueleto\nPara ser inspecionado,\nQuando nada o povo diz:\n— Isto é osso de soldado.",
+   "Uma velha tem um filho,\nQue é feio que só perigo,\nPerguntou quando alistou-se\nQue faz a praça comigo?\nDisse o juiz: praça feia\nFaz assombrar o inimigo.\n\nE não escapa ninguém,\nVai tudo a sola da vaca,\nEstá o Brasil emprensado,\nEntre a porca e a macaca.\nE o Governo bem quieto\nDizendo: Felipe ataca!\n\nO governo está dizendo\nQuem não gostar coma menos,\nVá fazer queixas ao Bispo,\nFaça os bocados pequenos,\nFelizmente eu já sou grande\nNão tenho medo de acenos.\n\nZé Churumela já disse:\n— O governo me sorteia\nEu pego minha mulher\nVou liquidá-la na peia,\nFico livre do sorteio\nMorra embora na cadeia.\n\nE pegou Chica Tutano\nMeteu-lhe o pau sem receio,",
+   "Um vizinho inda lhe disse\nNão faça isso que é feio...\nDisse Churumela — isso\nÉ dose contra o sorteio.\n\nDizia Chica Tutano:\n— Viram que história danada?\nO diabo dessa lei\nNão veio mesmo envergada?\nAlistaram meu marido\nE eu é que fui sorteada...\n\nO brasileiro se torce\nMais do que um parafuso,\nA seca aperta do norte,\nDo sul aperta o abuso.\nO imposto bota na prensa,\nO sorteio acocha o fuso.\n\nJoão! dizia um sertanejo,\nO mundo agora faz dó,\nTu caíste no sorteio\nEu para não ficar só\nDei por você ao juiz\nA burra de tua avó.\n\nQuis dar meu cavalo russo,\nEle não quis receber,\nA besta de tua mãe,\nEle podia querer,",
+   "Mas assim quem carregava\nMilho para nós comer?\n\nMeu pai respondia João\nDindinha fica danada,\nInda ontem ela me disse:\nQue a burra é muito estimada,\nEla mamou em Dindinha,\nÉ quase sua enteada.\n\nEu sei com toda certeza,\nQue queira Deus ela aceite,\nO negócio já está feito,\nMas queira Deus, se aproveite\nAquela burra e mamã,\nSão duas irmãs de leite.\n\nMeu filho, dizia o velho:\nIsso não quer dizer nada,\nEu direi a sua avó,\nSe acaso ficar massada:\nComadre faça de conta,\nQue eu vendi minha cunhada.\n\nVejam lá que sacrifícios\nNeste mundo tem se dado,\nQue quantidade de lágrimas\nJá não se tem derramado\nSó fica quem for doutor,\nO mais tudo é confiscado."
+  ],
+  "audioFile": "audio/o-sorteio-militar.mp3",
+  "audioDuration": 440.784,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 34.128
+   },
+   {
+    "title": "Parte 2",
+    "start": 34.128,
+    "duration": 66.912
+   },
+   {
+    "title": "Parte 3",
+    "start": 101.04,
+    "duration": 68.688
+   },
+   {
+    "title": "Parte 4",
+    "start": 169.728,
+    "duration": 68.184
+   },
+   {
+    "title": "Parte 5",
+    "start": 237.912,
+    "duration": 67.728
+   },
+   {
+    "title": "Parte 6",
+    "start": 305.64,
+    "duration": 66.744
+   },
+   {
+    "title": "Parte 7",
+    "start": 372.384,
+    "duration": 68.4
+   }
+  ]
+ },
+ {
+  "id": "como-antonio-silvino-fez-o-diabo-chocar",
+  "title": "Como Antonio Silvino Fez o Diabo Chocar",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-como-antonio-silvino-fez-o-diabo-chocar.png",
+  "description": "Silvino apronta com o próprio diabo e o faz chocar, num dos folhetos mais divertidos de Leandro Gomes de Barros (1910).",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_Como_Antonio_Silvino_fez_o_diabo_chocar;_Queixas_amorosas_(1910).pdf",
+  "pages": [
+   "Eu tive a vida tranquila\nComo qualquer inocente,\nPegaram-me a aperrear\nTornei-me assim imprudente,\nO boi manso aperreado\nArremete certamente.\n\nUm cabra matou meu pai\nE ficou bem descansado,\nDisse a um irmão que eu tinha\n— Meu pai há de ser vingado,\nInda o cabra lá no inferno\nLá mesmo é esquartejado.\n\nMeu irmão não foi comigo,\nEu fui à povoação\nMatei esse dito cabra,\nAtirei-lhe num irmão,\nDei em dois cunhados dele\nBotei-lhe a casa no chão.\n\nHavia um parente dele\nQue era subdelegado,",
+   "Neste eu baixei o cacete\nQuase que o deixo aleijado\nMeti o pau no pai dele\nDeixei-o no chão deitado.\n\nCom quinze dias depois\nFui à vila de Ingazeira,\nMatei o chefe político,\nFiz se desmanchar a feira,\nDesta vez o promotor\nSaiu de lá na carreira.\n\nVoltei, disse a meu irmão:\nNão fiz mais porque não pude,\nPara vingar a meu pai\nSó quero que Deus me ajude.\nO sangue que derramei\nDava para encher açude.\n\nDaí em diante a polícia\nTomou comigo cuidado\nEu também abri o olho,\nVivo sempre preparado,\nPode ela um dia apanhar-me\nMas é de corpo fechado.\n\nMeu grupo consta de seis,\nTenho boa munição,\nMais de seiscentos cartuchos,\nRifle, punhal e facão",
+   "E uma pistola Mauser\nNão sai do meu cinturão.\n\nPor aí há muita gente\nQue diz que eu sou encantado,\nMeu encanto é porque corro\nNão espero por soldado.\nSe eu nunca fui comandante...\nQuero esse povo ao meu lado?\n\nAs orações que eu conduzo\nÉ correr e ser ligeiro,\nOuvir bem e ver melhor,\nConhecer ilha e outeiro,\nNão volto por onde vou,\nNão confio em companheiro.\n\nConfio em S. Dorme Pouco,\nS. Assustado é comigo,\nAmo a S. Escondedor,\nQue me salva do perigo.\nS. Pode Vir não me engana,\nS. Seguro é muito antigo.\n\nDe cento e quarenta homens\nCom quem eu tenho lutado,\nApenas encontrei três,\nEsses me deram cuidados,\nSe eu não fosse tão ligeiro\nEles tinham me guisado.",
+   "Um deles foi um rapaz\nBem descorado de cor,\nEsse logo que me viu\nFoi me dizendo — Senhor.\nQuem nunca curou ferida\nNão sabe que coisa é dor.\n\nE eu lhe disse — amarelo,\nEstás virando lobisomem,\nSem dúvida vens beber sangue\nAmanheceste com fome,\nPerdeste tua viagem\nHoje o urubu te come.\n\nEle nem me deu resposta,\nPuxou por uma pistola\nAtirou-me bem no peito,\nQuase que o bicho me esfola.\nE eu lhe gritei amarelo,\nVontade também consola.\n\nMais de quarenta minutos\nNós lutamos nos punhais,\nOs tiros de nossas armas,\nDescarregaram-se iguais,\nSó dois touros com furor\nOu duas cobras vorazes.\n\nO outro foi um crioulo\nPara ganhar cem mil réis,",
+   "Este brigava sozinho\nQue parecia ser dez.\nNo lugar onde morava\nTinha fama dos anéis.\n\nEsse com seis punhaladas\nNão mudava mais um passo,\nEstava em ânsias de morte,\nPôde apanhar um compasso\nVibrou-me em cima do peito\nQuase me aleija um braço.\n\nO outro foi um caboclo...\nEsse mandou me dizer\nNo dia que me encontrasse\nEu havia de saber,\nComo se perdia luta\nE se aprendia a morrer.\n\nNos encontramos de noite\nFomos ambos a facão,\nEle parecia um tigre,\nEu parecia um leão,\nNossas armas davam fogo\nSó se tivessem carvão.\n\nAntes de dar meia-noite\nEu ganhei, ele perdeu,\nSentei-lhe o facão no crânio\nQue o caboclo estremeceu,",
+   "O miolo da cabeça\nCom este golpe desceu.\n\nDaí os parentes deles\nPegaram a me perseguir,\nEles muito e eu sozinho\nNão podia resistir,\nMatei mais uns quatro deles\nTratei de me escapulir.\n\nFui dar um giro em Belmonte,\nTriunfo, Exu e Salgueiro,\nDe lá fui a Petrolina,\nVisitei o Juazeiro\nEm procura de um capanga\nQue era muito alcoviteiro.\n\nLá matei o desgraçado\nE voltei para Granito.\nFui atrás de outro chaleira\nEm S. José do Egito,\nQuase que um cabra me lambe\nMas lá eu briguei bonito.\n\nDe S. José do Egito\nFui passear no Teixeira,\nAndei na Imaculada,\nSanto Antonio e Catingueira,\nVila da Misericórdia,\nPombal, Souza e Cajazeira.",
+   "Eu estava na Cajazeira\nA polícia me cercou\nDevido a um meu inimigo\nQue lá me denunciou,\nLevei cento e vinte tiros\nPorém nenhum me pegou.\n\nVi a coisa perigosa,\nPulei por uma janela\nEstava em trajos de soldado\nFingi-me ser sentinela.\nDepois de fora gritei\n— Não sou eu quem caio nela!\n\nBrigar com vinte e dois homens\nUm sozinho, não é luxo!\nDos punhais que eles traziam\nAs bainhas eram meu bucho,\nPulei e disse comigo\n— Fiquem queimando cartucho.\n\nCorri tanto nessa noite\nQue quase morro cansado,\nSubi numa serra enorme\nUm penhasco desgraçado,\nPassou-se um drama comigo\nQue quase morro assombrado.\n\nVi uma cova na terra\nQue ia de cima ao centro,",
+   "Consultei com os meus botões\nSe devia ir ali dentro...\nE disse, se ela couber-me\nPorque razão eu não entro?\n\nLevei o punhal nos dentes,\nO rifle na outra mão,\nA Mauser embaixo do braço,\nApertei o cinturão,\nAgarrei-me num cipó\nE lá fui no socavão!...\n\nEntão no centro da terra\nDeparei com uma clareira\nDaí segui a uma estrada\nLimpa de uma tal maneira,\nFiz um juízo comigo:\n— Essa estrada dá em feira...\n\nE segui de estrada fora\nPremeditando sozinho,\nAli não chiava um grilo,\nNão cantava um passarinho\nEra um lugar esquisito.\nFazia medo o caminho.\n\nEu fazia mil juízos\nMas sempre desacertado,\nVinha às vezes uma ideia\nQue era um lugar encantado,",
+   "Pensava que isto era um sonho\nPorém eu estava acordado.\n\nAdiante vejo dois vultos\nVeio-me à imaginação\nNão fossem meus inimigos\nEm minha perseguição,\nMas o da frente era um padre\nO de trás um sacristão.\n\nO padre chegando perto\nCom respeito me saudou,\nO sacristão muito humilde\nTambém me cumprimentou,\nEu perguntei-lhe assombrado\nPadre mestre — onde é que estou?\n\nO padre me perguntou\nEncontraste alguém aí?\nEu disse — padre me diga\nQue lugar é este aqui?\nDisse o padre: é o inferno\nE o diabo mora ali...\n\nEu sou capelão de lá,\nEu e esse meu compadre.\nA mãe dele mora lá\nQue é minha amásia e comadre,\nNós vamos para a Bahia\nAo casamento de um padre.",
+   "Perguntei — e padre casa?\n— Casa-se um desta vez...\nUm velho tem sete filhas\nEle namorou com três,\nCasa-se hoje com uma,\nFica amigado com seis.\n\nAdiante saí num campo\nAvistei um povoado\nEra a rua do inferno\nEstava o diabo ocupado,\nConfessando um nova-seita\nQue há pouco tinha chegado.\n\nBati num portão de ferro\nVeio um diabo na grade\nPerguntou-me — tem negócio\nA tratar nesta cidade?\nEu cá já fiquei cismando\nNão sejas tu algum frade.\n\nPorque aqui teve um frade\nQue o rei danou-se com ele,\nAjeitou o rei do inferno,\nO rei confiou-se nele\nO frade fugiu de noite\nE carregou a mãe dele...\n\nAí chegou o diabo.\nQuando chegou no portão",
+   "Me perguntou — quem és tu?\nO que é que tens na mão?\nAí apontei-lhe o rifle\nE lhe mostrei o facão.\n\nDisse o diabo — eu de ti\nHei de fazer um guisado,\nChegou aqui me pertence\nPode estar desenganado,\nEntão aí eu lhe disse\n— Vosmincê está envergado.\n\nEu hoje também preciso\nDe descarregar meu rifle,\nVocê não fica com osso\nQue eu o não espatife,\nCom esse punhal o sangro,\nCom o facão faço bife.\n\nAí o rei do inferno\nDisse a outro companheiro,\nGrite à negrada que acuda\nQue aqui tem um cangaceiro\nE abra o olho com ele\nEle é muito carniceiro.\n\nAí eu baixei o rifle\nBotei o portão abaixo\nA cabeça do diabo\nFicou igualmente a um facho",
+   "E disse — você conheça\nQue aonde procuro acho.\n\nEntão o diabo disse:\n— Seu capitão vá embora\nSe quer dou-lhe um portador\nPara ir botá-lo fora,\nEu disse — ainda não estou cansado\nSó saio quando for hora.\n\nNão tem mais um só lugar\nQue eu não tenha experimentado,\nEm toda parte do mundo\nTenho defunto plantado,\nFalta o céu, mas o inferno\nJá foi por mim explorado.\n\nO diabo perguntou-lhe:\n— O sr. de onde vem?\nQuem é e como se chama?\nQue profissão é que tem?\nEu sou Antonio Silvino\nQue não respeita ninguém.\n\nVenho do mundo dos vivos,\nSaí esta madrugada\nVim visitar Rio Preto\nE dar adeus a Cocada,\nVá me chamar Antonio Félix\nMeu colega e camarada.",
+   "Então diga a Relâmpago\nMeu antigo companheiro\nQue agora faço intenção\nDeixar de ser cangaceiro,\nIsto é, não deixo o rifle\nQue é quem me rende dinheiro.\n\nAssim que o diabo ouviu\nTais palavras eu dizer\nPerguntou a outro diabo\nAonde eu vou me esconder?\nEu disse — espere um pouquinho\nTemos muito o que fazer.\n\nO diabo estremeceu\nA meus pés ajoelhou-se\nPediu-me dez mil desculpas,\nDepois disto confessou-se\nTanto que outro diabo\nGritou de fora — danou-se!\n\nAqui não há exagero\nSó digo o que se passou...\nNo céu ainda não fui\nNem sei se ainda lá vou,\nPintei o Simão no mundo\nE o diabo de mim chocou.\n\nAgora vou ao governo\nEle há de me dar perdão,",
+   "Se não fizer como eu quero\nJá vê que é feia a questão,\nBoto um freio no Brasil\nSustento a rédea na mão..."
+  ],
+  "audioFile": "audio/como-antonio-silvino-fez-o-diabo-chocar.mp3",
+  "audioDuration": 869.448,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 50.688
+   },
+   {
+    "title": "Parte 2",
+    "start": 50.688,
+    "duration": 67.632
+   },
+   {
+    "title": "Parte 3",
+    "start": 118.32,
+    "duration": 67.464
+   },
+   {
+    "title": "Parte 4",
+    "start": 185.784,
+    "duration": 68.352
+   },
+   {
+    "title": "Parte 5",
+    "start": 254.136,
+    "duration": 65.496
+   },
+   {
+    "title": "Parte 6",
+    "start": 319.632,
+    "duration": 67.176
+   },
+   {
+    "title": "Parte 7",
+    "start": 386.808,
+    "duration": 67.824
+   },
+   {
+    "title": "Parte 8",
+    "start": 454.632,
+    "duration": 66.648
+   },
+   {
+    "title": "Parte 9",
+    "start": 521.28,
+    "duration": 67.344
+   },
+   {
+    "title": "Parte 10",
+    "start": 588.624,
+    "duration": 67.2
+   },
+   {
+    "title": "Parte 11",
+    "start": 655.824,
+    "duration": 67.032
+   },
+   {
+    "title": "Parte 12",
+    "start": 722.856,
+    "duration": 68.424
+   },
+   {
+    "title": "Parte 13",
+    "start": 791.28,
+    "duration": 67.68
+   },
+   {
+    "title": "Parte 14",
+    "start": 858.96,
+    "duration": 10.488
+   }
+  ]
+ },
+ {
+  "id": "queixas-amorosas",
+  "title": "Queixas Amorosas",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-queixas-amorosas.png",
+  "description": "Queixas de amor em versos de Leandro Gomes de Barros, segundo poema do folheto de 1910.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_Como_Antonio_Silvino_fez_o_diabo_chocar;_Queixas_amorosas_(1910).pdf",
+  "pages": [
+   "Adeus, Chiquinha, meu bem!\n— Seu Gregorio como vai?\n— Eu com medo de seu pai\nNão vou bem.\n\nPorque dizem que ele tem\nVontade de me pegar,\nGregorio, quem vai lhe contar\nEssa história?\n\nFoi minha tia Vitória\nQue ontem viu ele dizendo\nQue andava se comendo\nDe ciúme.\n\nPapai tem esse costume\nDe andar pastorando a gente,\nEu como sou inocente\nNão me importa...",
+   "Gregorio ainda eu estando morta\nOu estando mesmo expirando,\nAinda papai me espiando\nEu namoro...\n\nOlhe lá que eu desadoro\nQuando eu te vejo ao meu lado!\nPapai está desconfiado\nComigo.\n\nÀs vezes em conversa digo:\n— Eu gosto de seu Gregorio.\nDe Joãosinho e de Izidoro\nNão me esqueço.\n\nSeu Chico eu aborreço,\nMas gosto de seu Mané,\nJá namorei com José\nMas deixei.\n\n— Chiquinha, eu desconfiei\nTive queixa de você,\nE lhe peço que não dê\nMais desgosto.\n\nGregorio é bom um encosto!\nPois você estando casado\nE eu tendo um namorado\nNão lhe ajuda?",
+   "Um desses talvez lhe acuda\nSe você cair doente,\nE uma pessoa somente\nO que faz?\n\nBastam seis, não quero mais,\nBasta que assim Deus me dê,\nPorque sabe que você\nEstá na ponta.\n\nChiquinha, olhe esta conta!\nMais de um amor eu não quero.\nDisse ela — eu desespero\nCom isto...\n\nMinha mãe como tem visto\nCom seus sessenta janeiros,\nTem mais de dez cavalheiros\nA seu favor.\n\nSó a meu pai tem amor,\nOs outros — por brincadeira!\nVocê é quem tem essa asneira\nDe ciúme."
+  ],
+  "audioFile": "audio/queixas-amorosas.mp3",
+  "audioDuration": 148.08,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 39.144
+   },
+   {
+    "title": "Parte 2",
+    "start": 39.144,
+    "duration": 58.128
+   },
+   {
+    "title": "Parte 3",
+    "start": 97.272,
+    "duration": 50.808
+   }
+  ]
+ },
+ {
+  "id": "o-sonho-de-antonio-silvino-na-cadeia",
+  "title": "O Sonho de Antonio Silvino na Cadeia",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-sonho-de-antonio-silvino-na-cadeia.png",
+  "description": "Na cela, Silvino sonha que está solto no mato e enfrenta as almas de todos os que matou. Um dos folhetos mais fortes de Leandro Gomes de Barros, edição de 1918, 378 versos em sextilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_Sonho_de_Antonio_Silvino_na_cadeia;_Lamentação_(1918).pdf",
+  "pages": [
+   "Relatou-me o carcereiro,\nHomem sério e muito exato,\nQue agora na detenção\nPresenciou este fato:\nAntonio Silvino sonhando\nQue estava solto no mato.\n\nEra meia-noite em ponto\nEnvolta na escuridão;\nDa cidade não chegava\nMenor movimentação,\nApenas as sentinelas\nRondavam a Detenção.\n\nNaquela hora solene\nTudo que é preso dormia,\nE do raio do nascente\nUm grande zum-zum saía.\nFoi lá: era Antonio Silvino\nQue num pesadelo se via.\n\nUm pesadelo medonho\nAgitava esse detento,\nDe olhos arregalados\nDe fôlego já sem alento,\nCabelos arrepiados\nNo maior do seu tormento.",
+   "Dava saltos como doido\nBatendo dentro da cela,\nSe esforçando por falar\nE a voz presa na guela,\nE p'ra acordar precisou\nDo grito da sentinela.\n\nE o resto dessa noite\nEle passou acordado,\nJá p'ra amanhecer o dia,\nDepois de se ter acalmado,\nContou o sonho seguinte\nPor ser muito interrogado.\n\n— Era uma noite medonha\nDe chuva, vento e trovão.\nEra um teatro de horror\nNuma grande solidão.\nCordas de fogo desciam\nDo espaço até o chão.\n\nGemia o vento nas grutas,\nAs cascavéis chocalhavam,\nOs tigres dentro das covas\nAmedrontados rosnavam,\nAo estalar dos trovões\nAs corujas se espantavam.\n\nEra entre duas serras\nEssa horrenda travessia,\nSó mesmo um como eu\nDe noite, ali, não temia,\nAtravessando esses ermos\nComo se fosse de dia.",
+   "Muito mal se via um trilho.\nNo mato muito fechado\nMuitas pessoas ali\nDe dia tinham errado,\nPorque ali só andava\nRaposa, onça e veado.\n\nE nessa noite ia eu\nJunto com 6 companheiros,\nRapazes de confiança\nCorajosos e ligeiros,\nEra mesmo que eu levar\nSeis couraçados guerreiros.\n\nLogo que entramos na gruta\nDeu o primeiro trovão\nE o relâmpago abriu\nCortando de vão em vão,\nE nós ficamos perdidos\nNo meio da escuridão.\n\nEntão eu disse ao grupo:\n— Corra quem quiser correr,\nNão é pequeno o perigo,\nE se algum teme morrer\nProcure furna de pedras\nE trate de se esconder.\n\nE eles me responderam:\n— Aqui ninguém se esconde,\nPor mais que abra o relâmpago,\nPor mais que o trovão estronde,\nA nós não falta coragem:\nChame que alguém lhe responde.",
+   "Então eu disse: pois bem,\nVisto estarem com coragem\nE estarmos muito molhados,\nNão se interrompa a viagem;\nEsperar aqui pelo frio\nÉ o que não acho vantagem.\n\nSeguimos na escuridão.\nA chuva grossa caía\nE eu marchava na frente\nAos outros fazendo guia;\nAo cabo de meia hora\nVi que ninguém me seguia.\n\nEstávamos todos perdidos\nEntre aqueles dois outeiros;\nEu não sabia onde estava\nNenhum dos meus companheiros,\nA escuridão aumentava\nDebaixo dos nevoeiros.\n\nPensei que, se desse um tiro,\nO grupo podia ouvir,\nAinda com sacrifício\nPudesse nos reunir;\nMas, podia o inimigo\nEm lugar do grupo vir.\n\nE eu me achando sozinho\nNa entrada de um rochedo,\nOuvi um som de corneta\nQue saía do penedo,\nE falo com toda franqueza:\n— Dessa vez eu tive medo.",
+   "Ouvi um eco espantoso\nQue ribombava na serra\nDizendo: soldados mortos,\nChegai à face da terra,\nProvai que depois de mortos\nTendes coragem p'ra guerra!\n\nAí eu olhando vi\nUm batalhão de soldados,\nMas, eram só esqueletos,\nCom ossos ensanguentados;\nVi bem dois oficiais\nGritando aos seus comandados.\n\nMetia terror se olhar\nPara aqueles esqueletos,\nOs ossos agigantados,\nOs dentes grandes e pretos,\nSó parecia que tinham\nAs bocas cheias de espetos.\n\nRevesti-me de coragem\nE disse: quem está lá?\nConheci logo Maurício\nE Nicássio de Trapiá\nE um sargento de polícia\nQue eu matei no Ingá.\n\nDisse o alferes Maurício:\nDai-me esse rifle, assassino;\nEu então lhe respondi:\n— Eu inda era menino,\nMas fazia sacristão\nDormir na corda do sino.",
+   "Então Nicássio falou\nDizendo: estás enganado,\nEu vivo fui inspetor\nE morto sou delegado,\nVenho aqui com carta branca,\nLevo-o morto ou amarrado.\n\nEu respondi: aqui trago\nMunição que atiro um mês,\nA noite está perigosa,\nEstou só, como bem vês,\nPorém bato mão ao rifle,\nInda te mato outra vez.\n\nE tudo já me conhece,\nSabe que eu não faço graça,\nOnde eu apontar o rifle\nNem mesmo o diabo passa,\nSe passar e tiver alma\nVê-la subir na fumaça.\n\nOlhou-me e rangiu os dentes\nNicássio do Trapiá;\nEntão Maurício gritou\nAo sargento do Ingá:\nVamos carregá-lo vivo,\nDeus se quiser solte-o lá.\n\nEu aí atirei logo\nAntes do vulto partir,\nO esqueleto pegou\nA bala logo ao sair\nE jogou-a nos meus pés\nE ali se pôs a sorrir.",
+   "Então eu disse em voz alta:\nMatem, que matam um estrompa\nO dia da minha morte\nÉ dia de grande pompa,\nAtiro até no diabo\nEmbora a bala não rompa.\n\nDisse um dos esqueletos:\nJá estou certificado\nQue nem mesmo no inferno\nTem quem mate este danado,\nDigam lá o que disserem\nEsse! Só sendo encantado.\n\nEu respondi aos fantasmas:\nEu vivo por atrevido,\nFelizmente que até hoje\nTenho a tudo resistido,\nDos vivos sou emboscado\nDos mortos sou perseguido.\n\nPorém, já sei, é da sorte\nNão tem mais o que apelar\nAté o próprio diabo\nQuerendo pode chegar,\nEnquanto eu mover o braço\nGaranto não afrouxar.\n\nNisso, chega um vulto preto\nCom olhos ensanguentados,\nRangindo os dentes agudos,\nDedos grandes e envergados\nGritando aos outros fantasmas\nNão esmoreçam, soldados.",
+   "Eu gritei para esse vulto:\nQuer um rifle? tome o meu\nEu dou arma a quem vivo está\nQuanto mais a quem morreu,\nTodos quanto estão aqui\nJá sabem bem quem sou eu.\n\nOs vultos eram medonhos,\nSoltavam gritos, gemiam,\nVomitavam chamas negras,\nOs próprios ossos mordiam\nBotavam a língua de fora\nE sobre a terra caíam.\n\nOs trovões naquela hora\nDobravam seus estampidos,\nOs morcegos se agitavam\nNos ares, espavoridos,\nOs relâmpagos faiscavam\nDeixando os matos varridos.\n\nE o vulto em frente a mim\nFirme em pé se conservou,\nQuando um vulto agigantado\nDe um salto se apresentou,\nNisso estalou um trovão\nQue a terra toda abalou.\n\nO vulto disse: Silvino,\nEu sou um teu inimigo\nVenho da eternidade\nSomente acabar contigo.\nEu avancei logo e disse:\nDesgraça não é perigo.",
+   "E os vultos reunidos\nEntão um grupo formou,\nMeti o facão num deles\nE ele nem se importou,\nUma grande gargalhada\nAquele vulto soltou.\n\nA terra deu um estalo\nQue reboou no outeiro,\nFez uma fenda na serra\nE surgiu um cavaleiro,\nNum cavalo magro e preto\nMostrando ser bem ligeiro.\n\nTrazia um punhal de fogo\nSobre um lado da cintura,\nCavalgava num cavalo\nQue tinha horrenda figura\nSem cabelo e tinha a pele\nMais preta que a noite escura.\n\nO cavalo tinha a boca\nA forma de uma serpente,\nE naquela boca enorme\nNão tinha um único dente\nTrês línguas muito vermelhas\nCor de ferro muito quente.\n\nO cavaleiro trazia\nUma espada numa mão,\nE no copo da espada\nTinha enxofre e alcatrão\nUma serpente de fogo\nServindo de cinturão.",
+   "Fuzilou outro relâmpago\nQue o mundo todo zuniu\nDa faísca do relâmpago\nOutro esqueleto saiu,\nDos outros que estavam ali\nUm abraçou-o e sorriu.\n\nEntão ali estaquei\nPrestando toda atenção,\nPor trás dum vulto daqueles\nVi se erguer um grande cão\nMe lembrei quando em pequeno\nE puxei uma oração.\n\nNesse momento o cavalo\nDali desapareceu,\nO cachorro deu 3 uivos,\nNa terra se subverteu\nUm daqueles esqueletos\nSoltou um grito e correu.\n\nEu conheci que ali\nNão tinha por quem gritar\nChamei por Nossa Senhora\nVi tudo então se afastar,\nMas eu fiquei de tal forma\nQue nem podia falar.\n\nEntão perguntava a mim\nComo foi que escapei?\nAqueles vultos enormes\nComo foi que os debandei?\nE desse grande perigo\nComo foi que me salvei?",
+   "Quem os teria mandado?\nOnde estarão habitando?\nEm vida me perseguiram,\nMortos estão me aperreando;\nMas são viagens perdidas\nQue no mundo eles estão dando.\n\nNão passaram 10 minutos\nOutra corneta tocou,\nOutro grupo de esqueletos\nA mim se apresentou,\nE então reconheci\nOs que meu rifle matou.\n\nDuzentos e trinta vultos\nVinham nesta ocasião\nSó tinham perfeito os rostos\nNenhum mudou de feição,\nCada um então trazia\nUma luz acesa na mão.\n\nTodos eles me fitaram\nQuerendo-me ameaçar,\nDizendo nossa existência\nQue não podemos gozar,\nTu a roubaste pois hoje\nNós havemos de vingar.\n\nNisso aí eu respondi:\nPois não tenho o que fazer\nVocês vinham me matar\nEu não queria morrer\nQuem vai dar leva seu saco\nIsso não tem que saber.",
+   "Um vulto partiu a mim\nE passou-me uma rasteira,\nEu aí meti-lhe o braço\nQuase lhe quebro a caveira\nE disse: até o diabo\nVindo a mim perde a carreira.\n\nOs vultos todos partiram\nUns gritando outros gemendo,\nMostrando das suas chagas\nUm sangue preto escorrendo,\nE eles todos rosnavam\nComo que estavam mordendo.\n\nAí me firmei num pé\nBotei a vida de um lado,\nE disse: pode vir tudo,\nAgora estou animado\nVenham os diabos todos\nDeixem o inferno trancado.\n\nVenham todos do inferno\nDeixem limpo o território\nSe for pouco vão chamar\nOs que têm no purgatório,\nConvidem todos os mortos\nPeçam-lhe adjutório.\n\nEu só respeito do céu\nO mais tudo pode vir,\nAté no próprio diabo\nSe atirar vejo cair\nNão escolho em quem atiro\nQuem quiser pode partir.",
+   "Estou só, com fome e frio\nCom esta noite de inverno,\nCercado aqui por um grupo\nQue vem do país eterno\nMinha alma ainda se atreve\nBotar abaixo o inferno.\n\nAí sumiram-se os vultos\nFazendo grande alarido;\nFoi quando rolei da cama\nE caí no chão sem sentido,\nE o grito da sentinela\nEcoou no meu ouvido.\n\nAqui terminou o sonho\nQue Antonio Silvino contou,\nE o carcereiro me disse\nQue muito se admirou,\nDe ver a grande tristeza\nEm que Silvino ficou.\n\nDisse ele Antonio Silvino\nFicou muito comovido\nPensando na liberdade\nQue tinha como bandido.\nSe lastimando da sorte\nIgual a um desiludido."
+  ],
+  "audioFile": "audio/o-sonho-de-antonio-silvino-na-cadeia.mp3",
+  "audioDuration": 982.608,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 61.512
+   },
+   {
+    "title": "Parte 2",
+    "start": 61.512,
+    "duration": 77.928
+   },
+   {
+    "title": "Parte 3",
+    "start": 139.44,
+    "duration": 76.584
+   },
+   {
+    "title": "Parte 4",
+    "start": 216.024,
+    "duration": 78.36
+   },
+   {
+    "title": "Parte 5",
+    "start": 294.384,
+    "duration": 79.632
+   },
+   {
+    "title": "Parte 6",
+    "start": 374.016,
+    "duration": 78.504
+   },
+   {
+    "title": "Parte 7",
+    "start": 452.52,
+    "duration": 81.768
+   },
+   {
+    "title": "Parte 8",
+    "start": 534.288,
+    "duration": 80.784
+   },
+   {
+    "title": "Parte 9",
+    "start": 615.072,
+    "duration": 76.032
+   },
+   {
+    "title": "Parte 10",
+    "start": 691.104,
+    "duration": 76.008
+   },
+   {
+    "title": "Parte 11",
+    "start": 767.112,
+    "duration": 75.552
+   },
+   {
+    "title": "Parte 12",
+    "start": 842.664,
+    "duration": 77.304
+   },
+   {
+    "title": "Parte 13",
+    "start": 919.968,
+    "duration": 62.64
+   }
+  ]
+ },
+ {
+  "id": "lamentacao-de-antonio-silvino",
+  "title": "Lamentação de Antonio Silvino",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-lamentacao-de-antonio-silvino.png",
+  "description": "O lamento do cangaceiro preso, em três décimas de despedida da terra, dos rochedos e da liberdade. Segundo poema do folheto de 1918, 30 versos.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_Sonho_de_Antonio_Silvino_na_cadeia;_Lamentação_(1918).pdf",
+  "pages": [
+   "Já tive dias felizes,\nJá gozei parte da vida",
+   "Como sertanejo rústico\nPassei por quadra florida,\nHoje aqui encarcerado\nPor todo mundo odiado\nNesta maldita masmorra\nInvocando a divindade,\nQue mande com brevidade\nO belo dia que eu morra.\n\nNesse dia enviarei\nO ultimatum da vida\nComo lembrança engastável\nÀ minha terra querida,\nEnvio adeus aos rochedos,\nLembranças aos arvoredos,\nAo rio que por ali corre\nAo passarinho que voa,\nAo vento que à noite soa,\nAo sol que à tardinha morre!\n\nEnviarei outro adeus\nAo sítio onde fui criado,\nQue serviu de testemunha\nÀ vida de um desgraçado,\nQue hoje nesta prisão\nDebalde implora a razão\nE essa corre dispersada,\nQue o cárcere que o encerra\nBreve o levará à terra\nQue o transformará em nada."
+  ],
+  "audioFile": "audio/lamentacao-de-antonio-silvino.mp3",
+  "audioDuration": 77.04,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 5.184
+   },
+   {
+    "title": "Parte 2",
+    "start": 5.184,
+    "duration": 71.856
+   }
+  ]
+ },
+ {
+  "id": "peleja-de-manoel-riachao-com-o-diabo",
+  "title": "Peleja de Manoel Riachão com o Diabo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-peleja-de-manoel-riachao-com-o-diabo.png",
+  "description": "A peleja mais famosa do cordel: na cidade do Assú, o cantador Manoel Riachão enfrenta em martelo um negro desconhecido que sabe tudo da sua vida — e que é o próprio diabo disfarçado. 402 versos em sextilhas dialogadas, edição da Livraria Pedro Baptista.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_Peleja_de_Manoel_Riachão_com_o_diabo_(1908).pdf",
+  "pages": [
+   "Riachão estava cantando\nNa cidade do Assú\nQuando apareceu um negro\nDa espécie de urubu\nTendo a camisa de sola\nE calças de couro cru.\n\nBeiços grossos e virados\nComo a sola do chinelo\nUm olho muito encarnado\nO outro bem amarelo\nEsse chamou Riachão\nPara cantar um martelo.\n\nRiachão disse: eu não canto\nCom negro desconhecido\nPorque pode ser escravo\nE andar aqui fugido\nIsso é dar cauda a lambu\nE entrada a negro enxerido.\n\nO negro — Eu sou livre como vento\nE minha linhagem é nobre\nSou um dos mais ilustrados\nQue o sol nesse mundo cobre\nNasci dentro da grandeza\nNão saí de raça pobre.",
+   "Riachão — Você nega porque quer\nEstá conhecido demais\nVocê anda aqui fugido\nE diga que tempo faz\nSe você não for cativo\nObras desmentem sinais.\n\nO negro — Seja livre ou seja escravo\nEu quero cantar martelo\nAfine sua viola\nVamos entrar em duelo\nSó com a minha presença\nO senhor está amarelo.\n\nRiachão — Vejo um vulto tão pequeno\nQue nem posso enxergar\nJulgo que não precisa\nNem a viola afinar\nPela ramagem da árvore\nVê-se os frutos que ela dá.\n\nO negro — Riachão, isso são frases\nDe homem muito atrasado\nPorque são vistos os fenômenos\nQue na terra têm se dado\nUma cobra pequenina\nMata um boi agigantado.\n\nRiachão — Meu Riacho pela seca\nDá cheias descomunais\nNa correnteza das águas",
+   "Descem grandes animais\nGiboias, sucurujubas\nE monstruosos jaguais.\n\nO negro — O jaguar rende-me culto\nA serpente aos meus pés morre\nNo que chegar minha ira\nSó um poder o socorre\nEu digo ao rio: pare aí\nA água paira e não corre.\n\nRiachão — Você não é Josué\nQue mandou o sol parar\nE esse parou três dias\nPara a guerra se acabar\nNem Moisés com a sua vara\nFez também o mar secar.\n\nO negro — Faça tudo o que quiser\nMinha força é sem limite\nOs feitos que eu tenho obrado\nNão vejo homem que os cite\nEu terminando uma coisa\nNão há força que a evite.\n\nRiachão — Salomão também fazia\nO que queria fazer\nPor meio de mágica ou química\nQuis segunda vez nascer\nMas em vez do nascimento\nConsegue ele morrer.",
+   "O negro — Salomão facilitou\nConfiado na ciência\nEncaminhou tudo bem\nMas faltou-lhe a paciência,\nSe não fosse aquele erro\nTinha tido outra existência.\n\nRiachão — Eu necessito saber\nOnde é seu natural\nPorque não sei se o senhor\nTem nascimento legal\nDe qual nação é que vem\nSe procede bem ou mal.\n\nO negro — Você vem interrogar-me\nEu lhe interrogo também\nDiga para onde vai\nE de qual parte é que vem\nSe é solteiro ou casado\nDiga que profissão tem.\n\nRiachão — Não tenho superior\nSou filho da liberdade\nE não conto a minha vida\nPois não há necessidade\nPorque não sou foragido\nNem você autoridade.\n\nO negro — É preciso advertir-lhe\nFazer-lhe observação\nMe trate com muito jeito",
+   "Cante com muita atenção\nVeja que não se descuide\nE passe o pé pela mão.\n\nRiachão — Eu para cantar repente\nJá estou muito habilitado\nConheço algumas matérias\nSou um pouco adiantado\nTive estudo quatro anos\nMe considero letrado.\n\nO negro — Sou professor de matérias\nQue sábio não as conhece\nA lei que eu dito no mundo\nO próprio rei obedece\nMeus feitos são conhecidos\nA fama se estende e cresce.\n\nRiachão — Você diz que tem ciência\nDê-me uma explicação\nSe a terra faz movimento\nDe quem é a rotação\nPorque é que em 12 horas\nHá esta transformação.\n\nO negro — O sol não é quem se move\nEsse é fixo em seu lugar\nA terra está sobre eixos\nOs eixos a fazem rodar\nQue por esta rotação\nFaz a luz do sol faltar.",
+   "Riachão — Descreva o grande mistério\nQue entre nós da terra tem\nDe que é formada a chuva\nEm que estado ela vem\nÉ criada aqui por perto\nOu em lugares além?\n\nO negro — A água em estado líquido\nPor meio de abaixamento\nQue há na temperatura\nE pelo resfriamento\nEssa água é condensada\nAjudada pelo vento.\n\nÉ corrente atmosférica\nDe uma montanha elevada\nQue ajuda a temperatura\nForma nuvens condensadas\nO vento movendo as nuvens\nÉ disso a chuva formada.\n\nQue essa chuva depois\nQue toda terra ensopar\nPor meio de evaporação\nTorna ao espaço voltar\nReproduzindo o processo\nQue acabei de lhe tratar.\n\nRiachão — O senhor conhece bem\nEste país brasileiro\nOra, respondeu o negro",
+   "Eu conheço o estrangeiro\nDesde o córrego mais pequeno\nAté o maior ribeiro.\n\nPor exemplo o Amazonas\nQue extrema com o Pará\nO Pará com Maranhão\nPiauí com Ceará\nE assim todos mais outros\nSe alguém duvida é ir lá.\n\nE se qualquer um daqui\nPretendendo viajar\nDaqui ao Rio de Janeiro\nE não querendo ir por mar\nEu ensino-lhe o caminho\nEle vai sem se vexar.\n\nRiachão — Como se faz essa viagem\nOnde se encontra caminho?\nLugar de uma só morada\nSem haver mais um vizinho\nTanto que em muitos lugares\nNão anda um homem sozinho.\n\nO negro — Pode qualquer um sair\nDo Açu ao Mossoró\nQuerendo pode passar\nA cidade de Caicó\nSubir pela margem esquerda\nDo rio do Seridó.",
+   "Riachão disse consigo\nEsse negro é um danado\nEsse saiu do inferno\nPelo demônio mandado\nE para enganar-me veio\nEm um negro transformado.\n\nDisse o negro: meu amigo\nNão queira desconfiar\nGaranto que o senhor\nNão ouviu bem eu cantar\nNa altura que eu canto\nOutro não pode chegar.\n\nVá na altura que eu for\nRiachão lhe respondeu\nRemexa todos os livros\nOnde o senhor aprendeu\nEu não conheço esse ente\nQue cante mais do que eu.\n\nO negro — Você ficará sabendo\nO peso de um cantador\nQuando me vir outra vez\nMe trata por professor\nRender-me a obediência\nConhecerá meu valor.\n\nRiachão — O senhor diga seu nome\nEu quero lhe conhecer\nPois assim só posso dar-lhe",
+   "O valor que merecer\nEm tudo que você diz\nAinda não posso crer.\n\nO negro — Você sabendo eu quem sou\nTalvez que fique assombrado\nSuperior a você\nComigo têm se espantado\nOs grandes de sua terra\nEu tenho subjugado.\n\nRiachão — Eu canto há 18 anos\nHá vinte eu toco viola\nSempre encontro cantador\nQue só tem fama e parola\nQuando canta meio-dia\nCai nos meus pés, no chão rola.\n\nO negro — Eu canto há muitos anos\nNão vou em toda função\nArranco pontas de touro\nQuebro furor de leão\nE nunca achei esse duro\nQue para mim tenha ação.\n\nRiachão — Garanto que de hora em diante\nO senhor tem de encontrar\nA força superior\nQue obrigue a se calar\nPorque eu boto um cerco\nQue entra e não pode voltar.",
+   "O negro — Manoel tu és criança\nSó tens mesmo é pabulagem\nVeja que falar é fôlego\nPorém obrar é coragem\nJuro que d'ora em diante\nNão contarás mais vantagem.\n\nRiachão — Meu pai chamava-se Antonio\nSeu apelido era rio\nDe uma enxorrada que dava\nCobria todo o baixio\nSecava pelo inverno\nEnchia em tempo de estio.\n\nO negro — Conheci muito seu pai\nQue vivia de pescar\nSua mãe era tão pobre\nQue vivia de um tear\nSeu padrinho tomou você\nLevou-o para criar.\n\nRiachão — Onde morava o senhor\nQue a meu pai conheceu?\nQue nem eu me lembro mais\nDo tempo que ele morreu\nE você está parecendo\nMuito mais moço que eu.\n\nO negro — Eu sei do dia e da hora\nQue nasceu seu bisavô\nChamava-se Ana Mendes",
+   "A parteira que o pegou\nE conheci muito o frade\nVi quando ele o batizou.\n\nRiachão — Bote sua maca abaixo\nConte a história direito\nDa forma que você conta\nEu não fico satisfeito\nComo ver-se um objeto\nAntes daquilo ser feito.\n\nO negro — Seu bisavô se chamava\nApolinário Canção\nEra filho de um Ferreiro\nQue o chamavam gavião\nSua bisavó Lourença\nFilha de Amaro Assunção.\n\nRiachão — Mas que idade você tem\nQue me faz admirar\nConhece meu bisavô\nEu não posso acreditar\nAssim nestas condições\nFaz até desconfiar.\n\nO negro — Seu bisavô e avô\nForam por mim conhecidos\nSeu pai sua mãe e você\nAntes de serem nascidos\nJá estavam em minhas notas\nPara serem protegidos.",
+   "Riachão — Que proteção tem você\nPara proteger alguém\nSua pessoa e os trajes\nMostram o que você tem\nA sua cor e aspecto\nEsclarecem muito bem.\n\nO negro — Eu protejo você tanto\nQue o defendi de morrer\nVocê se lembra da onça\nQue uma vez quis lhe comer?\nQue apareceu um cachorro\nE fez a onça correr.\n\nRiachão — Me lembro perfeitamente\nQuando a onça me emboscou\nQue já ia marcando um salto\nQue um cachorro chegou\nA onça correu de medo\nEu não sei quem me salvou.\n\nO negro — Pois foi esse seu criado\nQue viu a onça emboscá-lo\nEu chamei por meu cachorro\nPara da onça livrá-lo.\nSe lembra quando você\nOuviu o canto de um galo?\n\nRiachão — Eu me lembro disso tudo\nPorque por mim foi passado\nMais que idade tinha eu",
+   "Quando esse caso foi dado?\nEu era tão pequenino\nQue meu pai teve cuidado.\n\nO negro — Você tinha nove anos\nFoi caçar um novilhote\nSe entreteu com as flores\nQue tinha lá no serrote\nA onça foi esperá-lo\nPara lá soltar-lhe um bote.\n\nRiachão disse consigo\nDe onde veio esse ente\nQue de toda minha vida,\nConhece perfeitamente\nEste será o diabo\nQue está figurando gente?\n\nO negro — O senhor pergunta assim\nDe que parte venho eu?\nEu venho de onde não vai\nPensamento como o seu\nEu saí do ideal\nPrimeiro que apareceu.\n\nRiachão — Agora acabei de crer\nQue tu és o inimigo\nTe transformasse em homem\nPara vir cantar comigo\nMas eu acredito em Deus\nNão posso correr perigo.",
+   "O negro — Inda não lhe ameacei\nNem pretendo ameaçá-lo\nEstou pronto a defendê-lo\nSe alguém quiser atacá-lo\nEm minha humilde pessoa\nTem um pequeno vassalo.\n\nRiachão — Não quero saber de ti\nPorque tu és traidor\nDesobedeceste a Deus\nSendo ele o criador\nFizeste traição a ele\nQuanto mais a um pecador.\n\nO negro — Riachão amas a Deus\nSendo mal recompensado\nDeus fez de Paulo um monarca\nDe Pedro um simples soldado\nFez um com tanta saúde\nOutro cego e aleijado.\n\nRiachão — Se fez Deus de Paulo um rei\nPorque Paulo merecia\nSe fez de Pedro um soldado,\nEra o que a Pedro cabia\nSe não fosse necessário\nO grande Deus não fazia.\n\nO negro — Teu vizinho e parente\nEnricou sem trabalhar\nTeu pai trabalhava tanto",
+   "E nunca pôde enricar\nNão se deitava uma noite\nQue não deixasse de rezar.\n\nRiachão — Meu pai morreu na pobreza\nFoi fiel a seu senhor\nExecutou toda ordem\nQue lhe deu seu criador\nE foi uma das ovelhas\nQue deu mais gosto ao pastor.\n\nArre lá: disse-lhe o negro\nVocê é um caso sem jeito\nEu com tanta paciência\nEstou-lhe ensinando o direito\nVocê vê que está errado\nFaz que não vê o direito.\n\nRiachão — É muito feliz o homem\nQue com tudo se consola\nPosso morrer na pobreza\nMe acabar pedindo esmola\nDeus me dê com que passar\nCiência e minha viola.\n\nO negro olhou Riachão\nCom olhos de cão danado\nRiachão gritou: Jesus\nHomem Deus sacramentado\nValha-me a Virgem Maria\nA mãe do Verbo encarnado."
+  ],
+  "audioFile": "audio/peleja-de-manoel-riachao-com-o-diabo.mp3",
+  "audioDuration": 1067.448,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 62.4
+   },
+   {
+    "title": "Parte 2",
+    "start": 62.4,
+    "duration": 74.208
+   },
+   {
+    "title": "Parte 3",
+    "start": 136.608,
+    "duration": 73.536
+   },
+   {
+    "title": "Parte 4",
+    "start": 210.144,
+    "duration": 71.496
+   },
+   {
+    "title": "Parte 5",
+    "start": 281.64,
+    "duration": 74.136
+   },
+   {
+    "title": "Parte 6",
+    "start": 355.776,
+    "duration": 70.8
+   },
+   {
+    "title": "Parte 7",
+    "start": 426.576,
+    "duration": 69.48
+   },
+   {
+    "title": "Parte 8",
+    "start": 496.056,
+    "duration": 68.952
+   },
+   {
+    "title": "Parte 9",
+    "start": 565.008,
+    "duration": 72.12
+   },
+   {
+    "title": "Parte 10",
+    "start": 637.128,
+    "duration": 72.624
+   },
+   {
+    "title": "Parte 11",
+    "start": 709.752,
+    "duration": 70.704
+   },
+   {
+    "title": "Parte 12",
+    "start": 780.456,
+    "duration": 71.952
+   },
+   {
+    "title": "Parte 13",
+    "start": 852.408,
+    "duration": 70.08
+   },
+   {
+    "title": "Parte 14",
+    "start": 922.488,
+    "duration": 73.128
+   },
+   {
+    "title": "Parte 15",
+    "start": 995.616,
+    "duration": 71.832
+   }
+  ]
+ },
+ {
+  "id": "o-soldado-jogador",
+  "title": "O Soldado Jogador",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-soldado-jogador.png",
+  "description": "Ricarte, soldado francês jogador, é levado ao comandante por rezar com um baralho na missa — e explica carta por carta como o baralho é seu livro de orações. Clássico de Leandro Gomes de Barros, 144 versos em sextilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_soldado_jogador;_Trez_quengos_finos_(1918).pdf",
+  "pages": [
+   "Era um soldado francês\nQue se chamava Ricarte,\nJogador de profissão\nE nunca foi numa parte\nQue não trouxesse no bolso\nO resultado da arte.\n\nOs franceses neste tempo\nTinham por obrigação\nO militar, o civil\nSeguir a religião\nO papa deitava a lei\nBotava em circulação.\n\nRicarte soldado velho\nCom trinta anos de tarimba\nAonde ele achava jogo\nDe lasquinê ou marimba\nDizia logo eu vou ver\nÁgua na minha cacimba.\n\nUm dia faltou-lhe o soldo\nPôs-se Ricarte a pensar\nOnde podia haver jogo\nQue ele pudesse jogar\nEra domingo e a missa\nNão havia de tardar.",
+   "Muda de sentido, como?\nDisse Ricarte: eu direi\nPois explique como é\nPorque eu o ouvirei\nDepois da explicação\nO solto ou castigarei.\n\nDisse o soldado: primeiro\nÉ preciso confessar\nQue ganho um soldo mesquinho\nE esse soldo não dá\nPara eu comprar um livro\nPara na missa rezar.\n\nPor isso compro um baralho\nE rezo nele constante\nMas que reza há em baralho?\nPerguntou o comandante\nHá! tudo da escritura\nVelha, nova, assim por diante.\n\nEntão disse o comandante\nVocê vem errado a mim\nDisse o soldado eu explico\nDo princípio até o fim\nComo é esta oração?\nDisse o soldado: é assim.\n\nPor exemplo a carta ás\nQue tem um ponto somente\nFaz-me recordar que existe,",
+   "Um só Deus onipotente\nQuando chamamos por ele\nO encontramos presente.\n\nQuando pego num dos dois\nAli premedito eu\nQue em duas tábuas de pedra\nO criador escreveu\nQuando em sarças ardentes\nA Moisés apareceu.\n\nQuando eu pego nos três\nMe recorda a divindade\nPor exemplo as três pessoas\nDa Santíssima Trindade\nQue todos nós conhecemos\nO Espírito, o Filho e o Padre.\n\nOs quatro lembra-me as quatro\nMarias de Nazaré\nQue foram Maria Alfra\nE Maria Salomé\nMadalena e a Virgem pura\nEsposa de São José.\n\nOs cinco faz-me lembrar\nAquele dia de fel\nAs cinco chagas de Cristo\nFeitas por mãos tão cruel\nQue matou crucificado\nO filho do Deus de Israel.",
+   "Quando pego em seis de ouro\nFaço premeditação\nSeis dias o Senhor gastou\nNa obra da criação\nFormou tudo quanto existe\nSem em nada pôr a mão.\n\nOs sete lembra-me a hora\nNegra triste amargurada\nOs sete passos de Cristo\nEm sua paixão sagrada\nCom sete espadas de dores\nA mãe de Deus foi cravada.\n\nNos oito vejo as pessoas\nQue do dilúvio escaparam\nNoé a mulher e três filhos\nE três noras se salvaram\nO resto as águas cobriram\nOnde todos se afogaram.\n\nQuando eu pego nos nove\nVejo na imaginação\nOs nove meses ditosos\nDa divina encarnação\nQue Jesus passou no ventre\nDa Virgem da Conceição.\n\nQuando eu pego nos dez\nNão posso ali me esquecer\nDez mandamentos ficaram",
+   "Para o mundo se reger\nOs dez se encerram em dois\nComo todo mundo ver.\n\nQuando eu pego no rei\nMe lembro do Rei da Glória\nO ente mais poderoso\nQue já vimos na história\nQue não precisa soldado\nPara alcançar vitória.\n\nQuando eu pego na sóta\nMe vem à lembrança aquela\nQue todo Jerusalém\nEnriqueceu só com ela\nAquela que deu à luz\nFicando a mesma donzela.\n\nEis aí meu comandante\nAs razões de seu soldado\nNão posso comprar um livro\nMeu soldo é muito mirrado\nCompro um baralho onde rezo\nPorque só custa um cruzado.\n\nEntão disse o comandante\nEm todas cartas falasses\nTe esqueceste do Valete,\nFoi porque não te lembrasses\nNão é também uma carta\nPorque não representasses?",
+   "Disse o soldado: essa carta\nÉ uma carta ruim\nEu quando compro baralho\nTiro ela e dou-lhe fim\nTem traços desse sargento\nQue denunciou a mim.\n\nDisse o comandante a ele:\nRicarte tu és passado\nTens vinte anos de praça\nFoi tempo bem empregado\nVou te passar a sargento\nE dou-te soldo dobrado."
+  ],
+  "audioFile": "audio/o-soldado-jogador.mp3",
+  "audioDuration": 371.976,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 59.856
+   },
+   {
+    "title": "Parte 2",
+    "start": 59.856,
+    "duration": 70.728
+   },
+   {
+    "title": "Parte 3",
+    "start": 130.584,
+    "duration": 69.528
+   },
+   {
+    "title": "Parte 4",
+    "start": 200.112,
+    "duration": 71.256
+   },
+   {
+    "title": "Parte 5",
+    "start": 271.368,
+    "duration": 70.104
+   },
+   {
+    "title": "Parte 6",
+    "start": 341.472,
+    "duration": 30.504
+   }
+  ]
+ },
+ {
+  "id": "tres-quengos-finos",
+  "title": "Três Quengos Finos",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-tres-quengos-finos.png",
+  "description": "Um frade, um soldado e um cigano — as três classes mais espertas do gênero humano — se encontram num deserto, cada um querendo passar o outro para trás. Segundo poema do folheto de 1918, 210 versos em sextilhas.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_soldado_jogador;_Trez_quengos_finos_(1918).pdf",
+  "pages": [
+   "Era um soldado que vinha\nPor um deserto africano\nAtrás nessa mesma estrada\nVinha um frade franciscano\nAtrás dos dois inda vinha\nUm inocente cigano.\n\nVejam que três almas essas\nFrade, soldado e cigano\nAs três classes mais espertas,\nQue existe no gênero humano\nO diabo os fez num dia,\nSó ajuntou-os num ano.\n\nEsse frade no convento\nSempre foi o mais ligeiro,\nOs frades todos os dias\nSempre perdiam dinheiro\nFrei Pilôto achava tudo,\nGuardava no milhareiro.\n\nSaíam a pedir esmola\nQualquer dos outros tirava,\nMas Frei Pilôto saía\nÀ tarde quando voltava\nVoltava sem um vintém,\nDizendo que ninguém dava.",
+   "A ordem viu que quebrava\nExpulsou-o do convento\nO soldado um dia achou,\nO cofre do regimento\nPor isso deram-lhe baixa\nA bem do destacamento.\n\nO cigano por ser leso\nNão saber contar dinheiro\nO governo do país\nMandou-o prisioneiro,\nDentro em vinte e quatro horas\nDeixá-lo no estrangeiro.\n\nCalcule agora o leitor\nEsses três onde chegavam,\nAté os astros no céu\nCom certeza não ficavam,\nSumiam-se até as pedras\nNo canto que eles passavam.\n\nO frade andava ligeiro,\nE ia um pouco cansado\nNuma reta da estrada\nViu o vulto de um soldado,\nQue ia a pouca distância\nAndando muito vexado.\n\nO frade olhou bem a praça\nE disse em seu pensamento,\nSoldado aqui essa hora?",
+   "Não deixa de ser sargento\nE sem dúvida vai levar,\nSoldo ao destacamento.\n\nEu hei de inventar um meio\nQue roube aquele dinheiro\nAqueles diabos todos\nPegou num é estradeiro,\nEu também sou da estrada\nNão erro cálculo certeiro.\n\nO soldado olhou para trás\nViu que vinha uma pessoa,\nConhecendo que era frade\nDisse: a coisa não vai boa\nUm frade aqui essa hora\nO deserto fica à toa.\n\nE quando o conheceu bem\nExclamou dentro de si,\nO que é que anda fazendo\nAquele animal aqui?\nA pé aqui essa hora,\nCom quem virá ele ali?\n\nTalvez seja um missionário\nQue venha de algum sermão\nE deve trazer dinheiro,\nMas como eu passo-lhe a mão?\nAh meu Deus! dai-me a ciência\nQue desses ao rei Salomão.",
+   "Bom dia bom militar\nDisse o frade franciscano\nMinha bênção padre mestre!\nDisse o soldado africano\nBom dia disse outra voz\nOlharam viram o cigano.\n\nO cigano ao ver os dois\nFez logo cálculo ligeiro\nDisse aquelas duas almas\nDevem trazerem dinheiro,\nEu vou ver se posso entrar\nAli como companheiro.\n\nDisse o frade esse cigano\nTalvez seja um mercador\nE deve trazer dinheiro,\nSeja que quantia for,\nEu vou ver se iludo ele\nCom parte de confessor.\n\nDisse o soldado oh! meu Deus!\nEsse tipo traz arame\nÉ preciso muita calma\nE jeito que não inflame\nEsses negócios assim,\nNão admitem vexame.\n\nO cigano sondou bem\nO frade mais o soldado\nDizendo dentro de si",
+   "Isso aqui vem tudo ervado,\nEu só fui pobre até hoje,\nDesta vez fico arrumado.\n\nO frade disse meus filhos\nIsso é lugar perigoso,\nAqui existe um dragão\nQue é pior do que um cão tinhoso,\nMas eu trago aqui comigo,\nO santo mais milagroso.\n\nÉ necessário que eu\nOs ouça de confissão\nPorque Deus me atenderá\nPor meio de uma oração\nEu que sou ministro dele\nTiro a força do dragão.\n\nO Soldado e o Cigano\nNão fizeram obstáculo\nO frade disse consigo\nFoi muito bom esse cálculo\nO soldado estudou logo\nComo dava o espetáculo.\n\nO soldado se afastou\nO padre foi confessá-lo\nO soldado ajoelhando-se\nO padre pôs-se a mirá-lo\nPrecisava estudar bem\nComo havia de roubá-lo.",
+   "O soldado fitando os olhos\nFez uma enorme careta\nFicando os olhos da cor\nDe pimenta malagueta\nTrazia tinta na boca\nDeitava uma baba preta.\n\nAgarrou-se com o frade\nRosnando e rangendo os dentes\nE gritou mestre diabo\nMande cá duas serpentes\nVeja se manda por elas\nDois espectros muitos quentes.\n\nO frade ergueu-se nos pés\nGritou pelo companheiro\nMas o soldado tirou-lhe\nO manto muito ligeiro\nAonde o frade trazia\nJoias papéis e dinheiro.\n\nO frade saiu correndo\nRezando o creio em Deus padre\nO soldado então gritou-lhe\nNão corra agora compadre\nAs serpentes vêm ali\nE uma é sua comadre.\n\nE o soldado correu\nUivando no florestal\nO Cigano ajoelhou-se",
+   "E fez o pelo sinal\nO frade com muito medo\nDizia nós estamos mal.\n\nAli o frade lembrou-se\nDo arame que ficou\nOitocentos mil réis fortes\nNo hábito o frade deixou\nDisse o frade aquele demônio\nO dinheiro não levou.\n\nO frade naquele instante\nPregou um grande sermão\nE disse ao Cigano agora\nVamos tomar banho irmão\nEle botou baba em mim\nE apertou sua mão.\n\nForam ambos tomar banho\nE ouviram um grito grosso\nEntão chegou o soldado\nTrazendo na boca um osso\nLevou a roupa de ambos,\nOs deixando nus no poço.\n\nO frade foi ver o hábito\nAchou-lhe limpa a algibeira\nExclamou oh miserável\nAlma infiel traiçoeira\nEu passado como sou\nInda caí nessa asneira.",
+   "O Cigano perguntava\nOh! frade que faço eu?\nMinha roupa meu dinheiro\nTudo desapareceu\nDisse o frade e oitocentos\nDe mim ele subverteu.\n\nDisse o Cigano eu já fiz\nUma que até teve graça\nRoubei a ceroula de um\nEstando por baixo da calça\nQuando o dono abriu o olho\nEstava despida na praça.\n\nDisse o frade num hotel\nUm inglês foi se servir\nEu fui ao braço dele\nRoubei sem ele sentir\nTirei-lhe o queijo da boca\nQuando ele ia engolir.\n\nE hoje um soldado vil\nPega-me de corpo aberto\nVoltar daqui se gabando\nPois ele dirá por certo\nEu hoje pelei dois patos\nDeixei-os nus no deserto."
+  ],
+  "audioFile": "audio/tres-quengos-finos.mp3",
+  "audioDuration": 546.312,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 64.008
+   },
+   {
+    "title": "Parte 2",
+    "start": 64.008,
+    "duration": 69.192
+   },
+   {
+    "title": "Parte 3",
+    "start": 133.2,
+    "duration": 70.272
+   },
+   {
+    "title": "Parte 4",
+    "start": 203.472,
+    "duration": 71.304
+   },
+   {
+    "title": "Parte 5",
+    "start": 274.776,
+    "duration": 68.976
+   },
+   {
+    "title": "Parte 6",
+    "start": 343.752,
+    "duration": 70.728
+   },
+   {
+    "title": "Parte 7",
+    "start": 414.48,
+    "duration": 69.264
+   },
+   {
+    "title": "Parte 8",
+    "start": 483.744,
+    "duration": 62.568
+   }
+  ]
  }
 ];
