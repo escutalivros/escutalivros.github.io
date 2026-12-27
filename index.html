@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.17">
+<meta name="build" content="20261218.18">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -104,6 +104,12 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
 .pChap{color:var(--muted);font-size:14px}
 input[type=range]{width:100%;accent-color:var(--gold);margin:16px 0 4px}
+/* ===== Barra de progresso do player (build 20261218.18): progresso + buffer ===== */
+.seekBar{position:relative;width:100%;height:22px;margin:16px 0 4px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
+.seekBar::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.14)}
+.seekBuf{position:absolute;left:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.38);width:0%}
+.seekPlayed{position:absolute;left:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:var(--gold);width:0%}
+.seekDot{position:absolute;top:50%;left:0%;width:14px;height:14px;border-radius:50%;background:var(--gold);transform:translate(-50%,-50%);box-shadow:0 1px 4px rgba(0,0,0,.5);pointer-events:none}
 .timeRow{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
 .pControls{display:flex;align-items:center;justify-content:center;gap:14px;margin:16px 0}
 .pControls button{background:var(--panel2);border:1px solid var(--line);border-radius:50%;width:52px;height:52px;font-size:15px;font-weight:700}
@@ -239,7 +245,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.17</footer>
+  <footer class="build">ZEUS · build 20261218.18</footer>
 </section>
 
 <!-- APP -->
@@ -352,7 +358,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.17</footer>
+      <footer class="build">ZEUS · build 20261218.18</footer>
     </section>
 
     <!-- DETAIL -->
@@ -368,7 +374,7 @@ select.coverPick{width:100%}
         <div id="playerCover"></div>
         <div class="pTitle" id="pBookTitle"></div>
         <div class="pChap" id="pChapTitle"></div>
-        <input type="range" id="seek" min="0" max="100" value="0" step="0.1">
+        <div id="seek" class="seekBar" role="slider" aria-label="Progresso do capítulo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="seekBuf" id="seekBuf"></div><div class="seekPlayed" id="seekPlayed"></div><div class="seekDot" id="seekDot"></div></div>
         <div class="timeRow"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
         <div class="pControls">
           <button id="btnPrevChap" aria-label="Capítulo anterior">‹‹</button>
@@ -428,7 +434,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.17";
+const BUILD = "20261218.18";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -1129,10 +1135,11 @@ function loadChapter(idx, startAt){
   if (file && loadedAudioKey !== key){
     loadedAudioKey = key;
     audio.src = file;
-    audio.onloadedmetadata = () => { audio.currentTime = target; document.getElementById("tDur").textContent = fmt(audio.duration); };
+    audio.onloadedmetadata = () => { audio.currentTime = target; document.getElementById("tDur").textContent = fmt(audio.duration); updateSeekBar(); updatePositionState(); };
   } else if (file) {
     audio.onloadedmetadata = null;
     try { audio.currentTime = target; } catch(e) {}
+    updateSeekBar(); updatePositionState();
   } else {
     loadedAudioKey = null;
     audio.removeAttribute("src"); audio.load();
@@ -1144,8 +1151,8 @@ document.getElementById("btnPlay").onclick = () => { if (!audio.src){ toast("Est
 audio.addEventListener("play", () => document.getElementById("btnPlay").textContent = "❚❚");
 audio.addEventListener("pause", () => document.getElementById("btnPlay").textContent = "▶");
 audio.addEventListener("timeupdate", () => {
-  const seek = document.getElementById("seek");
-  if (audio.duration){ seek.value = (audio.currentTime / audio.duration) * 100; }
+  updateSeekBar();
+  updatePositionState();
   document.getElementById("tCur").textContent = fmt(audio.currentTime);
   document.getElementById("tDur").textContent = fmt(audio.duration);
   if (currentBook && isSingleFile(currentBook)){
@@ -1175,7 +1182,53 @@ audio.addEventListener("ended", () => {
     else { setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" }); renderPlayerHead(); }
   }
 });
-document.getElementById("seek").addEventListener("input", e => { if (audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
+/* Barra de progresso do player (build 20261218.18): mostra o trecho já
+   reproduzido (dourado) e o trecho já carregado/buffer (claro) do capítulo,
+   e busca pela barra com toque/arrastar (pointer events). */
+function bufferedEnd(){
+  try{
+    const b = audio.buffered; if (!b || !b.length) return 0;
+    const t = audio.currentTime || 0;
+    for (let i = 0; i < b.length; i++){ if (t >= b.start(i) && t <= b.end(i)) return b.end(i); }
+    return b.end(b.length - 1);
+  }catch(e){ return 0; }
+}
+function updateSeekBar(){
+  const bar = document.getElementById("seek"); if (!bar) return;
+  const dur = audio.duration;
+  const played = document.getElementById("seekPlayed"), buf = document.getElementById("seekBuf"), dot = document.getElementById("seekDot");
+  if (!dur || !isFinite(dur)){
+    if (played) played.style.width = "0%"; if (buf) buf.style.width = "0%"; if (dot) dot.style.left = "0%";
+    try{ bar.setAttribute("aria-valuenow", "0"); }catch(e){}
+    return;
+  }
+  const pPct = Math.max(0, Math.min(100, (audio.currentTime / dur) * 100));
+  const bPct = Math.max(pPct, Math.min(100, (bufferedEnd() / dur) * 100));
+  if (played) played.style.width = pPct + "%";
+  if (buf) buf.style.width = bPct + "%";
+  if (dot) dot.style.left = pPct + "%";
+  try{ bar.setAttribute("aria-valuenow", String(Math.round(pPct))); }catch(e){}
+}
+(function(){
+  const bar = document.getElementById("seek"); if (!bar) return;
+  let dragging = false;
+  const seekToEvent = e => {
+    if (!audio.duration || !isFinite(audio.duration)) return;
+    const r = bar.getBoundingClientRect(); if (!r.width) return;
+    const frac = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+    try { audio.currentTime = frac * audio.duration; } catch(err) {}
+    updateSeekBar(); updatePositionState();
+  };
+  bar.addEventListener("pointerdown", e => { dragging = true; try{ bar.setPointerCapture(e.pointerId); }catch(err){} seekToEvent(e); });
+  bar.addEventListener("pointermove", e => { if (dragging) seekToEvent(e); });
+  bar.addEventListener("pointerup", () => { dragging = false; });
+  bar.addEventListener("pointercancel", () => { dragging = false; });
+  bar.addEventListener("keydown", e => {
+    if (e.key === "ArrowRight"){ audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 15); e.preventDefault(); }
+    if (e.key === "ArrowLeft"){ audio.currentTime = Math.max(0, audio.currentTime - 15); e.preventDefault(); }
+  });
+  ["progress", "canplay", "loadedmetadata", "durationchange"].forEach(ev => audio.addEventListener(ev, updateSeekBar));
+})();
 document.getElementById("btnBack15").onclick = () => { audio.currentTime = Math.max(0, audio.currentTime - 15); };
 document.getElementById("btnFwd15").onclick = () => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 15); };
 document.getElementById("btnPrevChap").onclick = () => { if (currentChapter > 0) loadChapter(currentChapter - 1, 0); };
@@ -1217,6 +1270,24 @@ function updateMediaSession(){
     });
   }catch(e){}
 }
+/* POSITION STATE (build 20261218.18 — A CORREÇÃO do cartão de mídia):
+   a build .15 registrou os handlers seekbackward/seekforward, mas NUNCA
+   chamou navigator.mediaSession.setPositionState. Sem um position state
+   válido, o Chrome/Android ignora os botões de seek no cartão da tela de
+   bloqueio, mostra previoustrack/nexttrack no lugar e não desenha a barra
+   de progresso — foi o que o print do Thyago mostrou. Esta função mantém o
+   position state válido durante TODA a reprodução: loadedmetadata, play,
+   pause, seeked, ratechange, durationchange, troca de capítulo, retomada
+   e timeupdate periódico (o handler de timeupdate já chama daqui). */
+function updatePositionState(){
+  if (!("mediaSession" in navigator) || !navigator.mediaSession) return;
+  if (typeof navigator.mediaSession.setPositionState !== "function") return;
+  const dur = audio.duration;
+  if (!dur || !isFinite(dur) || dur <= 0) return;
+  const pos = Math.max(0, Math.min(dur, audio.currentTime || 0));
+  const rate = (typeof audio.playbackRate === "number" && isFinite(audio.playbackRate) && audio.playbackRate > 0) ? audio.playbackRate : 1;
+  try{ navigator.mediaSession.setPositionState({ duration: dur, playbackRate: rate, position: pos }); }catch(e){}
+}
 if ("mediaSession" in navigator){
   const msSet = (action, fn) => { try{ navigator.mediaSession.setActionHandler(action, fn); }catch(e){} };
   msSet("play", () => { if (audio.src) audio.play(); });
@@ -1235,11 +1306,14 @@ if ("mediaSession" in navigator){
   // Play/pause acima são os controles tradicionais; voltar/avançar são de
   // 15 segundos FIXOS (build 20261218.15), iguais aos botões -15/+15 do
   // player — o seekOffset que o sistema sugerir não muda o passo.
-  msSet("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
-  msSet("seekforward", () => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 15); });
-  msSet("seekto", d => { if (d && typeof d.seekTime === "number"){ try{ audio.currentTime = d.seekTime; }catch(e){} } });
-  audio.addEventListener("play", () => { try{ navigator.mediaSession.playbackState = "playing"; }catch(e){} updateMediaSession(); });
-  audio.addEventListener("pause", () => { try{ navigator.mediaSession.playbackState = "paused"; }catch(e){} });
+  msSet("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); updatePositionState(); });
+  msSet("seekforward", () => { if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 15); updatePositionState(); });
+  msSet("seekto", d => { if (d && typeof d.seekTime === "number"){ try{ audio.currentTime = d.seekTime; }catch(e){} updatePositionState(); } });
+  audio.addEventListener("play", () => { try{ navigator.mediaSession.playbackState = "playing"; }catch(e){} updateMediaSession(); updatePositionState(); });
+  audio.addEventListener("pause", () => { try{ navigator.mediaSession.playbackState = "paused"; }catch(e){} updatePositionState(); });
+  // Position state válido ao longo de toda a reprodução (build .18):
+  ["loadedmetadata", "seeked", "ratechange", "durationchange"].forEach(ev =>
+    audio.addEventListener(ev, () => { updatePositionState(); }));
 }
 /* ---------- READER ---------- */
 function openReader(id){
