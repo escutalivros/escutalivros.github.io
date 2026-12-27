@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.16">
+<meta name="build" content="20261218.17">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -173,6 +173,14 @@ select.coverPick{width:100%}
 .cloudStats{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0}
 .cloudStats div b{display:block;font-size:20px;color:var(--gold2)}
 .cloudStats div span{font-size:12px;color:var(--muted)}
+/* ===== Enviar meu livro / biblioteca pessoal (build 20261218.17) ===== */
+.sealReview{display:inline-block;background:rgba(201,162,75,.13);border:1px solid var(--gold);color:var(--gold2);border-radius:20px;padding:4px 11px;font-size:12px;font-weight:700}
+.switchRow{display:flex;gap:10px;align-items:flex-start;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;cursor:pointer}
+.switchRow input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--gold)}
+.switchRow b{font-size:15px}
+.field input[type=file]{padding:10px 12px;font-size:14px}
+#uploadCta h3{font-size:18px}
+#uploadCta .btn{margin-top:12px}
 /* ===== ZEUS · Grécia clássica (build 20261218.11) =====
    Mármore e relevo de estátua só com CSS (zero imagem nova de textura);
    a única arte é zeus-bust.webp, reutilizada em login/cabeçalho/hero. */
@@ -231,7 +239,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.16</footer>
+  <footer class="build">ZEUS · build 20261218.17</footer>
 </section>
 
 <!-- APP -->
@@ -246,10 +254,16 @@ select.coverPick{width:100%}
     <!-- HOME -->
     <section id="tab-home">
       <div class="themeChips" id="themeChips"></div>
+      <div class="card" id="uploadCta">
+        <h3>Enviar meu livro</h3>
+        <p class="small" style="margin-top:4px">Tem um audiobook em MP3 ou um ebook em TXT no aparelho? Envie para a sua biblioteca pessoal e ouça ou leia aqui mesmo. Se quiser, marque para disponibilizar no ZEUS para todos.</p>
+        <button class="btn gold" id="btnGoUpload">Enviar meu livro</button>
+      </div>
       <div id="continueSlot"></div>
       <div id="heroSlot"></div>
       <div id="recsSlot"></div>
       <div id="rowsSlot"></div>
+      <div id="myShelfSlot"></div>
     </section>
 
     <!-- SEARCH -->
@@ -301,6 +315,22 @@ select.coverPick{width:100%}
       <button class="btn" id="btnSaveEbook">Salvar e-book</button>
     </section>
 
+    <!-- UPLOAD (build 20261218.17) -->
+    <section id="tab-upload" class="hidden">
+      <button class="backBtn" data-back>‹ Voltar</button>
+      <h2 class="rowTitle" style="margin-top:10px">Enviar meu livro</h2>
+      <p class="small">Escolha o arquivo do seu aparelho: o áudio do livro em MP3 e/ou o ebook em TXT. O livro entra na sua biblioteca pessoal, guardado neste aparelho, e toca no mesmo player e no mesmo leitor do ZEUS.</p>
+      <div class="field"><label for="upTitle">Título</label><input id="upTitle" type="text" placeholder="Título do livro"></div>
+      <div class="field"><label for="upAuthor">Autor</label><input id="upAuthor" type="text" placeholder="Autor do livro"></div>
+      <div class="field"><label for="upAudio">Áudio do livro (MP3)</label><input id="upAudio" type="file" accept=".mp3,audio/mpeg,audio/mp3"></div>
+      <div class="field"><label for="upText">Ebook (TXT)</label><input id="upText" type="file" accept=".txt,text/plain"></div>
+      <p class="small" id="upFileInfo"></p>
+      <label class="switchRow"><input type="checkbox" id="upShare"><span><b>Disponibilizar este livro no ZEUS para todos</b><br><span class="small">O envio fica guardado neste aparelho e só entra no catálogo oficial depois da aprovação do administrador.</span></span></label>
+      <button class="btn gold" id="btnDoUpload">Salvar na minha biblioteca</button>
+      <h3 class="sectTitle">Minha biblioteca pessoal</h3>
+      <div id="myUploadsList"></div>
+    </section>
+
     <!-- PROFILE -->
     <section id="tab-profile" class="hidden">
       <h2 class="rowTitle" style="margin-top:10px">Perfil</h2>
@@ -322,7 +352,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.16</footer>
+      <footer class="build">ZEUS · build 20261218.17</footer>
     </section>
 
     <!-- DETAIL -->
@@ -398,7 +428,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.16";
+const BUILD = "20261218.17";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -468,7 +498,7 @@ function loadBooks(){
   });
   return Object.values(byId).filter(b => !REMOVED_IDS.includes(b.id));
 }
-function saveBooks(){ LS.set("books", books); }
+function saveBooks(){ LS.set("books", books.filter(b => !b.personal)); }
 function isAdmin(){ return session && (session.email || "").toLowerCase() === ADMIN_EMAIL; }
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
 function toast(msg, ms){
@@ -570,7 +600,7 @@ function coverHTML(b, cls){
   if (b.coverImg) return '<div class="cover coverImg' + (cls ? " " + cls : "") + '"><img src="' + esc(b.coverImg) + '" alt="Capa de ' + esc(b.title) + '"></div>';
   return '<div class="cover ' + esc(b.color || "wine") + (cls ? " " + cls : "") + '"><div><div class="cbar"></div><div class="ct" style="margin-top:10px">' + esc(b.title) + '</div></div><div class="ca">' + esc(b.author) + '</div></div>';
 }
-function visibleBooks(){ return books.filter(b => b.published || isAdmin()); }
+function visibleBooks(){ return books.filter(b => !b.personal && (b.published || isAdmin())); }
 
 /* ---------- ASSISTENTE ZEUS (build 20261218.8; renomeado em 20261218.11) ----------
    Assistente dentro do app, 100% local: sem chave de API e sem custo.
@@ -793,7 +823,7 @@ document.getElementById("btnLocalEnter").onclick = () => {
 document.getElementById("btnLogout").onclick = () => { audio.pause(); session = null; LS.del("session"); location.reload(); };
 
 /* ---------- NAV ---------- */
-const TABS = ["home", "search", "history", "admin", "profile", "detail", "player", "reader"];
+const TABS = ["home", "search", "history", "admin", "profile", "detail", "player", "reader", "upload"];
 function showTab(tab){
   TABS.forEach(t => { const el = document.getElementById("tab-" + t); if (el) el.classList.toggle("hidden", t !== tab); });
   document.querySelectorAll("#bottomNav button").forEach(b => b.classList.toggle("on", b.dataset.tab === tab));
@@ -801,6 +831,7 @@ function showTab(tab){
   if (tab === "history") renderHistory();
   if (tab === "profile") renderCloud();
   if (tab === "admin") renderAdmin();
+  if (tab === "upload") renderUploads();
   if (tab === "search") setTimeout(() => document.getElementById("searchInput").focus(), 60);
   window.scrollTo(0, 0);
 }
@@ -928,6 +959,11 @@ function continueCard(b){
   return '<div class="bookCard" data-resume="' + esc(b.id) + '">' + coverHTML(b) + '<div class="bt">' + esc(b.title) + '</div><div class="ba">' + esc(b.author) + '</div><div class="progBar"><i style="width:' + pct + '%"></i></div><div class="ba" style="margin-top:4px">' + pct + '% · continuar</div></div>';
 }
 function resumeBook(id){
+  const b0 = books.find(x => x.id === id); if (!b0) return;
+  if (b0.personal){ ensurePersonalMedia(b0).then(() => resumeBookGo(id)); return; }
+  resumeBookGo(id);
+}
+function resumeBookGo(id){
   // Abre o livro já na posição salva: player no capítulo/segundo guardado
   // (áudio) ou leitor na página guardada — conforme o último tipo de uso.
   const b = books.find(x => x.id === id); if (!b) return;
@@ -964,7 +1000,8 @@ function renderHome(){
   // 1) Continuar de onde parou — abre a home quando há histórico (Netflix):
   //    progresso real da conta, mais recente primeiro; tocar retoma na
   //    posição salva (resumeBook).
-  const cont = list.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100)
+  const contPool = currentTheme === "Todos" ? books.filter(b => b.published || isAdmin()) : list;
+  const cont = contPool.filter(b => prog[b.id] && bookProgressPct(b) > 0 && bookProgressPct(b) < 100)
     .sort((a, b) => new Date(prog[b.id].lastAt || 0) - new Date(prog[a.id].lastAt || 0));
   const contSlot = document.getElementById("continueSlot");
   contSlot.innerHTML = cont.length ?
@@ -994,6 +1031,7 @@ function renderHome(){
     rows = catRow(currentTheme, all);
   }
   document.getElementById("rowsSlot").innerHTML = rows;
+  renderMyShelf();
   bindCards(document.getElementById("tab-home"));
 }
 /* ---------- SEARCH ---------- */
@@ -1008,26 +1046,29 @@ document.getElementById("searchInput").addEventListener("input", e => {
 function openDetail(id){
   currentBook = books.find(b => b.id === id); if (!currentBook) return;
   const b = currentBook; const pct = bookProgressPct(b);
-  const hasAudio = b.chapters && b.chapters.length; const hasText = b.ebookPages && b.ebookPages.length; const hasEbook = hasText || b.ebookUrl;
+  const hasAudio = b.chapters && b.chapters.length; const hasText = (b.ebookPages && b.ebookPages.length) || b.hasTextFile; const hasEbook = hasText || b.ebookUrl;
   const isFav = getFavorites().includes(b.id);
   document.getElementById("detailSlot").innerHTML =
     '<div class="detailCover">' + coverHTML(b) + '</div>' +
     '<h2 style="text-align:center;font-size:24px">' + esc(b.title) + '</h2>' +
     '<p class="small" style="text-align:center;margin-top:4px">' + esc(b.author) + ' · ' + esc(b.category || "") + (b.published ? "" : " · Oculto") + '</p>' +
     (b.source ? '<p style="text-align:center"><span class="chip">' + esc(b.source) + '</span></p>' : "") +
+    (b.personal ? '<p style="text-align:center;margin-top:8px"><span class="chip">Enviado por mim · guardado neste aparelho</span>' + (b.share ? ' <span class="sealReview">Em revisão pelo administrador</span>' : '') + '</p>' : "") +
     (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
-    (hasAudio ? '<button class="btn gold" id="dPlay">Ouvir com voz de IA</button><p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>' : "") +
+    (hasAudio ? '<button class="btn gold" id="dPlay">' + (b.personal ? "Ouvir" : "Ouvir com voz de IA") + '</button>' + (b.personal ? '<p class="small" style="text-align:center;margin-top:6px">Áudio enviado por você, guardado neste aparelho</p>' : '<p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>') : "") +
     (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
     '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
+    (b.personal ? '<button class="btn ghost" id="dDeleteUpload" style="margin-top:10px">Excluir da minha biblioteca</button>' : "") +
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
     (!hasAudio && !hasEbook && !b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Conteúdo será adicionado pelo administrador. Os capítulos em áudio e o ebook deste livro ainda não foram publicados aqui.</p></div>' : "") +
-    (hasText ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler</p>' : "") +
+    ((b.ebookPages && b.ebookPages.length) ? '<p class="small" style="text-align:center;margin-top:10px">' + b.ebookPages.length + ' páginas para ler</p>' : "") +
     (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => { const done = isChapterDone(b.id, i); return '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span' + (done ? ' class="done"' : '') + '>' + (done ? '✓ ok · ' : '') + 'Ouvir ›</span></button>'; }).join("") : "");
-  const play = document.getElementById("dPlay"); if (play) play.onclick = () => openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0);
-  const read = document.getElementById("dRead"); if (read) read.onclick = () => openReader(b.id);
+  const play = document.getElementById("dPlay"); if (play) play.onclick = async () => { await ensurePersonalMedia(b); openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0); };
+  const read = document.getElementById("dRead"); if (read) read.onclick = async () => { await ensurePersonalMedia(b); openReader(b.id); };
+  const delUp = document.getElementById("dDeleteUpload"); if (delUp) delUp.onclick = () => deleteUpload(b.id);
   const fav = document.getElementById("dFav"); if (fav) fav.onclick = () => { const on = toggleFavorite(b.id); fav.textContent = on ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos"; toast(on ? "Adicionado aos seus favoritos." : "Removido dos favoritos."); };
-  document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = () => openPlayer(b.id, parseInt(el.dataset.chap, 10)));
+  document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = async () => { await ensurePersonalMedia(b); openPlayer(b.id, parseInt(el.dataset.chap, 10)); });
   showTab("detail");
 }
 /* ---------- PLAYER ---------- */
@@ -1249,13 +1290,13 @@ function renderHistory(){
 }
 /* ---------- ADMIN ---------- */
 function fillBookSelects(){
-  const opts = books.map(b => '<option value="' + esc(b.id) + '">' + esc(b.title) + '</option>').join("");
+  const opts = books.filter(b => !b.personal).map(b => '<option value="' + esc(b.id) + '">' + esc(b.title) + '</option>').join("");
   document.getElementById("cBook").innerHTML = opts; document.getElementById("eBookSel").innerHTML = opts;
 }
 function renderAdmin(){
   if (!isAdmin()){ showTab("home"); return; }
   fillBookSelects();
-  document.getElementById("adminBookList").innerHTML = books.map(b =>
+  document.getElementById("adminBookList").innerHTML = books.filter(b => !b.personal).map(b =>
     '<div class="card" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:140px"><b>' + esc(b.title) + '</b><div class="small">' + esc(b.author) + " · " + (b.chapters || []).length + " capítulos · " + ((b.ebookPages || []).length) + " páginas" + (b.published ? "" : " · Oculto") + '</div></div>' +
     '<button class="btn ghost sm" data-edit="' + esc(b.id) + '">Editar</button>' +
     '<button class="btn ghost sm" data-toggle="' + esc(b.id) + '">' + (b.published ? "Ocultar" : "Publicar") + '</button>' +
@@ -1353,9 +1394,193 @@ document.getElementById("importFile").addEventListener("change", e => {
   };
   r.readAsText(file);
 });
+/* ---------- ENVIAR MEU LIVRO / BIBLIOTECA PESSOAL (build 20261218.17) ----------
+   Estilo "envie o seu arquivo" (como o upload do app da ElevenLabs):
+   o usuário escolhe um MP3 (audiobook) e/ou um TXT (ebook) do aparelho,
+   preenche título e autor e o livro entra na estante PESSOAL dele
+   ("Enviados por mim"), separada do catálogo oficial (visibleBooks()
+   ignora personal: nada muda em home/busca/assistente/recomendações).
+   Os ARQUIVOS ficam guardados no IndexedDB deste aparelho (MP3 é grande
+   demais para o localStorage); no localStorage, por conta (chave
+   "uploads" da nuvem do usuário), ficam só os dados do envio: título,
+   autor, nomes/tamanhos dos arquivos e o interruptor de disponibilizar.
+   O livro pessoal entra no mesmo array books (com personal: true), então
+   detalhe, player (play/pause, ±15s, Media Session, check de capítulo —
+   arquivo único = 1 capítulo), leitor, progresso, checks e o contador
+   do ano funcionam pelas MESMAS regras do catálogo. O src do áudio e as
+   páginas do TXT são resolvidos sob demanda (ensurePersonalMedia) a
+   partir do IndexedDB, via URL de objeto em memória.
+   DISPONIBILIZAR: com o interruptor ligado, o envio ganha o selo
+   "Em revisão pelo administrador" — a regra do ZEUS continua sendo que
+   só o ADM publica no catálogo oficial; nesta versão o arquivo NÃO sai
+   do aparelho, e a tela diz isso com todas as letras. */
+const UPLOAD_COLORS = ["wine", "navy", "forest", "slate", "rust"];
+function getUploadsMeta(){ return uget("uploads", []); }
+function saveUploadsMeta(list){ uset("uploads", list); }
+function uploadKey(id, kind){ const em = session && session.email ? String(session.email).toLowerCase() : "anon"; return em + "|" + id + ":" + kind; }
+function idbReq(rq){ return new Promise((res, rej) => { rq.onsuccess = () => res(rq.result); rq.onerror = () => rej(rq.error || new Error("IndexedDB")); }); }
+const UDB = {
+  _p: null,
+  open(){
+    if (this._p) return this._p;
+    this._p = new Promise((res, rej) => {
+      if (typeof indexedDB === "undefined"){ rej(new Error("IndexedDB indisponível neste navegador.")); return; }
+      let rq;
+      try{ rq = indexedDB.open("zeus-uploads", 1); }catch(e){ rej(e); return; }
+      rq.onupgradeneeded = () => { const db = rq.result; if (!db.objectStoreNames.contains("files")) db.createObjectStore("files"); };
+      rq.onsuccess = () => res(rq.result);
+      rq.onerror = () => rej(rq.error || new Error("IndexedDB"));
+    });
+    return this._p;
+  },
+  async put(k, v){ const db = await this.open(); return idbReq(db.transaction("files", "readwrite").objectStore("files").put(v, k)); },
+  async get(k){ const db = await this.open(); return idbReq(db.transaction("files", "readonly").objectStore("files").get(k)); },
+  async del(k){ const db = await this.open(); return idbReq(db.transaction("files", "readwrite").objectStore("files").delete(k)); }
+};
+const uploadObjectURLs = {};
+function uploadBookObject(m){
+  let h = 0; const s = String(m.id || "");
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+  return {
+    id: m.id, title: m.title, author: m.author, category: "Meus envios",
+    color: UPLOAD_COLORS[h % UPLOAD_COLORS.length], coverImg: "", published: true,
+    personal: true, share: !!m.share, createdAt: m.createdAt || "",
+    hasAudioFile: !!m.audio, hasTextFile: !!m.text,
+    audioSize: m.audio ? (m.audio.size || 0) : 0, textSize: m.text ? (m.text.size || 0) : 0,
+    description: "Livro enviado por você para a sua biblioteca pessoal. O arquivo fica guardado neste aparelho." + (m.share ? " Você pediu para disponibilizar no ZEUS para todos: ele só entra no catálogo oficial depois da aprovação do administrador." : ""),
+    source: "", sourceUrl: "", audioDuration: 0,
+    chapters: m.audio ? [{ title: "Áudio completo", audio: "", dur: 0 }] : [],
+    ebookPages: [], ebookUrl: "", pageImages: {}, illustrations: []
+  };
+}
+function mergeUploads(){
+  if (!session) return;
+  getUploadsMeta().forEach(m => { if (!books.some(b => b.id === m.id)) books.push(uploadBookObject(m)); });
+}
+function myUploads(){ return books.filter(b => b.personal); }
+async function decodeTextBlob(blob){
+  const buf = await blob.arrayBuffer();
+  try{ return new TextDecoder("utf-8", { fatal: true }).decode(buf); }
+  catch(e){ return new TextDecoder("windows-1252").decode(buf); }
+}
+function paginateText(text){
+  const paras = String(text || "").replace(/\r\n?/g, "\n").split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+  const pages = []; let cur = "";
+  const flush = () => { if (cur){ pages.push(cur); cur = ""; } };
+  paras.forEach(p => {
+    if (p.length > 1800){ flush(); for (let i = 0; i < p.length; i += 1800) pages.push(p.slice(i, i + 1800)); return; }
+    if (cur && cur.length + p.length + 2 > 1800) flush();
+    cur = cur ? cur + "\n\n" + p : p;
+  });
+  flush();
+  if (!pages.length && String(text || "").trim()) pages.push(String(text).trim());
+  return pages;
+}
+async function ensurePersonalMedia(b){
+  if (!b || !b.personal) return;
+  if (b.hasAudioFile && b.chapters.length && !b.chapters[0].audio){
+    const blob = await UDB.get(uploadKey(b.id, "audio"));
+    if (blob){
+      if (!uploadObjectURLs[b.id]) uploadObjectURLs[b.id] = URL.createObjectURL(blob);
+      b.chapters[0].audio = uploadObjectURLs[b.id];
+    }
+  }
+  if (b.hasTextFile && !(b.ebookPages && b.ebookPages.length)){
+    const blob = await UDB.get(uploadKey(b.id, "text"));
+    if (blob) b.ebookPages = paginateText(await decodeTextBlob(blob));
+  }
+}
+function fmtMB(bytes){ return bytes ? (bytes / 1048576).toFixed(1).replace(".", ",") + " MB" : ""; }
+function renderMyShelf(){
+  const slot = document.getElementById("myShelfSlot"); if (!slot) return;
+  const mine = myUploads();
+  if (!mine.length){ slot.innerHTML = ""; return; }
+  slot.innerHTML = '<h3 class="rowTitle">Enviados por mim</h3><div class="scroller">' + mine.map(bookCard).join("") + '</div>';
+  bindCards(slot);
+}
+function renderUploads(){
+  const slot = document.getElementById("myUploadsList"); if (!slot) return;
+  const mine = myUploads();
+  if (!mine.length){ slot.innerHTML = '<p class="empty">Nenhum livro enviado ainda. Envie o primeiro com o formulário acima: ele fica guardado neste aparelho, só para você.</p>'; return; }
+  slot.innerHTML = mine.map(b =>
+    '<div class="card" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1;min-width:150px"><b>' + esc(b.title) + '</b><div class="small">' + esc(b.author) +
+    (b.hasAudioFile ? " · MP3 " + fmtMB(b.audioSize) : "") + (b.hasTextFile ? " · TXT " + fmtMB(b.textSize) : "") + '</div>' +
+    (b.share ? '<div style="margin-top:6px"><span class="sealReview">Em revisão pelo administrador</span></div>' : "") + '</div>' +
+    '<button class="btn gold sm" data-upopen="' + esc(b.id) + '">Abrir</button>' +
+    '<label class="small" style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-upshare="' + esc(b.id) + '"' + (b.share ? " checked" : "") + ' style="width:18px;height:18px"> Disponibilizar no ZEUS</label>' +
+    '<button class="btn ghost sm" data-updel="' + esc(b.id) + '">Excluir</button></div>').join("");
+  slot.querySelectorAll("[data-upopen]").forEach(el => el.onclick = () => openDetail(el.dataset.upopen));
+  slot.querySelectorAll("[data-upshare]").forEach(el => el.onchange = () => toggleUploadShare(el.dataset.upshare, el.checked));
+  slot.querySelectorAll("[data-updel]").forEach(el => el.onclick = () => deleteUpload(el.dataset.updel));
+}
+function toggleUploadShare(id, on){
+  const meta = getUploadsMeta(); const m = meta.find(x => x.id === id); if (!m) return;
+  m.share = !!on; saveUploadsMeta(meta);
+  const b = books.find(x => x.id === id);
+  if (b){ b.share = !!on; b.description = uploadBookObject(m).description; }
+  toast(on ? "Marcado para disponibilizar: em revisão pelo administrador." : "Agora este livro fica só na sua biblioteca pessoal.");
+  renderUploads();
+}
+async function deleteUpload(id){
+  const b = books.find(x => x.id === id); if (!b || !b.personal) return;
+  if (!confirm("Excluir \"" + b.title + "\" da sua biblioteca pessoal? O arquivo sai deste aparelho.")) return;
+  if (currentBook && currentBook.id === id){ audio.pause(); loadedAudioKey = null; currentBook = null; }
+  if (uploadObjectURLs[id]){ try{ URL.revokeObjectURL(uploadObjectURLs[id]); }catch(e){} delete uploadObjectURLs[id]; }
+  try{ await UDB.del(uploadKey(id, "audio")); }catch(e){}
+  try{ await UDB.del(uploadKey(id, "text")); }catch(e){}
+  saveUploadsMeta(getUploadsMeta().filter(x => x.id !== id));
+  books = books.filter(x => x.id !== id);
+  toast("Livro excluído da sua biblioteca pessoal.");
+  renderUploads(); renderHome(); showTab("upload");
+}
+function isMp3File(f){ return !!f && (/\.mp3$/i.test(f.name || "") || ["audio/mpeg", "audio/mp3", "audio/x-mp3", "audio/mpeg3"].indexOf((f.type || "").toLowerCase()) >= 0); }
+function isTxtFile(f){ return !!f && (/\.txt$/i.test(f.name || "") || (f.type || "").toLowerCase() === "text/plain"); }
+document.getElementById("btnGoUpload").onclick = () => showTab("upload");
+function upFileInfo(){
+  const a = document.getElementById("upAudio").files[0]; const t = document.getElementById("upText").files[0];
+  const bits = [];
+  if (a) bits.push("Áudio: " + a.name + " (" + fmtMB(a.size) + ")");
+  if (t) bits.push("Ebook: " + t.name + " (" + fmtMB(t.size) + ")");
+  document.getElementById("upFileInfo").textContent = bits.join(" · ");
+}
+document.getElementById("upAudio").addEventListener("change", upFileInfo);
+document.getElementById("upText").addEventListener("change", upFileInfo);
+document.getElementById("btnDoUpload").onclick = async () => {
+  const aFile = document.getElementById("upAudio").files[0] || null;
+  const tFile = document.getElementById("upText").files[0] || null;
+  const titleEl = document.getElementById("upTitle"); const authorEl = document.getElementById("upAuthor");
+  let title = titleEl.value.trim();
+  if (!title && (aFile || tFile)) title = (aFile || tFile).name.replace(/\.(mp3|txt)$/i, "").replace(/[_-]+/g, " ").trim();
+  const author = authorEl.value.trim() || (session ? session.name : "") || "Autor não informado";
+  if (!aFile && !tFile){ toast("Escolha o arquivo MP3 do áudio e/ou o TXT do ebook."); return; }
+  if (aFile && !isMp3File(aFile)){ toast("O áudio precisa ser um arquivo MP3."); return; }
+  if (tFile && !isTxtFile(tFile)){ toast("O ebook precisa ser um arquivo TXT."); return; }
+  if (!title){ toast("Dê um título ao livro."); return; }
+  const id = "envio" + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36);
+  const meta = { id: id, title: title, author: author, share: !!document.getElementById("upShare").checked, createdAt: new Date().toISOString(),
+    audio: aFile ? { name: aFile.name, size: aFile.size, type: aFile.type || "" } : null,
+    text: tFile ? { name: tFile.name, size: tFile.size, type: tFile.type || "" } : null };
+  try{
+    if (aFile) await UDB.put(uploadKey(id, "audio"), aFile);
+    if (tFile) await UDB.put(uploadKey(id, "text"), tFile);
+  }catch(e){
+    try{ await UDB.del(uploadKey(id, "audio")); }catch(_){}
+    try{ await UDB.del(uploadKey(id, "text")); }catch(_){}
+    toast("Não coube no aparelho: o armazenamento deste navegador está cheio ou indisponível.");
+    return;
+  }
+  const all = getUploadsMeta(); all.unshift(meta); saveUploadsMeta(all);
+  books.unshift(uploadBookObject(meta));
+  titleEl.value = ""; authorEl.value = "";
+  document.getElementById("upAudio").value = ""; document.getElementById("upText").value = "";
+  document.getElementById("upShare").checked = false; upFileInfo();
+  toast(meta.share ? "Livro salvo na sua biblioteca e marcado para revisão do administrador." : "Livro salvo na sua biblioteca pessoal.");
+  renderUploads(); renderHome();
+};
 /* ---------- ENTER ---------- */
 function enterApp(){
   migrateUserData();
+  mergeUploads();
   document.getElementById("view-login").classList.add("hidden");
   document.getElementById("view-app").classList.remove("hidden");
   document.getElementById("admBadge").classList.toggle("hidden", !isAdmin());
