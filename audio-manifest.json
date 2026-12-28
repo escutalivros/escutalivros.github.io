@@ -6805,6 +6805,280 @@
    "bytes": 31582224,
    "iaItem": "zeus-an-iron-will",
    "iaBase": "https://archive.org/download/zeus-an-iron-will/"
+  },
+  "dynamic-thought": {
+   "chapters": [
+    {
+     "title": "Prefácio",
+     "file": "audio/dynamic-thought-foreword.mp3",
+     "duration": 494.4,
+     "bytes": 2966544,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-foreword.mp3"
+    },
+    {
+     "title": "Capítulo I — No Princípio — parte 1",
+     "file": "audio/dynamic-thought-chapter-i-in-the-beginning-parte-1.mp3",
+     "duration": 629.5,
+     "bytes": 3776976,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-i-in-the-beginning-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo I — No Princípio — parte 2",
+     "file": "audio/dynamic-thought-chapter-i-in-the-beginning-parte-2.mp3",
+     "duration": 235.2,
+     "bytes": 1411200,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-i-in-the-beginning-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo II — As Coisas Como São — parte 1",
+     "file": "audio/dynamic-thought-chapter-ii-things-as-they-are-parte-1.mp3",
+     "duration": 682.6,
+     "bytes": 4095792,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-ii-things-as-they-are-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo II — As Coisas Como São — parte 2",
+     "file": "audio/dynamic-thought-chapter-ii-things-as-they-are-parte-2.mp3",
+     "duration": 207.6,
+     "bytes": 1245312,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-ii-things-as-they-are-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo III — A Universalidade da Vida e da Mente — parte 1",
+     "file": "audio/dynamic-thought-chapter-iii-the-universality-of-life-and-mind-parte-1.mp3",
+     "duration": 700.6,
+     "bytes": 4203504,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-iii-the-universality-of-life-and-mind-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo III — A Universalidade da Vida e da Mente — parte 2",
+     "file": "audio/dynamic-thought-chapter-iii-the-universality-of-life-and-mind-parte-2.mp3",
+     "duration": 336.8,
+     "bytes": 2021040,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-iii-the-universality-of-life-and-mind-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo IV — Vida e Mente entre os Átomos — parte 1",
+     "file": "audio/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-1.mp3",
+     "duration": 643.2,
+     "bytes": 3859056,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo IV — Vida e Mente entre os Átomos — parte 2",
+     "file": "audio/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-2.mp3",
+     "duration": 659.9,
+     "bytes": 3959280,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo IV — Vida e Mente entre os Átomos — parte 3",
+     "file": "audio/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-3.mp3",
+     "duration": 551.8,
+     "bytes": 3310560,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-iv-life-and-mind-among-the-atoms-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo V — A História da Substância — parte 1",
+     "file": "audio/dynamic-thought-chapter-v-the-story-of-substance-parte-1.mp3",
+     "duration": 702.7,
+     "bytes": 4216176,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-v-the-story-of-substance-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo V — A História da Substância — parte 2",
+     "file": "audio/dynamic-thought-chapter-v-the-story-of-substance-parte-2.mp3",
+     "duration": 630.3,
+     "bytes": 3782016,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-v-the-story-of-substance-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo V — A História da Substância — parte 3",
+     "file": "audio/dynamic-thought-chapter-v-the-story-of-substance-parte-3.mp3",
+     "duration": 129.9,
+     "bytes": 779616,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-v-the-story-of-substance-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo VI — A Substância e o Além — parte 1",
+     "file": "audio/dynamic-thought-chapter-vi-substance-and-beyond-parte-1.mp3",
+     "duration": 681.1,
+     "bytes": 4086720,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-vi-substance-and-beyond-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo VI — A Substância e o Além — parte 2",
+     "file": "audio/dynamic-thought-chapter-vi-substance-and-beyond-parte-2.mp3",
+     "duration": 669.8,
+     "bytes": 4018752,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-vi-substance-and-beyond-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo VI — A Substância e o Além — parte 3",
+     "file": "audio/dynamic-thought-chapter-vi-substance-and-beyond-parte-3.mp3",
+     "duration": 541.1,
+     "bytes": 3246624,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-vi-substance-and-beyond-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo VII — O Paradoxo da Ciência — parte 1",
+     "file": "audio/dynamic-thought-chapter-vii-the-paradox-of-science-parte-1.mp3",
+     "duration": 688.3,
+     "bytes": 4129632,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-vii-the-paradox-of-science-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo VII — O Paradoxo da Ciência — parte 2",
+     "file": "audio/dynamic-thought-chapter-vii-the-paradox-of-science-parte-2.mp3",
+     "duration": 553.7,
+     "bytes": 3322224,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-vii-the-paradox-of-science-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo VIII — As Forças da Natureza — parte 1",
+     "file": "audio/dynamic-thought-chapter-viii-the-forces-of-nature-parte-1.mp3",
+     "duration": 668.8,
+     "bytes": 4012560,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-viii-the-forces-of-nature-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo VIII — As Forças da Natureza — parte 2",
+     "file": "audio/dynamic-thought-chapter-viii-the-forces-of-nature-parte-2.mp3",
+     "duration": 439,
+     "bytes": 2634048,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-viii-the-forces-of-nature-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo IX — Energia Radiante — parte 1",
+     "file": "audio/dynamic-thought-chapter-ix-radiant-energy-parte-1.mp3",
+     "duration": 649.7,
+     "bytes": 3898368,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-ix-radiant-energy-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo IX — Energia Radiante — parte 2",
+     "file": "audio/dynamic-thought-chapter-ix-radiant-energy-parte-2.mp3",
+     "duration": 674.3,
+     "bytes": 4045680,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-ix-radiant-energy-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo X — A Lei da Atração — parte 1",
+     "file": "audio/dynamic-thought-chapter-x-the-law-of-attraction-parte-1.mp3",
+     "duration": 648.4,
+     "bytes": 3890448,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-x-the-law-of-attraction-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo X — A Lei da Atração — parte 2",
+     "file": "audio/dynamic-thought-chapter-x-the-law-of-attraction-parte-2.mp3",
+     "duration": 708.7,
+     "bytes": 4252176,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-x-the-law-of-attraction-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo X — A Lei da Atração — parte 3",
+     "file": "audio/dynamic-thought-chapter-x-the-law-of-attraction-parte-3.mp3",
+     "duration": 450.5,
+     "bytes": 2702880,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-x-the-law-of-attraction-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo XI — A Teoria do Pensamento Dinâmico — parte 1",
+     "file": "audio/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-1.mp3",
+     "duration": 639.4,
+     "bytes": 3836304,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo XI — A Teoria do Pensamento Dinâmico — parte 2",
+     "file": "audio/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-2.mp3",
+     "duration": 678.7,
+     "bytes": 4072176,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo XI — A Teoria do Pensamento Dinâmico — parte 3",
+     "file": "audio/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-3.mp3",
+     "duration": 254.2,
+     "bytes": 1525248,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xi-the-theory-of-dynamic-thought-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo XII — A Lei da Energia Vibrante — parte 1",
+     "file": "audio/dynamic-thought-chapter-xii-the-law-of-vibrant-energy-parte-1.mp3",
+     "duration": 603.3,
+     "bytes": 3619584,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xii-the-law-of-vibrant-energy-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo XII — A Lei da Energia Vibrante — parte 2",
+     "file": "audio/dynamic-thought-chapter-xii-the-law-of-vibrant-energy-parte-2.mp3",
+     "duration": 347,
+     "bytes": 2081952,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xii-the-law-of-vibrant-energy-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo XIII — O Enigma da Esfinge — parte 1",
+     "file": "audio/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-1.mp3",
+     "duration": 678.5,
+     "bytes": 4070736,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo XIII — O Enigma da Esfinge — parte 2",
+     "file": "audio/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-2.mp3",
+     "duration": 685.6,
+     "bytes": 4113504,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo XIII — O Enigma da Esfinge — parte 3",
+     "file": "audio/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-3.mp3",
+     "duration": 339.5,
+     "bytes": 2036880,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xiii-the-riddle-of-the-sphinx-parte-3.mp3"
+    },
+    {
+     "title": "Capítulo XIV — O Mistério da Mente",
+     "file": "audio/dynamic-thought-chapter-xiv-the-mystery-of-mind.mp3",
+     "duration": 497.8,
+     "bytes": 2986848,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xiv-the-mystery-of-mind.mp3"
+    },
+    {
+     "title": "Capítulo XV — As Forças Mais Sutis da Mente — parte 1",
+     "file": "audio/dynamic-thought-chapter-xv-the-finer-forces-of-the-mind-parte-1.mp3",
+     "duration": 681.2,
+     "bytes": 4087152,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xv-the-finer-forces-of-the-mind-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo XV — As Forças Mais Sutis da Mente — parte 2",
+     "file": "audio/dynamic-thought-chapter-xv-the-finer-forces-of-the-mind-parte-2.mp3",
+     "duration": 535.1,
+     "bytes": 3210336,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xv-the-finer-forces-of-the-mind-parte-2.mp3"
+    },
+    {
+     "title": "Capítulo XVI — O Pensamento em Ação — parte 1",
+     "file": "audio/dynamic-thought-chapter-xvi-thought-in-action-parte-1.mp3",
+     "duration": 642.5,
+     "bytes": 3855024,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xvi-thought-in-action-parte-1.mp3"
+    },
+    {
+     "title": "Capítulo XVI — O Pensamento em Ação — parte 2",
+     "file": "audio/dynamic-thought-chapter-xvi-thought-in-action-parte-2.mp3",
+     "duration": 641.8,
+     "bytes": 3850704,
+     "iaUrl": "https://archive.org/download/zeus-dynamic-thought/dynamic-thought-chapter-xvi-thought-in-action-parte-2.mp3"
+    }
+   ],
+   "duration": 21202.499999999996,
+   "bytes": 127213632,
+   "iaItem": "zeus-dynamic-thought",
+   "iaBase": "https://archive.org/download/zeus-dynamic-thought/"
   }
  }
 }
