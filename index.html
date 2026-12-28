@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.26">
+<meta name="build" content="20261218.27">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -104,7 +104,7 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
 .pChap{color:var(--muted);font-size:14px}
 input[type=range]{width:100%;accent-color:var(--gold);margin:16px 0 4px}
-/* ===== Barra de progresso do player (build 20261218.26): progresso + buffer ===== */
+/* ===== Barra de progresso do player (build 20261218.27): progresso + buffer ===== */
 .seekBar{position:relative;width:100%;height:22px;margin:16px 0 4px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
 .seekBar::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.14)}
 .seekBuf{position:absolute;left:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.38);width:0%}
@@ -149,6 +149,11 @@ select.coverPick{width:100%}
 .coverImg img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px}
 .readerFig{margin:0 0 16px}
 .readerFig img{width:100%;height:auto;display:block;border-radius:10px;background:#efe3c2}
+.comicWrap{margin:0 0 14px}
+.comicImg{width:100%;height:auto;display:block;border-radius:10px;background:#f5edd8;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.comicImg.remaster{filter:contrast(1.09) saturate(1.14) brightness(1.04) sepia(.12)}
+.comicTools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.comicText{line-height:1.7;color:#e8e0d2;white-space:pre-wrap}
 .readerFig figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.4}
 .heroCover{margin:0;flex:none;position:relative;z-index:1}
 .heroCover img{width:118px;height:auto;display:block;border-radius:10px;border:1px solid rgba(255,255,255,.15);box-shadow:0 8px 20px rgba(0,0,0,.45)}
@@ -245,7 +250,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.26</footer>
+  <footer class="build">ZEUS · build 20261218.27</footer>
 </section>
 
 <!-- APP -->
@@ -358,7 +363,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.26</footer>
+      <footer class="build">ZEUS · build 20261218.27</footer>
     </section>
 
     <!-- DETAIL -->
@@ -434,7 +439,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.26";
+const BUILD = "20261218.27";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -474,7 +479,9 @@ function extraBooks(){
     chapters: (Array.isArray(c.chapters) ? c.chapters : []).map(ch => ({ title: ch.title || "Capítulo", audio: ch.audio || "", dur: ch.dur || 0, iaUrl: ch.iaUrl || "" })),
     ebookPages: Array.isArray(c.pages) ? c.pages : [], ebookUrl: "",
     pageImages: (c.pageImages && typeof c.pageImages === "object") ? c.pageImages : {},
-    illustrations: Array.isArray(c.illustrations) ? c.illustrations : []
+    illustrations: Array.isArray(c.illustrations) ? c.illustrations : [],
+    comicPages: Array.isArray(c.comicPages) ? c.comicPages : [],
+    pageTexts: Array.isArray(c.pageTexts) ? c.pageTexts : []
   }));
 }
 let session = LS.get("session", null);
@@ -1052,7 +1059,7 @@ document.getElementById("searchInput").addEventListener("input", e => {
 function openDetail(id){
   currentBook = books.find(b => b.id === id); if (!currentBook) return;
   const b = currentBook; const pct = bookProgressPct(b);
-  const hasAudio = b.chapters && b.chapters.length; const hasText = (b.ebookPages && b.ebookPages.length) || b.hasTextFile; const hasEbook = hasText || b.ebookUrl;
+  const hasAudio = b.chapters && b.chapters.length; const hasText = (b.ebookPages && b.ebookPages.length) || b.hasTextFile; const hasComic = b.comicPages && b.comicPages.length; const hasEbook = hasText || b.ebookUrl || hasComic;
   const isFav = getFavorites().includes(b.id);
   document.getElementById("detailSlot").innerHTML =
     '<div class="detailCover">' + coverHTML(b) + '</div>' +
@@ -1063,7 +1070,7 @@ function openDetail(id){
     (pct ? '<div class="progBar" style="max-width:280px;margin:12px auto 0"><i style="width:' + pct + '%"></i></div><p class="small" style="text-align:center;margin-top:6px">' + pct + '% concluído</p>' : "") +
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
     (hasAudio ? '<button class="btn gold" id="dPlay">' + (b.personal ? "Ouvir" : "Ouvir com voz de IA") + '</button>' + (b.personal ? '<p class="small" style="text-align:center;margin-top:6px">Áudio enviado por você, guardado neste aparelho</p>' : '<p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>') : "") +
-    (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">Ler ebook</button>' : "") +
+    (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">' + (hasComic ? "Ler quadrinhos" : "Ler ebook") + '</button>' : "") +
     '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
     (b.personal ? '<button class="btn ghost" id="dDeleteUpload" style="margin-top:10px">Excluir da minha biblioteca</button>' : "") +
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
@@ -1125,7 +1132,7 @@ function renderPlayerHead(){
   document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
   updateMediaSession();
 }
-/* Áudio no Internet Archive (build 20261218.26 — DESENHO-IA §2.3):
+/* Áudio no Internet Archive (build 20261218.27 — DESENHO-IA §2.3):
    capítulos com iaUrl tocam do IA; IA_AUDIO_OFF = true é a trava de
    rollback que volta tudo ao caminho local audio/… */
 const IA_AUDIO_OFF = false;
@@ -1194,7 +1201,7 @@ audio.addEventListener("ended", () => {
     else { setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" }); renderPlayerHead(); }
   }
 });
-/* Barra de progresso do player (build 20261218.26): mostra o trecho já
+/* Barra de progresso do player (build 20261218.27): mostra o trecho já
    reproduzido (dourado) e o trecho já carregado/buffer (claro) do capítulo,
    e busca pela barra com toque/arrastar (pointer events). */
 function bufferedEnd(){
@@ -1282,7 +1289,7 @@ function updateMediaSession(){
     });
   }catch(e){}
 }
-/* POSITION STATE (build 20261218.26 — A CORREÇÃO do cartão de mídia):
+/* POSITION STATE (build 20261218.27 — A CORREÇÃO do cartão de mídia):
    a build .15 registrou os handlers seekbackward/seekforward, mas NUNCA
    chamou navigator.mediaSession.setPositionState. Sem um position state
    válido, o Chrome/Android ignora os botões de seek no cartão da tela de
@@ -1333,15 +1340,29 @@ function openReader(id){
   if (currentBook.ebookUrl && !(currentBook.ebookPages && currentBook.ebookPages.length)){ window.open(currentBook.ebookUrl, "_blank"); return; }
   currentPage = (getProgress()[id] || {}).page || 0; renderPage(); showTab("reader");
 }
+let comicRemaster = true;
 function renderPage(){
-  const b = currentBook; const pages = b.ebookPages || [];
+  const b = currentBook; const comic = (b.comicPages && b.comicPages.length) ? b.comicPages : null;
+  const pages = comic || b.ebookPages || [];
   document.getElementById("rTitle").textContent = b.title;
   if (!pages.length){ document.getElementById("readerText").textContent = "Conteúdo será adicionado pelo administrador."; document.getElementById("rPageInfo").textContent = ""; return; }
   currentPage = Math.max(0, Math.min(currentPage, pages.length - 1));
   const el = document.getElementById("readerText"); el.style.fontSize = fontSize + "px";
-  const figs = (b.pageImages && Array.isArray(b.pageImages[currentPage])) ? b.pageImages[currentPage] : (b.pageImages && Array.isArray(b.pageImages[String(currentPage)])) ? b.pageImages[String(currentPage)] : [];
-  el.innerHTML = figs.map(im => '<figure class="readerFig"><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração da edição original de ' + esc(b.title) + '">' + (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>').join("") + '<div class="readerPageText"></div>';
-  el.querySelector(".readerPageText").textContent = pages[currentPage];
+  if (comic){
+    el.innerHTML = '<div class="comicTools">' +
+      '<button class="btn gold sm" id="cListen">Ouvir esta página</button>' +
+      '<button class="btn ghost sm" id="cRemaster">' + (comicRemaster ? "Remasterizado: ligado" : "Remasterizado: desligado") + '</button>' +
+      '</div>' +
+      '<figure class="comicWrap"><img class="comicImg' + (comicRemaster ? " remaster" : "") + '" id="cImg" src="' + esc(comic[currentPage]) + '" alt="Página ' + (currentPage + 1) + ' de ' + esc(b.title) + '"></figure>' +
+      '<div class="comicText"></div>';
+    el.querySelector(".comicText").textContent = (b.pageTexts && b.pageTexts[currentPage]) || "";
+    document.getElementById("cListen").onclick = () => openPlayer(b.id, currentPage);
+    document.getElementById("cRemaster").onclick = () => { comicRemaster = !comicRemaster; renderPage(); };
+  } else {
+    const figs = (b.pageImages && Array.isArray(b.pageImages[currentPage])) ? b.pageImages[currentPage] : (b.pageImages && Array.isArray(b.pageImages[String(currentPage)])) ? b.pageImages[String(currentPage)] : [];
+    el.innerHTML = figs.map(im => '<figure class="readerFig"><img loading="lazy" src="' + esc(im.src) + '" alt="Ilustração da edição original de ' + esc(b.title) + '">' + (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>').join("") + '<div class="readerPageText"></div>';
+    el.querySelector(".readerPageText").textContent = pages[currentPage];
+  }
   document.getElementById("rPageInfo").textContent = "Página " + (currentPage + 1) + " de " + pages.length;
   setProgress(b.id, { page: currentPage, type: "ebook" });
   // Check de capítulo lido (build 20261218.15): vale a página MAIS avançada
