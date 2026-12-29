@@ -3678,5 +3678,149 @@ window.CORDELS = [
     "duration": 62.52
    }
   ]
+ },
+ {
+  "id": "o-dinheiro",
+  "title": "O Dinheiro",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-dinheiro.png",
+  "description": "Clássico satírico de Leandro Gomes de Barros (Recife, 1909): em 34 sextilhas, o poeta proclama o poder absoluto do dinheiro neste mundo — compra justiça, honra, nobreza e até a salvação, e só não pode livrar o dono de morrer. Ortografia original de 1909 mantida.",
+  "source": "Domínio público — scan FCRB/RUBI via Wikimedia Commons, edição de Recife, 1909",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_dinheiro;_Casamento_do_sapo;_Ultimas_palavras_dum_papa_(1909).pdf",
+  "pages": [
+   "O dinheiro neste mundo\nNão ha força que o debande,\nNem perigo que o enfrente,\nNem senhoria que o mande.\nTudo está abaixo delle\nSó elle alli é o grande.\n\nElle impera sobre um throno\nCercado por ambição,\nO chaleirismo a seus pès\nSempre está de promptidão,\nPerguntando-lhe com cuidado\n—O que lhe falta, patrão?\n\nNo dinheiro tem se visto\nNobreza desconhecida,\nMeios que ganham questão\nAinda estando perdida,\nHonra por meio da infamia,\nGloria mal adquirida.\n\nPorque só mesmo o dinheiro\nTem maior utilidade,",
+   "E' o pharol que mais brilha\nPerante a sociedade.\nO codigo dalli é elle\nA lei é sua vontade.\n\nO homem tendo dinheiro\nMata até o proprio pae.\nA justiça fecha os olhos\nA policia lá não vai,\nPassam-se cinco ou seis mezes\nVai indo o processo cae.\n\nCompra cinco testemunnhas\nQue depõe a seu favor,\nAluga dois escrivães\nE compra o procurador,\nFaz dois doutores de prata,\nPrompto o homem, meu senhor.\n\nAinda que vá a jury\nCompra logo a attenuante,\nDá um uncto nos jurados\nSe livra no mesmo instante,\nTem o juiz a favor,\nJurados e assim por deante.\n\nEssas questões muito serias\nQue vão para o tribunal,\nAlli exige papeis\nQue levem prova legal,",
+   "Cedulas de quinhentos fachos,\nE' o papel principal.\n\nDinheiro faz eloquencia\nA quem nunca teve estudo,\nImprime coragem ao fraco,\nDá animação a tudo,\nVence batalha sem arma,\nFaz vez de lança e escudo.\n\nAonde não ha dinheiro\nTodo trabalho é perdido,\nToda questão esmorece,\nTodo negocio é fallido,\nTodo calculo sahe errado,\nTodo debate é vencido.\n\nPois um homem sem dinheiro\nE' como um velho demente,\nUm gato que não tem unha,\nCobra que não tem um dente,\nCachorro que não tem faro,\nCavallo magro e doente.\n\nPorque perante o dinheiro\nTudo alli se torna molle,\nPorque não ha objecto\nQue sobre seus pés não role,\nBote o dinheiro no morto\nQue a ossada delle bole.",
+   "O bacharel por dinheiro\nSó macaco por banana\nOu gato por guabirú,\nOu um guaxinim por canna\nSó saguim pela rizina\nOu bode por gitirana.\n\nA moça tendo dinheiro\nSendo feia como a morte,\nCaracterisa-se, enfeita-se,\nSempre melhora de sorte,\nMais de mil aventureiros\nA desejam por consorte.\n\nPorque dinheiro na terra\nE' capa que tudo encobre,\nCubra um cachorro com ouro\nQue elle tem que ficar nobre,\nE' superior ao dono\nSe acaso o dono fôr pobre.\n\nEu vi narrar um facto\nQue fiquei admirado,\nUm sertanejo me disse\nQuo nesse seculo passado\nViu enterrar um cachorro\nCom honras de um potentado.\n\nUm inglez tinha um cachorro\nDe uma grande estimação",
+   "Morreu o dito cachorro\nE o inglez disse então:\nMim enterra esse cachorro\nInda que gaste um milhão.\n\nFoi ao vigario lhe disse:\n—Morreu cachorra de mim\nE urubú do Brasil\nNão poderá dar-lhe fim,\nCachorro deixou dinheiro:\nPerguntou o vigario, assim?\n\nMim quer enterrar cachorro\nDisse o vigario oh! inglez!\nVocê pensa que isto aqui\nE' o paiz de vocês?\nDisse o inglez oh! cachorro!\nGasta tudo desta vez.\n\nElle antes de morrer\nUm testamento apromptou\nSó quatro contos de réis\nPara o vigario deixou.\nAntes do inglez findar\nO vigario suspirou.\n\nCoitado! disse o vigario,\nDe que morreu esse pobre?\nQue animal intelligente!\nQue sentimento tão nobre!",
+   "Antes de partir do mundo\nFez-me presente do cobre.\n\nLeve-o para o cemiterio\nQue vou o encommendar\nIsto é, traga o dinheiro\nAntes delle se enterrar,\nEstes suffragios fiados\nE' fativo não salvar.\n\nE lá chegou o cachorro\nO dinheiro foi na frente,\nTeve memento o enterro,\nMissa de corpo presente,\nLadinha e seu rancho\nMelhor do que certa gente.\n\nMandaram dar parte ao bispo\nQue o vigario tinha feito\nO enterro do cachorro.\nQue não era de direito,\nO bispo ahi fallou muito\nMostrou-se mal satisfeito.\n\nMandou chamar o vigario\nPrompto o vigario chegou\nAs ordens sua excellencia...\nO bispo lhe perguntou:\nEntão que cachorro foi\nQue seu vigario enterrou?",
+   "Foi um cachorro importante\nAnimal de intelligencia\nElle antes de morrer\nDeixou á vossa excellencia\nDois contos de reis em ouro...\nSe errei tenha paciencia.\n\nNão foi erro, sr. vigario,\nVocê é um bom pastor\nDesculpe eu incommodal-o\nA culpa é do portador,\nUm cachorro como este\nJá vê que é merecedor.\n\nO meu informante disse-me\nQue o caso tinha se dado\nE eu julguei que isso fosse\nUm cachorro desgraçado.\nElle lembrou-se de mim\nNão o faço desprezado.\n\nO vigario ahi abriu\nOs dois conticulos de réis.\nO bispo disse é melhor\nDe que diversos fieis.\nE disse prouvera Deus\nQue assim lá morresse uns dez.\n\nE se não fosse o dinheiro\nA questão ficava feia,",
+   "Dezenterrava o cachorro\nO vigario ia á cadeia\nMas como gimbre correu\nFicou qual lettras na areia.\n\nJudas era um homem santo\nPregava a religião\nEra discipulo de Christo.\nTinha toda direcção\nPorem por 30 dinheiros\nDispensou a salvação.\n\nO dinheiro só não pode\nPrivar do dono morrer,\nParar o vento no ar\nE prohibir de chuver.\nO resto torna-se facil\nPara o dinheiro dinheiro fazer.\n\nO sacerdote no templo\nInda estando no sermão\nChega um atheu na egreja\nE traga-lhe um meio milhão\nQue elle vae logo encontral-o\nBota-o na palma da mão.\n\nHavendo muito dinheiro\nCasa-se irmã com irmão,\nO bispo dispensa um quarto\nVai ao papa outro quinhão\nO vigario dar-lhe o uncto\nE porque não casam então?"
+  ],
+  "audioFile": "audio/o-dinheiro.mp3",
+  "audioDuration": 527.904,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 51.048
+   },
+   {
+    "title": "Parte 2",
+    "start": 51.048,
+    "duration": 67.512
+   },
+   {
+    "title": "Parte 3",
+    "start": 118.56,
+    "duration": 67.176
+   },
+   {
+    "title": "Parte 4",
+    "start": 185.736,
+    "duration": 66.792
+   },
+   {
+    "title": "Parte 5",
+    "start": 252.528,
+    "duration": 69.84
+   },
+   {
+    "title": "Parte 6",
+    "start": 322.368,
+    "duration": 66.624
+   },
+   {
+    "title": "Parte 7",
+    "start": 388.992,
+    "duration": 67.608
+   },
+   {
+    "title": "Parte 8",
+    "start": 456.6,
+    "duration": 71.304
+   }
+  ]
+ },
+ {
+  "id": "o-casamento-do-sapo",
+  "title": "O Casamento do Sapo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-casamento-do-sapo.jpg",
+  "description": "Poema humorístico de Leandro Gomes de Barros (Recife, 1909), intitulado no folheto 'Gosto com desgosto': no tempo em que os bichos falavam, a festa de casamento da sapinha, filha do sapo caldereiro, com o filho do Visconde Cururú acaba em confusão quando três cobras chegam ao banquete. 24 sextilhas, ortografia original de 1909 mantida.",
+  "source": "Domínio público — scan FCRB/RUBI via Wikimedia Commons, edição de Recife, 1909",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_dinheiro;_Casamento_do_sapo;_Ultimas_palavras_dum_papa_(1909).pdf",
+  "pages": [
+   "No tempo do carrancisco\nTempo em que bichos fallavam,\nComo hoje vivem os homens,\nElles tambem transitavam\nHaviam muitas questões,\nCasos fundos que se davam.\n\nNa cidade da Caipora\nPerto de Taboa Lascada,\nMunicipio da Rabugem,\nFreguezia de S. Nada,\nRua de Não sei se ha,\nEsquina da Sorte Minguada,\n\nMorava nesse chalet\nUm sapo velho caldereiro",
+   "Tinha uma grande familia,\nUm filho ainda solteiro\nO velho era arrumado\nE o filho tinha dinheiro.\n\nA filha caçulla delle,\nSapa tambem arrumada,\nFilha daquelle lugar,\nPor todo mundo estimada\nPor amar muito seu pai,\nNão estava ainda casàda.\n\nO visconde Cururú\nBarão de Cuia Quebrada,\nMorava na Villa Nojenta,\nRua da Esfarrapada,\nTravessa do Lagadiço\nNa casa numero nada.\n\nO visconde tinha um filho\nUm rapaz tambem solteiro\nNão era lá desses ricos\nMas tambem tinha dinheiro,\nEngraçou-se da sapinha\nA filha do caldereiro.\n\nA viscondessa Dona Gia\nConhecendo que o filho amava\nA sapinha cardereira,\nCom vergonha não fallava",
+   "Respeitava muito ao pai\nPor isso nada tratava.\n\nDisse a Gia ao Cururú:\nSeu filho quer se casar,\nMas tem-lhe muito respeito\nAcanhou-se em lhe fallar,\nVenho consultar a você:\nAcha bom se ella acceitar?\n\n— Acho: respondeu o sapo,\nA sapa é bem arranjada,\nFilha de um homem distincto\nUm bellissimo camarada,\nElla e o pai acceitando,\nSe faz, eu não digo nada.\n\nO visconde Cururú,\nDeu parte ao caldereiro,\nEsse com gosto acceitou\nQuasi recusa primeiro,\nMas depois se resolveu\nContractaram para Janeiro.\n\nDisse o sapo caldereiro:\n— E' preciso eu preparar\nUm vestido muito fino\nPara filha se casar\nEu quero dar um banquete\nPara ninguem censurar.",
+   "Comprou vestido de seda,\nEspartilho e capella,\nGuarda sol, luvas, sapatos,\nTudo que agradasse a ella,\nE disse-lhe que convidasse\nTodas as amigas della.\n\nTinham tratado o casamento\nPara doze de Janeiro,\nEm Dezembro chuveu muito,\nQue quasi enche o barreiro,\nResolveram o casamento\nVisto haver este aguaceiro.\n\nReuniram-se as familias,\nE deram logo andamento,\nSahio da Villa Nojenta,\nUm grande acompanhamento,\nSapos de todas as classes\nQue vinham ao casamento.\n\nO visconde Cururú,\nMettido em um casacão,\nO noivo todo de preto\nTrazia um bom correntão,\nUm pencenez de crystal,\nEm cada dedo um annellão.\n\nDeram começo ao banquete,\nO caldereiro tocava,",
+   "O Sapo Boi que era noivo,\nJunto da noiva berrava,\nO Visconde Cururú\nUm violão afinava.\n\nA mulher do caldereiro,\nAjudando a vestir a filha,\nDona Gia e outras damas,\nEstavam dansando quadrilha,\nO caldereiro gritava:\nA festa brilha ou não brilha?\n\nEstava o cunhado do noivo,\nTocando em um rabecão,\nO Sapo Sunga Nenen,\nDescorria em um violão,\nO Cururú no pianno,\nA Gia no botijão.\n\nJá o altar estava armado,\nEstava a noiva se apromptando,\nOs copeiros pondo a mesa,\nPerús e porcos se assando,\nQuando de subito viram,\nTres cobras virem chegando.\n\nDessas tres recem-chegadas,\nFoi um jararacossú,\nDirigio-se ao gabinete\nDo Visconde Cururú,",
+   "Olhem o desgosto no gosto!\nQuem quiz mais comer perú?\n\nUma das cobras de campo\nFoi ao major caldereiro,\nNão respeitou-lhe a patente\nNem se importou com dinheiro\nA noiva e os convidados\nGanharam logo o barreiro.\n\nA outra ficou por fora\nComo quem fica de espia;\nSahio beirando o barreiro,\nPôde agarrar Dona Gia,\nJá viram que festa essa,\nSem graça, sem poesia?\n\nA noiva pôde evadir-se,\nO noivo tambem fugiu,\nDos convidados só um\nPor feliz escapoliu,\nA mãe da noiva damnou-se\nNem o noivo mais a viu.\n\nFesta do sapo em barreiro,\nBicho de rumo em vasculho,\nHerança de filhos pobres,\nMilho em logar de gorgulho,\nE' como côco de negro,\nVem se acbar em barulho..."
+  ],
+  "audioFile": "audio/o-casamento-do-sapo.mp3",
+  "audioDuration": 369.624,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 36.672
+   },
+   {
+    "title": "Parte 2",
+    "start": 36.672,
+    "duration": 64.752
+   },
+   {
+    "title": "Parte 3",
+    "start": 101.424,
+    "duration": 66.768
+   },
+   {
+    "title": "Parte 4",
+    "start": 168.192,
+    "duration": 67.152
+   },
+   {
+    "title": "Parte 5",
+    "start": 235.344,
+    "duration": 66.624
+   },
+   {
+    "title": "Parte 6",
+    "start": 301.968,
+    "duration": 67.656
+   }
+  ]
+ },
+ {
+  "id": "ultimas-palavras-de-um-papa-na-hora-da-morte",
+  "title": "Últimas Palavras de um Papa na Hora da Morte",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-ultimas-palavras-de-um-papa-na-hora-da-morte.jpg",
+  "description": "Décima glosada de Leandro Gomes de Barros (Recife, 1909): no leito de morte, o papa confessa aos filhos a sua devoção pela aguardente — 'Aguardente era pagã, um soldado baptisou-a; um frade foi o padrinho, uma freira apresentou-a' — mote glosado em 4 décimas que remontam a Noé e à arca. Ortografia original de 1909 mantida.",
+  "source": "Domínio público — scan FCRB/RUBI via Wikimedia Commons, edição de Recife, 1909",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leandro_Gomes_de_Barros_-_O_dinheiro;_Casamento_do_sapo;_Ultimas_palavras_dum_papa_(1909).pdf",
+  "pages": [
+   "Aguardente era pagã,\nUm soldado baptisou-a;\nUm frade foi o padrinho,\nUma freira apresentou-a.\n\nMeus filhos: hei de deixar\nEste mundo em que vivi\nAguardente que bebi\nVou agora a dispenasr\nQuero mais vos explicar\nQue a canna era nossa irmã;\nAquella deusa louçã,\nCom que Noé se entreteu\nPois disse quando bebeu\nAguardente era pagã.\n\nNoé grande patriarcha\nHomem de muita sciencia,\nRecebeu da Providencia\nDepois de ter feito a barca\nLevaram-na mesmo na arca",
+   "Um anjo a elle entregou-a\nElle ahi abençoou-a\nMas antes de a ter bebido\nCom o respeite devido,\nUm soldado baptisou-a.\n\nIsto diz a Escriptura:\nQue quando o diluvio cessou\nNoé um porre tomou\nQue ficou de vista escura\nAhi quiz fazer figura,\nUm frade por ser santinho,\nExperimentou um pouquinho\nEssa deusa do paiz,\nPor isso é que o povo diz:\nUm frade foi o padrinho.\n\nUma mulher virtuosa,\nTinha uma ideia escondida\nQue era a fructa prohibida,\nAquella agua gazoza\nBebeu e achou gostosa;\nDisse comsigo: é tão bôa!\nQue um seculo ningnem enjôa\nAchou-se na traducção,\nQue naquella occasião\nUma freira apresentou-a."
+  ],
+  "audioFile": "audio/ultimas-palavras-de-um-papa-na-hora-da-morte.mp3",
+  "audioDuration": 112.584,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 48.216
+   },
+   {
+    "title": "Parte 2",
+    "start": 48.216,
+    "duration": 64.368
+   }
+  ]
  }
 ];
