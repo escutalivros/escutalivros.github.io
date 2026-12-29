@@ -3216,5 +3216,467 @@ window.CORDELS = [
     "duration": 203.256
    }
   ]
+ },
+ {
+  "id": "historia-do-valente-sertanejo-ze-garcia",
+  "title": "História do Valente Sertanejo Zé Garcia",
+  "author": "João Melquíades Ferreira da Silva",
+  "cover": "cover-historia-do-valente-sertanejo-ze-garcia.png",
+  "description": "Clássico do cordel nordestino de João Melquíades Ferreira da Silva: as proezas de Zé Garcia, filho de fazendeiro do Seridó caluniado e perseguido, que se torna um topador de touro lendário entre o Ceará, o Piauí e São João do Sabugi. Transcrição visual integral da edição de Juazeiro (Filhas de José Bernardo da Silva), ortografia original.",
+  "source": "Domínio público — autor falecido em 1933; transcrição visual integral do scan da edição de Juazeiro, Filhas de José Bernardo da Silva (FIM datado de 30-10-75)",
+  "sourceUrl": "https://drive.google.com/uc?id=1eO3c_w_YQdSqP38eFj0OuhNs5c_cGY5o&export=download",
+  "pages": [
+   "Quando o tenente Garcia\nera um rico fazendeiro\nque havia no Seridó\num dos seus filhos solteiros\nfoi um dia caluniado\npor filha de cangaceiro\n\nMilitão o pai da moça\nera um estrompa malvado\nfoi a casa do tenente\ncomandando 1 grupo armado\nlhe ameaçando vingança\nsem se achar agravado\n\nMilitão disse ao tenente:\nsó venho aqui lhe dar parte\nque seu filho Zé Garcia\na pouco fez uma arte\nou casa com minha filha\nou com este bacamarte\n\n--Seu Militão, não precisa\nme gritar com armamento\neu vou saber do meu filho\nse a queixa tem fundamento\nse o rapaz dever a moça\neu farei o casamento",
+   "À tarde José Garcia\nchegou duma vaquejada\ncom uns 60 vaqueiros\nna frente uma guiada\ngalopando em seu cavalo\nno coice duma boiada\n\nDepois da ceia, o tenente\nchamou o filho à razão\nentão lhe disse: José\nagora estamos em questão;\no que é que estás devendo\na filha do Militão?\n\nRespondeu José Garcia:\na ela não devo nada\neu nunca dei atenção\nàquela moça acanalhada\nminha consciência é limpa\nmuito desembaraçada\n\n--Então você se previna\na cousa está perigosa\nsiga hoje mesmo à noite\nem viagem mui penosa\nvá ficar no Piauí\nem casa de Miguel Feitosa\n\n--Meu pai, eu lhe obedeço\ncomo filho de benção\nsó subo ao Piauí\npara evitar a questão\nmas tambem não tenho medo\ndo bandido Militão\n\n--Leva contigo um negro\nservindo de arreeiro\nbasta levar duas cargas",
+   "mais vinte contos em dinheiro\ncontanto que te ausentes\nda vista do cangaceiro\n\nZé Garcia abraçou seu pai\nsua mãe muito chorosa\ndisse ao velho: vá com Deus\ne a Virgem Poderosa\nlá entregue esta carta\nao capitão Miguel Feitosa\n\nA Serra do Araripe\nZé Garcia descambou\npenetrou no Piauí\nem poucos dias chegou\nao capitão Miguel Feitosa\numa carta lhe entregou\n\nO capitão leu a carta\ndizia a narração:\n«excelente caro amigo\n«entrego na vossa mão\n«o meu filho por uns tempos\n«devido a uma questão\n\n»A filha de um capanga\n«veio a mim se queixar\n«que meu filho deve a ela\n«para obrigá-lo a casar\n«mas é falso testemunho\n«que a cabrita quer formar\n\n«Tua casa tem respeito\n«eu te fico agradecido\n«que meu filho fique aí\n«até ficar decidido\n«porque se houver processo\n«eu o deixo destruido»",
+   "Disse o capitão Feitosa:\nmoço, estou informado\ntome conta desse quarto\npode ficar descansado\nque aqui em minha casa\no senhor está guardado\n\nEra no mês de novembro\nno Piauí já chovia\nentão o capitão Feitosa\nordenou no outro dia\ncomeçar a vaquejada\nencurralar a vacaria\n\nReuniu-se a vaqueirama\nem casa do capitão\nFeitosa saiu na frente\narrastou seu esquadrão\nforam arrebanhar o gado\nalegria do sertão\n\nZé Garcia ficou triste\njunto do curral pensando\npassando o lenço nos olhos\nporque estava chorando\nas saudades do Seridó\nestavam lhe apertando\n\nNo sótão tinha uma moça\nolhando duma janela\nviu Zé Garcia chorando\npor detraz duma cancela\nera a filha do Feitosa\nmas o rapaz não viu ela\n\nA moça desceu do sótão\ncom o coração nervoso\ndisse: mamãe, Zé Garcia",
+   "o moço está desgostoso\nporque viu ele chorando\nmuito triste e pesaroso\n\nDepois o Garcia estava\nlá no alpendre sentado\nsaiu a dona da casa\nexaminou com cuidado\nviu que os olhos do moço\npareciam ter chorado\n\nDona Jovita Feitosa\nperguntou impaciente:\nsenhor Garcia, me diga\nse aqui caiu doente?\ndesculpe eu lhe perguntar\nmas quero ficar ciente\n\nZulmira era a mocinha\nque tambem se interessava\nperguntou a Zé Garcia\npor qual motivo chorava\nsem dúvida eram seus amores\nque no Seridó ficava\n\nZé Garcia respondeu:\neu fico aqui demorado\nem casa do senhor Feitosa\nestou muito conformado\ntenho gozado saúde\nneste clima temperado\n\nFeitosa com o seu povo\ndepois de andar patrulhando\narrebanhando o seu gado\nà tarde ia chegando\nna porteira do curral\nGarcia estava aboiando",
+   "À noite, quando Feitosa\nse achava descansando\nchegou-se dona Jovita\nque estava lhe contando\nque Zulmira tinha visto\nJosé Garcia chorando\n\nFeitosa muito vexado\nperguntou a Zé Garcia\nse estava ali doente\nqual era o mal que sentia\nfosse um rapaz positivo\nnão usasse de mania\n\nRespondeu José Garcia:\nporque sou acostumado\nna fazenda de meu pai\ncampear atrás de gado\naqui neste Piauí\nme considero privado\n\nSenhor Garcia, eu tambem\nposso lhe oferecer\nos meus cavalos de campo\no senhor pode escolher\naquele que lhe agradar\namanhã vá espairecer\n\nGarcia abriu suas malas\nonde estava guardado\no vestimento de couro\nbom guarda-peito arreado\nporque o vaqueiro lorde\nfaz de couro de veado\n\nFeitosa ficou em casa\ndeu ordem a Zé Garcia\nque chefiasse os vaqueiros",
+   "para o campo nesse dia\naté ao fundo dos pastos\ndo gado bravo que havia\n\nGarcia chegou no campo\ncorrendo atrás do gado\nprecipitava o cavalo\ndentro do mato fechado\ndeu muita queda em garrote\ncomo rapaz traquejado\n\nNa frente do gado bravo\nespirrou um barbatão\nGarcia chegou-lhe o cavalo\nqueria pegar-lhe à mão\nperdeu o touro de vista\na carreira foi em vão\n\nDisse um vaqueiro a Garcia:\nvês aquele barbatão?\né o touro saia-branca\npertencente ao capitão\né o fantasma dos vaqueiros\no orgulho do sertão\n\n--Chegaram aqui três vaqueiros\ndo Estado do Ceará\nsabiam orações fortes\ne tinham mais um patuá\no saia-branca deixou-os\nenganchados no \"cipoá\"\n\n--Se o senhor tem coragem\nde pegar o barbatão\nhoje mesmo vou dizer\nao nosso capitão\nseu nome vai ser falado\nem todo este sertão",
+   "--Se o capitão na fazenda\ntiver cavalo aprovado\nainda mesmo o barbatão\ncorrendo como veado\neu me atrevo a pegá-lo\nno espinhal mais fechado\n\nA noite um dos vaqueiros\nestava pronto a contar\ne disse: senhor Feitosa\nsó venho lhe avisar\nque o touro saia-branca\nZé Garcia quer pegar\n\nO Feitosa admirado\nperguntou a Zé Garcia\nse homem do Seridó\nno Piauí se atrevia\na pegar um barbatão\nque outro não garantia\n\nGarcia disse ao Feitosa:\nse na fazenda do capitão\ntem cavalo corredor\nnas caatingas do sertão\neu vou ver se me atrevo\na pegar o barbatão\n\nChamou Feitosa os vaqueiros\nna manhã do outro dia\ndisse: vão encurralar\na minha cavalaria\npara escolher um cavalo\nque agrade a Zé Garcia\n\nOs cavalos do Feitosa\nestavam encurralados\ncomeçou José Garcia",
+   "escolhendo com cuidado\nprocurando por sinais\nos cavalos bons de gado\n\nEntão disse Zé Garcia:\neste cavalo cinzento\nnão tem carreira puxada\nsó porque não tem talento\neste ruzilho pelado\ne um lerdo sem alento\n\n--Este castanho amarelo\né um cavalo afrontado\ne este cavalo pampo\nnão pode ser bom de gado\naquele castanho escuro\ntem o mocotó inchado\n\n--Este cavalo rudado\naguenta meia carreira\neste cavalo melado\nfica doido na madeira\neste pedrés já foi bom\nmas já está com gafeira\n\n--Este cavalo rudado\nno limpo corre sem trégua\neste cardão barrigudo\nparece com uma égua\neste ruço couro branco\né um cansado de légua\n\nAqui falou o Feitosa\nbradando muito zangado:\nGarcia, por caridade\nse faça mais delicado\nnão difame meus cavalos\nque todos são bons de gado!",
+   "--Senhor Feitosa, seus cavalos\nos bons eu digo quais são\npara derrubar no limpo\ncorrer em apartação\nmas não tem um que aguente\na carreira do barbatão\n\n--Se o senhor tem cavalos\npode mandar ajuntar\nque o barbatão saia-branca\nminha vontade é pegar\nque homem do Seridó\nnão promete pra faltar\n\n--Meus cavalos bons de gado\no senhor levou a trote\ncavalos e burros de carga\nainda tenho um magote;\ngritou Feitosa: vão ver\nagora o resto do lote!\n\nDepois entrou no curral\njunto com a bestaria\num cavalo de peito e anca\npelos sinais prometia\nlogo à primeira vista\nagradou a Zé Garcia\n\nZé Garcia rebolou\no chapéu para o tanger\no cavalo espantou-se\ndepois veio reconhecer\nporque cheirou o chapéu\ndando coragem a entender\n\nDisse Garcia: já posso\ngarantir ao capitão\nque o castanho amarelo",
+   "pega qualquer barbatão\nmesmo é o melhor cavalo\ncriado neste sertão\n\nDisse Feitosa: eu tambem\nnão digo se é exato\nque esse cavalo é bravo\npula mais do que um gato\nnão é da minha fazenda\né do coronel Cincinato\n\n--Para o dono está perdido\nlhe digo por qual razão\ntodo vaqueiro tem medo\nde montar esse poltrão\nquem montar esse cavalo\nele sacode no chão\n\nNas matas mais tenebrosas\no bicho bravo se tranca\nse o capitão conceder-me\numa licença mais franca\neu amanso esse cavalo\ne vou pegar saia-branca\n\n--Se o senhor tem coragem\nde amansar esse poltrão\namanhã pode montar\nentrego na sua mão\nporem fique na certeza\nque seu quengo vai ao chão\n\nNo terreiro da fazenda\no povo tinha chegado\nàs seis horas da manhã\ntinha um cavalo selado\nGarcia ia montar\njá se achava encourado",
+   "No cabresto do cavalo\ncinco homens sustentavam\nquando Garcia montou\nno cavalo que estribava\ngritando: larga o cabresto!...\njá o cavalo saltava\n\nLevantou-se o cavalo\nsaltando com Zé Garcia\nque furava de esporas\ne de chicote batia\no rapaz era seguro\nda sela não se movia\n\nZé Garcia pelejou\npara amansar o cavalo\nquinze dias de repuxo\naguentando grande abalo\nmas só no fim de um mês\nacabou de amansá-lo\n\nO Feitosa perguntou\npor esta justa razão:\nsenhor Zé Garcia, quando\nserá o dia então\nque o senhor se dispõe\na pegar o barbatão?\n\n--Precisa mais quinze dias\npara haver ajuntamento\nsomente enquanto o cavalo\ndescansa e cobra alento\ndeixe está, do saia-branca\neu quebro o encantamento\n\nApareceram 3 homens\ncom inveja e ambição\nfalando contra o Garcia",
+   "dizendo ao capitão\nque Garcia ia fugir\ne não pegava o barbatão\n\nEram Chico Banda-Fora\num tal Manoel Gavião\num Juvêncio Parnaiba\nfazendo conspiração\nque Garcia ia furtar\no cavalo do capitão\n\nFeitosa mal satisfeito\naborrecido dizia:\nainda não encontrei\numa falta em Zé Garcia\né duma familia rica\ndele ninguem desconfia\n\n--Se vocês têm a certeza\nde que o rapaz é ladrão\nBanda-Fora e Parnaiba\ne seu Manoel Gavião\nsigam atrás do Garcia\nna pega do barbatão\n\nEntão no dia marcado\ncomeçou chegar vaqueiros\nespernegando os cavalos\ncento e vinte cavaleiros\nveio o coronel Cincinato\no maior dos fazendeiros\n\nDas familias sertanejas\na mais rica e poderosa\nera a do coronel Cincinato\ntrouxe uma filha formosa\nque era a flor das donzelas\nseu nome era Sinforosa",
+   "Feitosa com os vaqueiros\nestavam prontos esperando\nGarcia estava encourado\nseu cavalo preparando\nZulmira mais Sinforosa\nda janela observando\n\nTodos montaram a cavalo\nFeitosa puxou a guia\nem busca do gado bravo\nque o barbatão existia\nos vaqueiros invejosos\nnão largavam Zé Garcia\n\nFeitosa com os vaqueiros\ndepois de terem avançado\nchegaram no fim do pasto\nviram o arranco do gado\no barbatão ia na frente\njá correndo adiantado\n\nGarcia pela esquerda\ncorria se desviando\nqueria correr sozinho\nsaiu do meio do bando\nmas sentiu três cavaleiros\nque iam lhe acompanhando\n\nO Garcia, uma jurema\ntangeu com má intenção\numa galhada de espinhos\nque isçou Manoel Gavião\nesfolou-lhe a cara toda\ndeixou-o caido no chão\n\nGarcia açoitou de novo\num calumbi esgalhado\nque batendo em Banda-Fora",
+   "foi da sela arrebatado\nficou berrando: me acudam!...\npelos pés dependurado\n\nO Juvêncio Parnaiba\nrecebeu naquela hora\numa lapada na cara\nque o chapéu voou fora\ncaiu do cavalo abaixo\nenganchado na espora\n\nQuando Garcia deixou\nos três sujeitos no chão\npuxou pelo seu cavalo\nalcançou o barbatão\ncorrendo de mato a dentro\ncomo vento furacão\n\nSubiram em uma serra\njá iam em toda carreira\ndesceram em uma furna\npassando em uma pedreira\no boi saltou um riacho\nde cima da cachoeira\n\nSaltou tambem o cavalo\ncausando admiração\nos sapatos de Garcia\ndeixaram os rastos no chão\no cavalo saiu mordendo\na anca do barbatão\n\nGarcia pegou o touro\nna mão a cauda enrolou\natirou-o de serra abaixo\ndeu um sôco e derrubou\na fama do barbatão\nnesse dia terminou",
+   "Feitosa com o seu povo\npassaram por Gavião\nBanda-Fora e Parnaiba\ntodos caidos no chão\nseguiram na buraqueira\ndo cavalo e o barbatão\n\nQuando chegaram à pedreira\ndisseram: temos demora\nque por aqui ninguem passa\nvamos rodear por fora\nGarcia passou aqui\ncomo bala nessa hora\n\nDepois mediram a distancia\nque o cavalo saltou\ncontaram quarenta palmos\nFeitosa se admirou\ndisse: não tenho cavalo\nque passe onde esse passou\n\nContinuaram no rastro\nadiante foram avistando\nJosé Garcia sentado\ne um cigarro fumando\no cavalo muito suado\ne o touro varejando\n\nFeitosa e o Cincinato\nabraçaram Zé Garcia\ndizendo: tu és o rei\ndos vaqueiros de hoje em dia\npois o que fizeste hoje\noutro homem não faria\n\nMandaram levar em carga\na carne do barbatão\nem casa de Miguel Feitosa",
+   "cresceu a reunião\nforam chamar os cantores\nBeira-Dágua e Mandapulão\n\nA noite os dois cantores\ndiscutiam em cantoria\nelogiando os rapazes\na graça da moçaria\ndando viva ao Feitosa\ndando fama a Zé Garcia\n\nEstavam em cima do sótão\na Zulmirinha Feitosa\nse embalando numa rede\njunto com a Sinforosa\ncriticando dos rapazes\nporque eram vaidosas\n\n--Sinforosa, tu não viste\naquele rapaz barbado\nque fumava num cachimbo\nolhando para o teu lado?\nqueria te dar um cravo\ncontigo estava animado\n\n--Zulmirinha, não me fales\nnaquele tipo imoral\naquilo é meu parente\nmas é um tipo brutal\nquer se casar comigo;\ndê por visto um animal\n\n--Ele está vestido agora\nde casaco encoletado\nde chapéu de copa alta\ncalça curta engravatado\nde alpargatas nos pés...\né papangu descarado",
+   "--Aquilo já vem de raça\no pai dele numa eleição\nfoi vestido de camisa\ne ceroula de algodão\nlá só não fez um discurso\nporque não deram atenção\n\nRapaz deste Piauí\nnão sabe se ajeitar\nos cabelos cobrem as orelhas\npassa um ano sem cortar\nassim mesmo acanalhado\nsó conversa em se casar\n\n--O povo do Seridó\ntraja bem na fantasia\nadmirou-me a decência\nda roupa de Zé Garcia\naquele sim, é um rapaz\nque as moças têm simpatia\n\nSinforosa e Zé Garcia\nvivem prestando atenção\nao livro de Carlos Magno\nler até por distração\nfala na princesa Angélica\ncomo casou com Roldão\n\nSinforosa suspirou\ncom a face mais corada\nZulmira apertou-lhe a mão\ndando uma gargalhada\ne disse: já conheci\nque estás enamorada\n\nChamava ao pé da escada\ndona Jovita Feitosa:\nmeninas, desçam dai",
+   "acabem com esta prosa\nos cantadores estão chamando\npor Zulmira e Sinforosa\n\nCom pouco as duas moças\njá brilhavam no salão\na cada um dos cantadores\nderam o seu patacão\nnos tamboretes da sala\nforam tomar posição\n\nSinforosa foi sentar-se\nde frente com Zé Garcia\ne o olhar de donzela\nsomente se dirigia\npara o moço do Seridó\nque tambem correspondia\n\nFinalmente no outro dia\na Zulmirinha Feitosa\nfoi ao quarto do Garcia\njunto com a Sinforosa\ntomar um livro emprestado\nque ensina cena amorosa\n\nO pessoal do banquete\njá havia se retirado\nos velhos donos da casa\nforam descansar do enfado\nnessa hora foi Garcia\npelas moças visitado\n\nGarcia dizia às moças:\ntodo meu contentamento\né em dona Sinforosa\nimagem do meu pensamento\naproveitemos a hora\najustemos um casamento",
+   "Sinforosa respondeu:\no senhor é um rapaz famoso\nmas para casar comigo\neu acho muito custoso\nsomente porque papai\né um homem perigoso\n\n--Meu pai governa aqui\num bando de cangaceiro\ne possui vinte fazendas\né orgulhoso em dinheiro\ntem um negro que adivinha\né macumba e feiticeiro\n\n--O senhor casa comigo\nvisto ser rapaz solteiro\nse tiver muita coragem\ncavalo bom e dinheiro\npara fugirmos daqui\ne correr um mês inteiro\n\nRespondeu-lhe Zé Garcia:\neu sou homem toda hora\nnão tenho medo de nada\nquero é saber da senhora\nse quiser casar comigo\nvamos do Piauí embora\n\n--Eu tenho muita vontade\nlhe digo de coração\nquando arrumar os cavalos\no dinheiro no matulão\nfugiremos do Piauí\na bem de nossa união",
+   "(21]\n\nDesde ai se combinaram\nque Sinforosa fugia\num noivo para Zulmira\nmuito breve aparecia\npois Zulmira se casava\ncom o irmão de Zé Garcia\n\nQuem tinha cavalos bons\nGarcia ia comprá-los\ne de vinte em vinte léguas\ndeixava cinco cavalos\npra no dia que fugissem\nninguem poder mais pegá-los\n\nGarcia veio ao Seridó\ndeixou a preparação\nfez uma sociedade\ncom Lourival, seu irmão\nsubiram ao Piauí\ncomprar gado no sertão\n\nOs Garcias no Piauí\nfizeram logo um contrato\ncomprando toda boiada\ndo coronel Cincinato\ncomeçou a descer gado\ncomprado muito barato\n\nA vaqueirama no campo\nno maior divertimento\narrebanhando o gado\ne fazendo ajuntamento\nos Garcias tomando nota\ne fazendo o pagamento",
+   "Na fazenda do Feitosa\nhavia apartação\nZé Garcia no cavalo\nque pegou o barbatão\ndeu muita queda em garrote\nnaquela vadeação\n\nNesse dia combinaram\nGarcia mais Sinforosa\ne o seu irmão Lourival\nraptar Zulmira Feitosa\ndo sábado para o domingo\nfugida bem temerosa\n\nSinforosa disse aos Garcias:\nnão tenho que avisá-los\nesperem atrás do curral\njá prontos com os cavalos\nque saio com Zulmirinha\nna primeira voz dos galos\n\nNo ponto estavam os Garcias\ncantaram os galos na hora\nSinforosa e Zulmira\nà meia-noite sairam fora\ne disseram aos Garcias:\nfujamos, vamos embora\n\nZé Garcia tomou conta\nda donzela Sinforosa\nLourival pegou na mão\nde Zulmirinha Feitosa\ndisseram: adeus, Piauí\nterra de moça formosa!",
+   "Amanheceu o domingo\nem casa de Miguel Feitosa\nnão foram vistos os Garcias\nZulmirinha e Sinforosa\ndisseram: estão dormindo\nmocidade preguiçosa!\n\nAs nove horas do dia\no almoço estava botado\nforam chamar os Garcias\no quarto estava fechado\nJovita subiu ao sótão\nestava desocupado\n\nDona Jovita desceu\ndo sótão muito vexada\nperguntou: homem queda\na nossa filha estimada?\nZulmirinha foi embora\njunto com nossa afilhada\n\nFeitosa apitou no búzio\nmandou levar um recado\nao compadre Cincinato\ndizendo: fique informado\nque nossas filhas fugiram\nvão em busca doutro Estado\n\nO coronel Cincinato\ndistribuiu armamento\narmou 50 capangas\nmarchou logo em seguimento\npara casa do Feitosa\nque era um sanguinolento",
+   "Formaram 60 jagunços\nna casa do capitão\npara montarem a cavalo\ncom armas e munição\ndisseram: é uma guerra\nque vai haver no sertão\n\nDisse Chico Banda-Fora:\nnão creio nessa vantagem\nporque o José Garcia\ntem muito plano e coragem\neu já sei que esse povo\nvai é perder a viagem\n\n--Eu fui atrás do Garcia\nna pega do barbatão\nmais Juvêncio Parnaiba\ne Manoel Gavião\nGarcia quase nos mata\ne não tivemos razão\n\nO negro de Cincinato\nfez mesa de bruxaria\ndisse: eu acho bem custoso\nse pegar o Zé Garcia\njá vão com 23 léguas\npassando uma travessia\n\n--As duas moças montadas\nem cavalos de silhão\num negro com uma carga\nde baú e matulão\nSinforosa vai no cavalo\nque pegou o barbatão",
+   "O sol estava se pondo\no crepúsculo ainda fora\nos 2 chefes se vexaram\ndizendo: vamos embora\nos Garcias já vão longe\nmas eles nos pagam agora\n\nE seguiram em tôda carreira\nos chefes se adiantando\nalguns montados a jumentos\nos burros se acuando\naqui, ali demoravam\nuns pelos outros esperando\n\nCincinato e o Feitosa\nem sua perseguição\nnas partes aonde passavam\npediam informação\nde 2 rapazes e duas moças\nque fugiram do sertão\n\nPassaram no Araripe\nem casa dum fazendeiro\nà noite estavam hospedados\ntiveram melhor roteiro\ndos rapazes e das moças\ne do negro bagageiro\n\nLhes disse a dona da casa:\nsenhor capitão Feitosa\naqui dormiram duas moças\nZulmirinha e Sinforosa\nderam presentes a meus filhos\njá vi mocinhas mimosas!",
+   "[26)\n\n--Os moços se pareciam\ndisseram que eram irmãos\na cada uma das crianças\neles deram um patacão\nforam casar no Seridó\ndepois voltam ao sertão\n\n--Sairam ontem daqui\nquando amanheceu o dia\nas moças mudaram de roupa\nvestiram a montaria\ndeixaram cinco cavalos\npor ordem de Zé Garcia\n\nDisse o coronel Cincinato:\nlevantemos o acampamento\ndevemos à toda pressa\nbotar logo impedimento\nse não os Garcias casam\nsem darmos um conhecimento\n\nOs Garcias em Cajazeiras\nfizeram logo uma ação\nchegaram aos pés do padre\ndespejaram um matulão\nque estava cheio de dinheiro\nvoando as notas no chão\n\nO padre disse: meninos\npara que tanto dinheiro?\nse tem negócio comigo\ndigam o motivo primeiro!\nde onde vêm essas moças\nfugindo assim tão ligeiro?!",
+   "[27)\n\nRespondeu José Garcia:\neu fui com o meu irmão\nao Piauí comprar gado\nque é nossa transação\nlá raptamos estas moças\nda casa do capitão\n\n--Atrás vem o coronel\njunto com o capitão\npara tomarem as filhas\ne nos fazer perseguição\nrapaz por moça bonita\nem velho passa lição\n\nDisse o padre: contem comigo\neu ajudo a dar o nó\ne sigo com os senhores\nno rumo do Caicó\nvou fazer os casamentos\nlá mesmo no Seridó\n\nEntão mudaram os cavalos\nconforme quis Zé Garcia\nselaram outro cavalo\ndo padre da freguezia\nseguiram com o vigário\ncresceu mais a companhia\n\nOs jagunços de Feitosa\ne do coronel Cincinato\nficaram em Morro Dourado\nescondidos pelo mato\nsó com medo de trezentos\ncapangas de Viriato",
+   "Cincinato e o Feitosa\npassaram em Mangabeiras\njá iam sem os capangas\npassaram em nossas ribeiras\nperguntaram pelo padre\nda cidade de Cajazeiras\n\nDisseram que o vigário\ntinha saido há 3 dias\nem viagem ao Seridó\ncurar noutras freguezias\npara fazer casamentos\nna fazenda dos Garcias\n\nOs chefes do Piauí\nperderam a valentia\nao chegar na fazenda\ndo tenente João Garcia\npois encontraram as filhas\njá casadas nesse dia\n\nSinforosa e Zulmirinha\ntrajaram véus e capelas\ntodo mundo contemplava\nas belezas das donzelas\nseus noivos permaneciam\nsentados juntinho delas\n\nCincinato e o Feitosa\nquando entraram no salão\nas filhas se ajoelharam\npara tomar-lhes a benção\ne eles abençoaram\nas filhas, de coração",
+   "Cincinato e o Feitosa\nfalaram amigavelmente\nabraçaram seus 2 genros\nde acordo com o tenente\ndizendo: nossas filhinhas\ncasaram decentemente\n\nEstava um rapaz loiro\npoeta novo e letrado\ncom u'a viola de duas bôcas\ncantando discurso rimado\nera Hugulino do Sabugi\nfelicitando os noivados\n\nFiguravam nessa festa\nos 3 homens de patente\no coronel Cincinato\no Feitosa e o tenente\ncontinuou o banquete\nnaquele salão decente\n\nZulmirinha e Sinforosa\ndepois da festa acabada\ncada uma tomou conta\nde uma casa arrumada\nvizinha uma da outra\nna aliança acostumada\n\nFeitosa mais Cincinato\ndepois de bem descansados\nem casa de suas filhas\nestavam determinados\nregressaram ao Piauí\nalegres e consolados",
+   "O Coronel Cincinato\ne o capitão Feitosa\nmandaram toda herança\nde Zulmira e Sinforosa\ncontinuou dos Garcias\na familia numerosa\n\nNum bebedor de animais\nse achava Zé Garcia\ntrepado numa oiticica\nduma ramagem sombria\nmetido entre as folhas\nque debaixo ninguem via\n\nA filha do Militão\nchegou com um debochado\ndebaixo da oiticica\nse sentaram sem cuidado\nsem saber que o Garcia\nse achava ali trepado\n\nDisse Francisca Ramel:\nJoaquim, tenha sentimento\nestou engordando a força\no meu bucho em crescimento\nse meu pai souber se zanga\nme peça em casamento\n\n--Tu tens que casar comigo\nsabes que sou tua prima\nlevantei falso a Garcia\nmas você não me estima\nquem sabe que estou grávida\né quem está lá em cima",
+   "--Vagabunda sem-vergonha!\n(gritou logo Zé Garcia)\neu não sei de tuas misérias\nque há tempo escondias\neu vou desoarar teu pai\ncom a tua patifaria!\n\nFugiu Francisa Ramel\nem busca duma camarada\nchegando em Caicó\nficou em casa alugada\ne o Militão foi prêso\npor fazer muita zuada\n\nEntão correu a noticia\nque Zé Garcia raptou\numa moça do Piauí\ngrande trabalho passou\nchegando no Seridó\nà toda pressa casou\n\nO seu irmão Lourival\nconduziu na mesma emprêsa\numa filha do Feitosa\nadmirava a riqueza\ndessas moças que encheram\no Seridó de beleza\n\nO Militão cangaceiro\nque já era intrigado\nsabendo que Zé Garcia\nagora estava casado\ngarantiu que ia matá-lo\nconforme tinha jurado",
+   "Dizia o Militão:\npois o tenente Garcia\nquer ser melhor do que eu\nem dinheiro e fidalguia\nmas eu sou um cangaceiro\nrespeitado em valentia\n\n--Eu posso bater nos peitos\nque sou cangaceiro honrado\nnão me lembro mais da conta\ndas surras que tenho dado\nem branco dos olhos azuis\nem meus pés ajoelhado\n\n--Eu vou fazer tal barulho\ncorre o povo, a noiva chora\ne eu mato Zé Garcia\nde chicote e palmatória\ne me monto no tenente\nrasgo-lhe o bucho de espora\n\n--Depois queimo-lhe a casa\ntoco fogo no algodão\no Garcia que escapar\nfica com essa lição\nnunca mais enjeitará\noutra filha de Militão\n\nÀs 5 horas da manhã\nquando amanheceu o dia\nchegava um portador\npara o tenente Garcia\nprevenir a sua casa\nporque de nada sabia",
+   "Zé Garcia --33--\n\n--Senhor tenente Garcia\nsó venho lhe avisar\n(assim disse o cavaleiro)\nMilitão vem lhe matar\nestá juntando capangas\npara vir lhe atacar\n\n--Vem queimar a sua casa\ncom o paiol de algodão\nacabar com os Garcias\né tôda sua intenção\no senhor não facilite\ncom o cabra Militão\n\nEntão disse Zé Garcia:\npai, me entregue a questão\nque à noite vou cercar\na casa de Militão\nele tem que vir nas cordas\nporque é um valentão\n\nÀs 8 horas da noite\ngalopava Zé Garcia\ncom 9 homens dispostos\narmados a fuzilaria\nencontraram Militão\ndescuidado sem espia\n\nQuando ocultaram os cavalos\nforam se aproximando\nviram o grupo de bandidos\nno terreiro vadeando\nos bacamartes encostados\ne numa viola tocando",
+   "Uma descarga tremenda\nos bandidos receberam\ngritaram: chegou a tropa!..\ndeixaram as armas e correram\nseguiram em busca da serra\nnas grutas se esconderam\n\nMilitão não quis correr\njá ferido numa mão\nZé Garcia pegou-o\nbateu com ele no chão\ne gritou: tragam as cordas\namarrem este ladrão!\n\nO Militão quando se viu\nprêso por um intrigado\ninda quis se estribuchar\nmas já estava amarrado\nGarcia deu-lhe uma surra\nficou ele acomodado\n\nGarcia disse: bandido\ntu querias dar-me fim?\ntua filha é parceira\ndo cangaceiro Joaquim\ne eu ia misturar-me\ncom familia assim ruim?\n\n--Vou dar-te por despedida\nmais uma surra de peia\nte despede da cachaça\ndo roubo da casa alheia\ndiz adeus ao sertão\nque vais morar na cadeia",
+   "Militão foi amarrado\nlevando muito fação\nchegaram no Seridó\no botaram na prisão\nali findou os seus dias\no bandido Militão\n\nCom 2 anos, Zé Garcia\ntomou a resolução\nde subir ao Piauí\ncom Lourival seu irmão\npra visitar os seus sogros\nera própria a ocasião\n\nSinforosa e Zulmirinha\nse abraçaram de contentes\nporque iam ver seus pais\ne visitar sua gente\nna terra onde nasceram\npara o lado do Poente\n\nPartiram então os Garcias\ncom o seu acampamento\nchegaram em Cajazeiras\njá tinham conhecimento\ndormiram na casa do padre\nque fêz os seus casamentos\n\nEram 10 do mês de junho\nhavia leite e coalhada\nde manhã tomaram café\nentão veio a cavalgada\npreparou-se as montarias\npara seguirem jornada",
+   "Se despediram do padre\ncom abraço e apêrto de mão\nseguiram a largos trotes\nGarcia disse ao irmão:\nvamos gozar no Piauí\numa noite de S. João\n\nAvançaram até chegar\nno ponto mais desejado\nnas margens do Parnaiba\nonde se cria mais gado\npegaram Miguel Feitosa\nem casa bem descuidado\n\nA chegado dos Garcias\nfoi uma recepção\ncontinuou o banquete\naté noite de S. João\nCincinato e o Feitosa\ngozando satisfação\n\nEntrando o mês de julho\nforam arrebanhar o gado\nescolhendo bois de era\ne deixando encurralados\ne os Garcias comprando\npois estavam acostumados\n\nLourival e Zulmirinha\nficaram com o Feitosa\nem casa de Cincinato\nficou dona Sinforosa\ne Zé Garcia desceu\ncom boiada volumosa",
+   "José Garcia baixou\ncom o gado pela estrada\nchegou em Campina Grande\nvendeu a sua boiada\nvoltou para o Piauí\nver sua espôsa adorada\n\nJosé Garcia passando\nem um deserto arriscado\nsairam 3 cangaceiros\no moço estava emboscado\no Garcia estava só\nagora ia ser roubado\n\n--Ou o dinheiro ou a vida!\nabra logo o matulão.\nacrescentou um bandido:\na minha opinião\né que se matarmos ele\nvamos ter perseguição\n\nZé Garcia respondeu:\nnão faço historia comprida\nvou entregar o dinheiro\nmas não roubem minha vida;\n--Você morre! disse um\nmatar é nossa medida\n\n--Zé Garcia inda disse:\npois visto eu ser cristão\ndesejo me confessar\nme ouçam de confissão\ne perdoem meus pecados\nconforme a religião",
+   "Um cangaceiro enxerido\ndisse: então pode rezar\neu posso servir de padre\na fim de lhe confessar;\nvamos, conte seus pecados\neu saberei perdoar\n\n--Aqui não, disse o Garcia\nme confesse ali no mato\npecado alheio tem segredo\nvisto a fineza do ato;\n--Vamos logo: disse ele\nconfesso muito barato\n\nGarcia disse ao ladrão:\naqui vamos concordar\neu lhe dou 60 contos\nvocê vai negociar\nmatemos aqueles sujeitos\nque eu só quero escapar\n\n--Você com 60 contos\npara viver ter dinheiro\nvai ser um negociante\naté no Rio de Janeiro\nmelhor ser um homem sério\ndo que ser um cangaceiro\n\nDisse o bandido: está certo;\ne voltou emparelhado\no ladrão sempre dizendo:\no homem está confessado:\nai ouviu-se dois tiros\ncada um foi fuzilado",
+   "Então disse Zé Garcia:\nouça outra confissão\neu tinha 3 inimigos\ndois estão mortos no chão\nagora só resta um\nsegure o punhal na mão\n\nO cangaceiro gritou:\nvocê quis me enganar!\nZé Garcia respondeu-lhe:\neu não vivo de matar\nquando a sorte me obriga\neu luto para escapar\n\nSe travaram nos punhais\ncombate muito ligeiro\nZé Garcia apunhalou\nos braços do cangaceiro\ne disse depois: ladrão\ntu não roubas meu dinheiro\n\nBotou-lhe o pé no pescoço\no bandido não fêz ação\ndisse: estou acostumado\na assinar barbatão\nvou deixar o meu sinal\nnas orelhas deste ladrão\n\nO ladrão disse: não queira\ndesgraçar-me deste jeito!\nGarcia lhe respondeu:\nvocê perdeu o direito:\nlhe fêz o que bem queria\ndizendo: estou satisfeito",
+   "O Garcia se montou\ncontinuou galopando\ndeixou no meio da estrada\num roubador praguejando\ncom 2 cadáveres de lado\nos urubus festejando\n\nDepois do mês de S. João\nGarcia fêz despedida\nvoltando do Piauí\ncom sua espôsa querida\nLourival e Zulmirinha\nhouve choro na partida\n\nE depois um aleijado\nde porta em porta pedia\nquem lhe dava uma esmola\nadmirado dizia:\nas suas orelhas têm\no sinal de Zé Garcia!\n\nRespondia o ex-cangaceiro:\neu mesmo fui o culpado\nnas matas do Ceará\nZé Garcia foi cercado\nmorreram meus companheiros\ne eu escapei aleijado\n\nContinuou Zé Garcia\nem S. João do Sabugi\nde ano em ano visitava\nos campos do Piauí\ncomo topador de touro\noutro igual não tinha ali\n\nFIM"
+  ],
+  "category": "Cordel",
+  "audioFile": "audio/historia-do-valente-sertanejo-ze-garcia.mp3",
+  "audioDuration": 3210.816,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 61.68
+   },
+   {
+    "title": "Parte 2",
+    "start": 61.68,
+    "duration": 84.576
+   },
+   {
+    "title": "Parte 3",
+    "start": 146.256,
+    "duration": 83.28
+   },
+   {
+    "title": "Parte 4",
+    "start": 229.536,
+    "duration": 83.832
+   },
+   {
+    "title": "Parte 5",
+    "start": 313.368,
+    "duration": 84.48
+   },
+   {
+    "title": "Parte 6",
+    "start": 397.848,
+    "duration": 83.328
+   },
+   {
+    "title": "Parte 7",
+    "start": 481.176,
+    "duration": 84.24
+   },
+   {
+    "title": "Parte 8",
+    "start": 565.416,
+    "duration": 82.776
+   },
+   {
+    "title": "Parte 9",
+    "start": 648.192,
+    "duration": 83.784
+   },
+   {
+    "title": "Parte 10",
+    "start": 731.976,
+    "duration": 84.456
+   },
+   {
+    "title": "Parte 11",
+    "start": 816.432,
+    "duration": 82.632
+   },
+   {
+    "title": "Parte 12",
+    "start": 899.064,
+    "duration": 84.192
+   },
+   {
+    "title": "Parte 13",
+    "start": 983.256,
+    "duration": 85.056
+   },
+   {
+    "title": "Parte 14",
+    "start": 1068.312,
+    "duration": 85.584
+   },
+   {
+    "title": "Parte 15",
+    "start": 1153.896,
+    "duration": 82.92
+   },
+   {
+    "title": "Parte 16",
+    "start": 1236.816,
+    "duration": 85.728
+   },
+   {
+    "title": "Parte 17",
+    "start": 1322.544,
+    "duration": 83.904
+   },
+   {
+    "title": "Parte 18",
+    "start": 1406.448,
+    "duration": 85.68
+   },
+   {
+    "title": "Parte 19",
+    "start": 1492.128,
+    "duration": 85.296
+   },
+   {
+    "title": "Parte 20",
+    "start": 1577.424,
+    "duration": 75.84
+   },
+   {
+    "title": "Parte 21",
+    "start": 1653.264,
+    "duration": 77.928
+   },
+   {
+    "title": "Parte 22",
+    "start": 1731.192,
+    "duration": 79.2
+   },
+   {
+    "title": "Parte 23",
+    "start": 1810.392,
+    "duration": 78.192
+   },
+   {
+    "title": "Parte 24",
+    "start": 1888.584,
+    "duration": 77.088
+   },
+   {
+    "title": "Parte 25",
+    "start": 1965.672,
+    "duration": 80.112
+   },
+   {
+    "title": "Parte 26",
+    "start": 2045.784,
+    "duration": 81.048
+   },
+   {
+    "title": "Parte 27",
+    "start": 2126.832,
+    "duration": 78.696
+   },
+   {
+    "title": "Parte 28",
+    "start": 2205.528,
+    "duration": 78.312
+   },
+   {
+    "title": "Parte 29",
+    "start": 2283.84,
+    "duration": 78.912
+   },
+   {
+    "title": "Parte 30",
+    "start": 2362.752,
+    "duration": 76.92
+   },
+   {
+    "title": "Parte 31",
+    "start": 2439.672,
+    "duration": 75.576
+   },
+   {
+    "title": "Parte 32",
+    "start": 2515.248,
+    "duration": 75.552
+   },
+   {
+    "title": "Parte 33",
+    "start": 2590.8,
+    "duration": 78.672
+   },
+   {
+    "title": "Parte 34",
+    "start": 2669.472,
+    "duration": 76.848
+   },
+   {
+    "title": "Parte 35",
+    "start": 2746.32,
+    "duration": 77.088
+   },
+   {
+    "title": "Parte 36",
+    "start": 2823.408,
+    "duration": 76.584
+   },
+   {
+    "title": "Parte 37",
+    "start": 2899.992,
+    "duration": 76.896
+   },
+   {
+    "title": "Parte 38",
+    "start": 2976.888,
+    "duration": 78.288
+   },
+   {
+    "title": "Parte 39",
+    "start": 3055.176,
+    "duration": 77.976
+   },
+   {
+    "title": "Parte 40",
+    "start": 3133.152,
+    "duration": 77.664
+   }
+  ]
+ },
+ {
+  "id": "historia-de-zezinho-e-mariquinha",
+  "title": "História de Zezinho e Mariquinha",
+  "author": "Silvino Pirauá de Lima",
+  "cover": "cover-historia-de-zezinho-e-mariquinha.jpg",
+  "description": "Romance de cordel de Silvino Pirauá de Lima (1848–1913): o amor de Zezinho, filho do sapateiro pobre, e Mariquinha, filha do homem mais rico da cidade, barrado pela diferença de fortuna até o fim trágico. 125 sextilhas transcritas visualmente da reimpressão Luzeiro de 1974, ortografia original.",
+  "source": "Domínio público — autor falecido em 1913; transcrição visual integral do scan da reimpressão Coleção Luzeiro (São Paulo, 1974)",
+  "sourceUrl": "https://drive.google.com/uc?id=1wNxm4pT0TrNBPQo_i1IIhwDqFakku6qv&export=download",
+  "pages": [
+   "Vou contar aos bons leitores\numa história mui distinta;\nquero contar a verdade,\nse não for quem me desminta:\nno coração de quem ama\numa amizade o que pinta.\n\nHavia em uma cidade\num homem de muita riqueza,\ne perto dele morava\num pobre por natureza —\ntanto tinha um de rico,\ncomo o outro tinha de pobreza.\n\nEsse homem era rico,\nsenhor de muitos milhões,\ndeterminava a cidade\nem muitas repartições,\nafinal satisfazia\ntodas as suas paixões.\n\nO pobre do sapateiro\nnão possuía riqueza,\nvivia de sua arte\nno estado de pobreza,\nmas o pouco que ganhava\ndava prá sua despesa.\n\nO rico não tinha filhos,\napenas uma filhinha,\ncomo era filha única\ndo sobrado era rainha,\nera chamada Maria,\ntratavam por Mariquinha.\n\nLhe botaram este apelido\npor sua delicadeza,\npelo seu porte elegante,\nsua graça e singeleza.\nApesar da pouca idade,\nera um mimo de beleza.",
+   "Com oito anos de idade\nera rainha das flores,\nse comparava uma santa\nno meio dos pecadores,\no seu riso recordava\nsublimes juras de amores.\n\nO pobre do sapateiro,\ncom o seu viver pobrezinho,\nalém de ter muitos filhos\ntinha um pequenininho,\nque chamavam de José\ne tratavam por Zezinho.\n\nEsse era um bom menino\npor obra da Providência,\napesar de ser tão novo\ntinha rara inteligência,\no seu pai se orgulhava\npor ver sua sapiência.\n\nEle ensinou a Zezinho\nler, escrever e contar,\ncom nove anos de idade\njá sabia bem falar,\npois é um dever sagrado\nos pais aos filhos educar.\n\nO rico também mandou\nensinar a Mariquinha,\ndeu-lhe logo uma criada\npara não andar sozinha\npelas ruas da cidade\nquando ia e quando vinha.\n\nE Zezinho todo dia\npor detrás a namorava,\nficava aguardando a hora\nprá ver quando ela passava,\nquando ia para a escola\nde longe lhe acompanhava.",
+   "Dizia ele consigo:\n— Maldigo a minha pobreza!\nSe eu fosse também rico,\ntambém teria nobreza\ne poderia andar junto\ndesta tão linda princesa!\n\nPorém como sou pequeno,\nnão poderei trabalhar\ne sem trabalhar não posso\nnessa luta triunfar!\nAssim o pobre Zezinho\nvia o tempo se passar.\n\nPorém no nosso destino\ntrazemos do nascimento\ne o futuro do homem\nninguém traz no pensamento:\neis que um dia Zezinho\nviu cumprido seu intento.\n\nUm dia em que Mariquinha\nfoi para a Universidade,\njunto com uma criada,\nambas da mesma idade,\nencontrou-se com Zezinho\ne consagraram amizade.\n\nIam já perto da aula,\nZezinho também seguia.\nEla olhando destraída,\nviu que Zezinho sorria,\npor aceno perguntava\nse queria companhia.\n\nPerguntou ela: — Quem é?\nRespondeu: — Sou seu vizinho.\nComo de fato que era,\npois morava bem pertinho.\nAté ali Mariquinha\nnão conhecia Zezinho.",
+   "Marcharam para a escola\nque a hora era chegada,\nà tarde voltaram juntos\naté ao pé da escada.\nTodos três eram pequenos,\nnão queria dizer nada.\n\nContinuaram andar juntos,\ntodos dois em companhia:\nse Mariquinha não fosse,\nZezinho também não ia,\nquando um tinha desgosto,\no outro também sentia.\n\nDe forma que os dois amantes\nconsagraram essa amisade:\nprestaram um juramento,\nconservaram sem maldade,\npois onde existe firmeza\nnão pode haver falsidade.\n\nConsagraram essa amizade\npara um ato muito fino:\nbem fez Cupido pintar\ncomo amor de menino —\nde menino vai crescendo,\nde homem toma destino.\n\nZezinho, com nove anos,\nsem conhecer o perigo,\nperguntou a Mariquinha:\n— Tu queres casar comigo?\nMariquinha respondeu:\n— Zezinho, eu caso contigo!\n\nPorém lhe disse Zezinho,\ncom relação à riqueza:\n— Mariquinha, tu és rica\nde dinheiro e de beleza —\neu acho muito custoso\ntu casares na pobreza!",
+   "Mariquinha respondeu:\n— Ser pobre não é vileza!\neu sou rica, tu és pobre —\neu sou a tua riqueza!\nO dinheiro compra tudo,\nporém não compra firmeza!\n\nAí lhe disse Zezinho:\n— Rico não casa com pobre!\nLhe respondeu Mariquinha:\n— Tu não possuis, mas és nobre!\nO coração de quem ama\nnão há dinheiro que dobre.\n\n— Zezinho, juro por Deus,\ncontra os gostos de meus pais,\nhei de casar-me contigo,\nsalvo se me \"enjeitais\",\npois aquilo que Deus fez,\nna terra ninguém desfaz.\n\nZezinho também lhe disse:\n— Juro por Deus do Bonfim:\nhei de casar-me contigo,\njá que amas tanto a mim.\nNão esperava que tu\nme amasses tanto assim!\n\nMariquinha, além de rica,\nera bela e educada,\na sua alma de criança\nfoi por Deus presenteada\nde candura e inocência,\na menina era prendada.\n\nMariquinha ficou moça,\nda escola se ausentou.\nEssa ausência prá Zezinho\nfoi seta que penetrou,\ncravando dois corações:\nmais amizade aumentou.",
+   "E Zezinho satisfeito,\nconsigo mesmo dizia\nque, dali a poucos anos,\num bom emprego acharia\ne a bela Mariquinha\na sua esposa seria.\n\nMas o homem pouco sabe\ndo seu destino traçado;\nna estrada do futuro\nnunca se sabe acertado:\nquando nos julgamos bem,\nsurge um golpe inesperado.\n\nUm dia em que Zezinho\nvoltava de um brinquedo,\nescreveu a Mariquinha.\nJá descobriu-se o segredo:\nse havia de ser mais tarde,\napareceu logo cedo.\n\nPor infelicidade,\nno outro dia cedinho,\na mãe da dita menina\nencontrou um bilhetinho\nna mala de sua filha,\ncom a firma de Zezinho.\n\nEla chamou a menina\nem particularidade:\n— Menina, vem me contar\na tua infelicidade.\nResponde o que te pergunto,\nsem que me negue a verdade!\n\nMariquinha respondeu,\nlhe perguntou: — O que quer?\nRespondo o que me pergunta,\nsalvo se eu não souber.\nGaranto que não lhe minto,\ndê o caso em que der.",
+   "A velha vendo a filha\nfalar-lhe tão positiva,\nlhe disse: — Estas palavras\nme faz ficar pensativa.\nEu vou contar a teu pai,\nque disso ninguém me priva.\n\nFoi a velha, disse ao velho:\n— Cuide de ser cavalheiro!\nOlhe que em nossa casa\nhá um caso traiçoeiro:\nMariquinha é namorada\ndo filho do sapateiro!\n\nMeu velho, ocultemos isso\nenquanto não se descobre.\nMariquinha é muito rica\ne aquele sujeito é pobre —\né desgraçada a família\nque se abate, sendo nobre!\n\nO velho ouviu a história,\nficou trêmulo de furor.\nChamou Mariquinha e disse:\n— Agora fui sabedor\nque andas te namorando\ncom um tipo conquistador!\n\nDisse ele a Mariquinha:\n— Como procedes assim?\ntu és a única herdeira\nduma riqueza sem fim —\nqueres casar com um pobre,\npéssimo, safado e ruim?!\n\n— Meu pai, dinheiro não paga\na firmeza de quem tem:\nEu nasci para Zezinho,\nZezinho prá mim também!\nSe eu não casar com ele,\nnão caso mais com ninguém!",
+   "O senhor também foi moço\ne conhece o coração:\neste órgão nos dirige\npara a glória ou perdição;\nele impera sobre o pobre,\nsobre o rico de milhão.\n\nPortanto só Deus impede\nde entregar meu carinho\nao filho do sapateiro,\ncoitado, tão pobrezinho!\nNão amarei outro homem,\nsó casarei com Zezinho!\n\nDisse o velho: — Vou prendê-lo!\nVeja o que determina:\nvou mandar interrogá-lo,\npara ver o que destina.\nVou botá-lo na marinha,\njá se acaba essa sina!\n\nDisse ela para o pai:\n— Meu pai, não acho decente!\nSe eu merecer castigo,\npor ser desobediente,\nsofra eu e não Zezinho,\nque ele está inocente!\n\nDisse o velho para ela:\n— É fraco seu pensamento:\nesteja inocente ou não,\neu digo, faço e sustento!\nHá de ser o seu castigo\nigual ao seu atrevimento!\n\nDisse isso e retirou-se,\nnada mais tendo a dizer.\nEla pegou uma pena,\ncomeçou a escrever,\nparticipando a Zezinho\no que devia fazer:",
+   "\"Zezinho, querido amante,\ncomeçou nosso sofrer!\nPeço-te saias de casa,\npois meu pai vai te prender.\nEle tem ódio de ti,\nJesus há de te valer.\n\nNosso amor foi descoberto,\ncom isso não me convenço.\nÀ noite, vem ao quintal,\nisso com cuidado imenso,\nque te darei o destino —\nhás de fazer o que penso\"\n\nChamou depressa a criada\ne disse: — Parta ligeiro,\nescondido de meu pai!\nNão deixe ver o roteiro\ne entregue esse bilhete\nao filho de sapateiro!\n\nZezinho leu o bilhete,\nficou muito aborrecido.\nQuis esperar o ricaço,\nmas lembrou-se do pedido\ne, quando o velho chegou,\nele já tinha saído.\n\nÀ meia-noite, Zezinho\nesperava a bem-amada,\nnisto chegou Mariquinha,\ntrêmula de medo e cansada,\nentregou cinqüenta contos\nnuma caixinha fechada.\n\nDisse ela: — Este dinheiro\né uma prova de firmeza.\nVai ganhar a tua vida,\nadquirir a riqueza —\ngasta com o necessário,\nveja, não caia em pobreza!",
+   "Retira-te para fora,\nZezinho, onde ninguém\nnão conheça a tua vida,\nse tu passas mal ou bem,\nque aqui fico esperando,\ncomo quem teve e não tem.\n\nZezinho se despediu\nde sua amante querida.\nEle pediu um abraço,\nela deu por despedida:\nse abraçaram em soluços,\nque quase perdem a vida.\n\nAmbos baixaram a vista,\num e outro soluçava;\ncom um profundo silêncio,\nnem um nem outro falava.\nVeja esses dois corações\nnessa hora como estavam!\n\nSe abraçaram em soluços;\ncom terna paixão infinda.\nPartiu Zezinho chorando,\nela ficou mais ainda —\nno presente estava a ida,\nno futuro estava a vinda.\n\nZezinho chegou em casa,\ndisse ao velho sapateiro\nque ia sair de casa\nprá correr o mundo inteiro\ne então, quando voltasse,\ntraria muito dinheiro.\n\nSeu pai deu consentimento,\nbotou-lhe feliz benção,\nrecomendou-lhe cautela\nfora de sua nação\ne, com lágrimas de ambos,\nse fez a separação.",
+   "Zezinho aí embarcou\nnum porto dessa cidade.\nSaltou em outro país\ncom muita felicidade,\nentrou com 50 contos\nem uma sociedade.\n\nComeçou para Zezinho\num viver atarefado:\njá fazia oito meses\nque ele tinha embarcado,\no dinheiro que levou\njá tinha o duplo aumentado.\n\nDe nove para dez anos,\nantes de dez completar,\nestava rico de milhões,\ncom três vapores no mar,\ncom todos três no seguro,\npara nenhum naufragar.\n\nApesar dessa fortuna,\nZezinho se lastimava:\nsó na meiga Mariquinha\no belo rapaz pensava,\npor não saber nem notícia\ndo que por lá se passava.\n\nDizia ele consigo:\n— Mariquinha ainda me ama?\nDepois desses anos todos,\nestará acesa a chama\nno peito dessa donzela,\nque meu coração reclama!?\n\nOh! Mariquinha querida!\nTu ainda vives, amor?\nOu já morreste, deixando\neu só carpindo esta dor?\nDez anos sem ter notícia!\nOh, quanto sou sofredor!",
+   "Oh! meu Deus, eu vos suplico,\nmostrai a minha querida\npelo menos em um sonho!\nMostrai-me se está com vida\ne se ainda me espera,\ndepois da minha partida!\n\nZezinho falava assim,\nmas logo se convencia\nque só regressando à pátria\nseu vexame abrandaria:\nveria então Mariquinha,\nque há muito tempo não via.\n\nReuniu todos os bens\ne decidiu-se a voltar,\npara ver sua querida,\nque não cessava de amar,\ne também a seus amigos\ne a seus pais visitar.\n\nZezinho já muito rico,\nestava bem satisfeito,\nmas tudo quando lucrou,\nfoi trabalho sem proveito,\nalém dum desgosto, outro —\nvamos tratar a respeito.\n\nDurante esses dez anos\nque Zezinho estava ausente,\no pai de sua querida\ntornou-se mais imprudente,\nprá fazer seu casamento\ncom um moço seu parente.\n\nMariquinha em casamento\ntodo mês era pedida,\nalém de não dar o sim,\nmostrava-se aborrecida\nsó em pensar em Zezinho —\nera um acabar de vida!",
+   "Um dia lhe disse o pai:\n— Sei que isso é presunção!\nSe não fizeres meus gostos,\neu não te boto a benção.\nEscolhe o que preferes:\na benção ou a maldição!\n\nTornou-lhe o pai a dizer:\n— Sei que estás apaixonada.\nSe não fizeres meus gostos,\nficas amaldiçoada\nde mim e de tua mãe,\ne da riqueza deserdada!\n\nFoi quando a mãe dela disse:\n— Sei que isso é tentação,\nmas deves compreender\nque o teu pai tem razão.\nSe o meu pedido for nulo,\neu te lanço a maldição!\n\nMariquinha, vendo isso,\ncontou com a perdição:\no que é daqueles filhos\nque dos pais não têm bênção?\nSendo mulher, parte fraca,\nconsiderou com razão.\n\nMariquinha refletiu,\nmuito triste respondeu:\n— Minha mãe, estou de acordo:\npara mim tudo morreu —\nprometo ouvir seus conselhos,\nSeu gosto será o meu.\n\nO velho ouvindo isso,\ncom grande contentamento,\ndisse sorrindo prá velha:\n— Eu vou já neste momento\nbotar banho, fazer convite\npro dia do casamento!",
+   "Mariquinha retirou-se,\ncom sentimento e saudade,\nchorando, pedindo a Deus,\ncomo pai de piedade,\nque a matasse a qualquer hora,\nque casar contra vontade.\n\nMariquinha, no seu quarto,\nmorrendo de agonia,\nchorando e pedindo a Deus,\nrogando à Virgem Maria,\nque Zezinho estava ausente\ne nada disso sabia.\n\nSentou os joelhos em terra:\n— Oh, meu Deus de piedade!\nNão consintais que meu pai\nme obrigue à falsidade,\npara que Zezinho saiba\ne conheça da verdade!\n\nZezinho, meu bem querido,\nnosso esforço foi baldado,\nnosso castelo de sonho\nfoi pelo vento açoitado,\njaz hoje por sobre a terra,\nem escombros transformado!\n\nZezinho meu, onde estás,\nque não vês o meu sofrer?\nQuisera que tu sonhasses,\npara poderes saber\nque meu amor, meus carinhos,\nvão a outro pertencer!\n\nQuantas juras nós fizemos,\nainda na flor da idade!\nQuantos projetos trocamos,\nprá nossa felicidade!\nHoje somos duas barcas,\nao sabor da tempestade!",
+   "Vem depressa, meu Zezinho,\nvem, que não suporto mais!\nVem tirar-me, meu amor,\ndas garras de Satanás!\nEm breve pertenço a outro,\npor capricho de meus pais!\n\nEsse dia foi chegado,\nMariquinha se casou.\nNo dia do casamento,\nZezinho desembarcou —\njá ela estava casada,\nquando Zezinho chegou.\n\nZezinho desembarcou\njunto com um camarada,\nparticipou a seu pai\na sua feliz chegada.\nEstava bem satisfeito,\nvisto não saber de nada.\n\nZezinho mandou dinheiro,\nque seu pai não possuía;\nele sempre tinha dinheiro,\nmas sendo em pouca quantia,\nnão dava prá festejar,\nnem banquetear um dia.\n\nQuando o sapateiro soube\ndo seu filho obediente,\npois já fazia dez anos\nque de si estava ausente,\nfoi tanto fogo no ar,\nque admirou muita gente.\n\nMariquinha, vendo os fogos,\nficou muito admirada:\na casa do sapateiro\nestava toda enfeitada,\npara saber o que havia,\nela mandou a criada.",
+   "A criada foi chegando,\no que primeiro avistou\nfoi Zezinho sorridente,\nque rindo a cumprimentou.\nVolta a criada e lhe diz:\n— Foi Zezinho que chegou!\n\n— Senhora, disse a criada,\na festa está imponente!\nO senhor Zezinho está\nradiante e contente!\nO sobrado está repleto\ndum povo nobre e decente!\n\nMariquinha, ouvindo isto,\nde dores ficou partida.\nCaiu com um acidente,\nque quase perdia a vida.\nComo já era casada,\nficou despersuadida.\n\nEla entrou para o quarto,\nescreveu o que passou-se,\ncomunicou a Zezinho\npor que motivo casou-se,\nmas estava como era:\no amor não acabou-se.\n\nDizia assim, mais ou menos,\na carta que ela escreveu:\n\"Oh, meu querido Zezinho!\nQue triste fado é o meu!\nQuase não tenho coragem\nde contar o que se deu.\n\nCasei-me com outro homem,\nfui traída pela sorte,\ne, se ainda não morri,\nnão foi porque seja forte —\nfoi meu pensamento em ti\nque venceu a própria morte!",
+   "O meu pai casou-me hoje,\nmassacrou meu coração\ne deixou-te desenganado,\njogou-te na solidão,\nmas calma, tem paciência,\ndomina tua paixão!\n\nTe amo ainda, Zezinho,\napesar deste ocorrido!\nEmbora que outro homem\ntenha se intrometido,\nmas, em minha consciência,\nsó tu és o meu marido!\n\nÀ noite, vem ao quintal,\nse ainda me tens amizade.\nDesejo ser sabedora\nde tua felicidade.\nTraz contigo a recompensa\ndesta minha falsidade\".\n\nMariquinha, muito pálida,\nsua criada chamou:\n— Leve isto a Zezinho,\nque ele sabe quem mandou!\nE foi com muito sigilo\nque a criada entregou.\n\nZezinho leu o bilhete,\nquis usar de violência;\nafinal, pediu a Deus\nque lhe desse resistência,\npara sofrer as angústias,\nsem faltar-lhe a paciência.\n\nPediu licença aos amigos,\nnão quis saber de mais nada!\nRecolheu-se ao seu quarto,\nsentindo a fronte agitada,\ne verteu amargo pranto,\npensando na sua amada.",
+   "Pensou ir na casa dela,\nsem dar valor mais à vida,\npegar o velho ricaço,\nque traiu sua querida,\ndar-lhe muitas punhaladas,\ndeixando o corpo em ferida.\n\nMas depois disse: — É verdade!\nO certo é me convencer\nque um ente tão sem sorte\ntira proveito em morrer!\nMandai-me, meu Deus, a morte —\nnão preciso mais viver!\n\nE, dizendo estas palavras,\no pobre rapaz, coitado,\nrolava sobre o seu leito\ncomo um alucinado.\nEra comovente ver-se\nZezinho naquele estado!\n\nSeu pai, prevendo um desfecho,\nministrou-lhe um bom calmante.\nEle abrandou mais um pouco\nsua sanha delirante.\nSeus amigos não deixaram\nficar sozinho um instante.\n\nPassou o resto do dia\nsem ter mais gosto consigo.\nÀ noite, foi ao portão,\nreceoso do perigo.\nMariquinha também foi,\nporém temendo o castigo.\n\nFoi chegando Mariquinha,\ndiz Zezinho: — Aqui estou eu!\nFoi lhe pedindo um abraço,\nela não fez dúvida, deu.\nE, nesse abraço, Zezinho\nnos braços dela morreu.",
+   "A morte daquele amante\ncausou admiração,\nserviu de pena e desgosto\nprá família do barão.\nA vida de Mariquinha,\nZezinho tinha na mão.\n\nZezinho ignorava\nde sua sorte infeliz,\nporém existe um ditado,\né um provérbio que diz:\n\"No mundo não há quem goze\no que a sorte não quis\".\n\nMariquinha, vendo isso,\nficou louca, sem sentido,\nvendo morrer desta forma\no seu amante querido,\nfoi relatar à criada\no que tinha acontecido.\n\n— Minha criada, vem ver\nque grande infeliz sou eu!\nZezinho, o meu amante,\nneste momento morreu,\ncom uma grande vertigem\ndum abraço que me deu!\n\nSaiu ela e a criada,\nconsiderando primeiro.\nPegaram Zezinho nos braços,\nfizeram isso ligeiro,\nforam botar na calçada\nda porta do sapateiro.\n\nQuando foi no outro dia,\nde manhã muito cedinho,\no criado abriu a porta\nfoi olhar bem de pertinho —\ntinha na calçada um morto,\nera seu patrão Zezinho.",
+   "Botaram-no em um sofá,\nretirando-o da calçada.\nTanta alegria que houve,\ntornou-se o prazer em nada.\nO morto tinha uma mão\naberta e outra fechada.\n\nEspalhou-se essa notícia,\ncausou admiração;\nfizeram uma junta médica,\nficaram em confusão —\no que queria dizer\no que tinha aquela mão?\n\nPresente estava uma velha,\ndisse: — Ninguém adivinha!\nEle morreu de um desgosto,\nde uma amizade que tinha —\nesta mão, que está fechada,\nsó quem abre é Mariquinha!\n\nO sapateiro, sabendo,\nsaiu com muito respeito,\nfoi ao sobrado do homem,\npediu com agrado e jeito,\ncontou o significado —\no que pediu foi aceito.\n\nO homem rico, ciente,\nveio com muito prazer,\njunto com a comitiva,\ntodos alegres prá ver.\nSó Mariquinha sabia\no que ia acontecer!\n\nVinham todos para ver,\nreunida a maioria,\ne viram Zezinho morto,\nno sofá onde jazia,\ne Mariquinha calada,\nporque de tudo sabia.",
+   "Reunida a maioria,\ngente de alta patente,\ndoutor, juiz de direito,\no sapateiro na frente,\nMariquinha, na chegada,\nseu ar ficou diferente.\n\nMariquinha foi chegando\ne disse com voz altiva:\n— Deus ama a quem lhe estima,\naborrece a quem se esquiva —\nmorramos nós como amantes,\nprá ver se a riqueza priva!\n\nZezinho, abre essa mão,\njá que morreste por mim!\nTu por mim te acabaste,\neu por ti devo ter fim!\nDisse isso, caiu morta —\nDeus determinou assim.\n\nOs velhos pais de Zezinho\nquase morrem de agonia.\nFoi um desgosto geral\npara quem o conhecia.\nQuem casou com Mariquinha,\nfoi quem ficou na \"forquia\".\n\nQuando a mãe de Mariquinha\nsoube o caso que se deu,\nmudou a feição do rosto,\nde repente enlouqueceu.\nA justiça tomou conta\nde tudo o que era seu.\n\nFIM"
+  ],
+  "category": "Cordel",
+  "audioFile": "audio/historia-de-zezinho-e-mariquinha.mp3",
+  "audioDuration": 1940.424,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 90.84
+   },
+   {
+    "title": "Parte 2",
+    "start": 90.84,
+    "duration": 90.6
+   },
+   {
+    "title": "Parte 3",
+    "start": 181.44,
+    "duration": 90.624
+   },
+   {
+    "title": "Parte 4",
+    "start": 272.064,
+    "duration": 92.904
+   },
+   {
+    "title": "Parte 5",
+    "start": 364.968,
+    "duration": 95.304
+   },
+   {
+    "title": "Parte 6",
+    "start": 460.272,
+    "duration": 90.816
+   },
+   {
+    "title": "Parte 7",
+    "start": 551.088,
+    "duration": 93.552
+   },
+   {
+    "title": "Parte 8",
+    "start": 644.64,
+    "duration": 91.824
+   },
+   {
+    "title": "Parte 9",
+    "start": 736.464,
+    "duration": 92.976
+   },
+   {
+    "title": "Parte 10",
+    "start": 829.44,
+    "duration": 93.216
+   },
+   {
+    "title": "Parte 11",
+    "start": 922.656,
+    "duration": 94.152
+   },
+   {
+    "title": "Parte 12",
+    "start": 1016.808,
+    "duration": 93.672
+   },
+   {
+    "title": "Parte 13",
+    "start": 1110.48,
+    "duration": 93.528
+   },
+   {
+    "title": "Parte 14",
+    "start": 1204.008,
+    "duration": 96.048
+   },
+   {
+    "title": "Parte 15",
+    "start": 1300.056,
+    "duration": 92.472
+   },
+   {
+    "title": "Parte 16",
+    "start": 1392.528,
+    "duration": 93.624
+   },
+   {
+    "title": "Parte 17",
+    "start": 1486.152,
+    "duration": 94.488
+   },
+   {
+    "title": "Parte 18",
+    "start": 1580.64,
+    "duration": 98.208
+   },
+   {
+    "title": "Parte 19",
+    "start": 1678.848,
+    "duration": 91.8
+   },
+   {
+    "title": "Parte 20",
+    "start": 1770.648,
+    "duration": 90.672
+   },
+   {
+    "title": "Parte 21",
+    "start": 1861.32,
+    "duration": 79.104
+   }
+  ]
+ },
+ {
+  "id": "as-quatro-orfas-de-portugal",
+  "title": "As Quatro Órfãs de Portugal ou O Valor da Honestidade",
+  "author": "João Melquíades Ferreira da Silva",
+  "cover": "cover-as-quatro-orfas-de-portugal.png",
+  "description": "Cordel de João Melquíades Ferreira da Silva: quatro irmãs órfãs de Lisboa vivem da costura sem abrir mão da união e da honestidade, até que a virtude de Maria é reconhecida pelo coronel mais rico da cidade. Transcrição visual integral, ortografia original da edição.",
+  "source": "Domínio público — autor falecido em 1933; transcrição visual integral do scan da edição",
+  "sourceUrl": "https://drive.google.com/uc?id=1K95_hrq01utNWdBON8YhCnA-BQtxx4tL&export=download",
+  "pages": [
+   "Na capital de Lisboa\nhavia uma união\nde quatro donzelas orfãs\nsem pai sem mãe irmão\nservindo a moça mais velha\ncomo mãe de criação\n\nVitalina era a mais velha\ne muito religiosa\nviviam de costuras\nnuma vida trabalhosa\nIsabel Francisca e Maria\ndada qual mais virtuosa\n\nVitalina adoeceu\nvendo que não escapava\nchamou logo as tres mocinhas\nque em seu poder criava\npara lhes dar um conselho\nque tanto necessitava\n\nDisse ela: minhas filhas\nvocês vivam sem questão\nsatisfeitas com a sorte\ntrabalhando pelo pão\nnada tendo peçam esmola\nmais não deixe esta união\n\nNo outro dia Vitalina\nestava no necroterio\nmais levou palma e capela\npara o chão do cemiterio\nno simbolo da virgindade\nde moça que tem criterio",
+   "As moças ficaram sós\npor causa do acabamento\nninguem lhes dava costuras\npara ganharem o sustento\ncomesaram a pessar fome\ncom pena e sofrimento\n\nQuando as moças não tinham\nmais nada para vender\neram três moças donzelas\nque não tinham o que comer\nsem lamentarem a sorte\njejuavam sem querer\n\nLutando assim pela vida\ncom tanta dificuldade\nperseguida pelos os homens\nmas guardando a virgindade\nquem sofre com paciencia\nDeus menda felicidade\n\nA fome ja era tanta\nque as moças Padeciam\nque botavam sal na agua\npor alimento bebiam\ne os homens sem caridade\na elas não protegiam\n\nMaria uma das moças\ndisse ainda não e assim\nse hei de morrer de fome\naqui mesmo levar fim\nvou procurar pelo mundo\nquem tome conta de mim",
+   "As otras duas pediram\nmaninha não vá embora\nvamos esperar mais tempo\nninguem sai daqui agora\nate chegar o socorro\nde Deus ou nossa Senhora\n\nMaria disse Manas\neu já estou resolvida\nvou ver se encontro 1 homem\nque me de roupa e comida\nhoje a noite eu vou embora\nque não sou esmorecida\n\nMaria arrumou a roupa\ne deixou anoitecer\no pedido das irmãs\nem nada quiz atender\nse despediu com a noite\ndizendo: vou me vender\n\nA noite está muito escura\nporem a moça seguia\nno oitão de uma igreja\num vulto lhe aparecia\no vulto era um padre\npegou na mão de Maria\n\nO padre disse: filhinha\nesta hora onde vais?\no que é que tu procura\nque daqui não passas mais\nvolta que tuas irmãs\nficaram chorando atraz",
+   "Padre porque sou pobre\numa orfã desvalida\nabandonei minhas irmãs\npara salvar minha vida\neu vou procurar um homem\nque me dê roupa e comida\n\nPorquanto a minha pobreza\nfaz vergonha eu lhe contar\ntodo dia em nossa casa\nnão tem que se almoçar\nhá tempo que eu não janto\neu vou dormir sem ceiar\n\nO padre disse: filhinha\ntu precisas de carridade\nentão me diz-se conheces\nna alta sociedade\nqual e o homem solteiro\nmeis rico desta cidade\n\nTem o coronel Paulino\nque é um moço solteiro\nnegociante na praça\ncapitalista e banqueiro\no governo deve a ele\ngrande soma de dinheiro\n\nO Padre tirou um lapis\nnum papel poz-se a escrever\ndirigindo um bilhetinho\nde a c rdo o seu saber\npara o coronel Palino\nesta questão resolver",
+   "O padre disse filhinha\nvolte e vá descançar\npor hoje lhe passa a fome\nnão precisa mais ceiar\nporque a sua pobreza\nagora vai-se acabar\n\nQuando o dia amanhecer\nva o bilh-te entregar\nao coronel Paulino\na quem eu mando levar\nespere pela resposta\nque ele tem que lhe dar\n\nMaria voltou a casa\nconforme o padre dizia\nas irmãs abriram a porta\ndisseram entra Maria\nse abraçaram todas trêz\nchorando de alegria\n\nQuando o dia amanheceu\nMaria no mesmo tino\nfoi levar o bilhetinho\nao coronel Paulino\npara saber da resposta\nqual será o seu destino\n\nNo armazem do Paulino\nestavam negociando\numa secção dos mais ricos\nsobre nogocio tratado\ne viram aquela mocinha\nque vinha se aproximando",
+   "Os homens se combinavam\ncada qual o mais ladino\nMaria interogou os\ncom seu termo femenino\nquem é aqui dos senhores\no grande coronel Paulino\n\nO coronel levantou-se\nchegou se para Maria\ndisse sou eu seu criado\nenquanto a moça dizia\ntrago este bilhetinho\npara vossa senhoria\n\nO bilhete lhe explicava\nhonradissimo coronel\ndê a esta moctnha\no valor deste papel\nporem pese-o na balança\nate chegar no fiel\n\nO coronel inda riu-se\ndizendo ora muito bem\nisto não á precisão\nque se ocupa ninguem\no peso deste papel\nsó Pesa igual um vintem\n\nO coronel pegou o bilhete\npoz na balança um tostão\nmas foi botando dinheiro\ncomo quem pesa algodão\na concha do bilhetinho\nsó Pesava para o chão",
+   "O coronel botou todo\no ouro que possuia\nbotou o dinheiro de papel\nque a balança não cabia\na concha do bilhetinho\nmais pesada não subia\n\nEle arredou o dinheiro\ne passou-se com o papel\na concha do bilhetinho\nsubiu e mostrou o fiel\nera a honra da donzela\nque valia o coronel\n\nO coronel disse moça\nvoce é misteriosa\nqual e a sua oração\nna vida religiosa?\neste bilhete foi feito\npor uma mão poderosa\n\nCoronel a minha mãe\nde creação me ensinava\nque S. Antonio é meu padrinho\ne a ele me em tregava\neu tomava a benção ao santo\na noite quando resava\n\nEntão a senhora diga-me\nquem fez este bilhetinho\ne foi feito em casa\npela mão de algum vizinho\nou então se é milagre\nqeu nasce de seu padrinho",
+   "Coronel eu esta noite\nde casa não havia saido\nno oitão de uma igreja\num padre desconhecido\nmandou-lhe este bilhetinho\nconforme vem dirigido\n\nO coronel baixou vista\ne disse quando pensou\nentão o bilhete foi\nSanto Antonio quem mandou\npra senhora casar comigo\ncomo o santo me pontou\n\nA senhora uma mocinha\nque vive em pobreza\nmas sua honra pesou\nmais que aminha riqueza\nno dia que nós casamos\nsomos iguais por natureza\n\nDesde ai coronel\ntomou conta de Maria\nconvidou os seus amigos\ncasou se no outro dia\nmandou ver as, duas orfãs\npara sua companhia\n\nFIM"
+  ],
+  "category": "Cordel",
+  "audioFile": "audio/as-quatro-orfas-de-portugal.mp3",
+  "audioDuration": 594.36,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 77.952
+   },
+   {
+    "title": "Parte 2",
+    "start": 77.952,
+    "duration": 77.76
+   },
+   {
+    "title": "Parte 3",
+    "start": 155.712,
+    "duration": 76.272
+   },
+   {
+    "title": "Parte 4",
+    "start": 231.984,
+    "duration": 75.552
+   },
+   {
+    "title": "Parte 5",
+    "start": 307.536,
+    "duration": 73.776
+   },
+   {
+    "title": "Parte 6",
+    "start": 381.312,
+    "duration": 75.408
+   },
+   {
+    "title": "Parte 7",
+    "start": 456.72,
+    "duration": 75.12
+   },
+   {
+    "title": "Parte 8",
+    "start": 531.84,
+    "duration": 62.52
+   }
+  ]
  }
 ];
