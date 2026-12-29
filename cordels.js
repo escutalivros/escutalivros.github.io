@@ -3822,5 +3822,69 @@ window.CORDELS = [
     "duration": 64.368
    }
   ]
+ },
+ {
+  "id": "uma-viagem-ao-ceu",
+  "title": "Uma Viagem ao Céu",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-uma-viagem-ao-ceu.png",
+  "description": "Cordel de Leandro Gomes de Barros (1865–1918): o vendeiro falido sobe ao céu com uma alma, é recebido por São Pedro, vê a horta maravilhosa do céu e recebe sementes de dinheiro, mas perde tudo por causa da sogra no purgatório. Transcrição visual integral da edição do acervo FCRB (FC-889), ortografia original mantida.",
+  "source": "Domínio público — transcrição visual integral do scan local da edição do acervo digital FCRB/RUBI (código FC-889 na capa), arquivo olinda-viagem-ao-ceu.pdf em cordel-src",
+  "sourceUrl": "",
+  "pages": [
+   "Uma vez eu era pobre\nvivia sempre atrazado\nbotei um negócio bom\nporém vendi-o fiado\num dia até emprestei\no livro do apurado.\n\nDei a balança de esmola\ne fiz lenha do balcão\ndesmanchei as prateleiras\nfiz delas um marquezão\nporém roubaram-me a cama\nfiquei dormindo no chão.\n\nEstava pensado na vida\ncomo havia de passar\nnão tinha mais um vintém\nnem jeito pra trabalhar\no marinheiro dá venda\nnão queria mais fiar.\n\nPus a mão sôbre a cabeça\nfiquei pensando na vida\nquando do lado do céu\nchegou uma alma perdida\nperguntou era o senhor\nque ai vendia bebida?",
+   "Eu disse que era eu mesmo\ne a venda estava quebrada\nmas se queria um pouquinho\nainda tinha guardada\nobra de uns 2 garrafões\nde aguardente imaculada.\n\nMe disse a alma: eu aceito\ne lhe agradeço eternamente\nporque moro no céu, mas lá\ninda não entra aguardente\nSão Pedro inda plantou cana\nporém perdeu a semente.\n\nBebeu obra de 3 contas\nficou muito satisfeita\ndisse: aguardente correta\nimaculada direita\nisso é o que chamo bebida\nessa aqui ninguém enjeita.\n\nPerguntei-lhe alma quem és?\ndisse ela: tua amiga\nvim te dizer que te mude\naqui não dá nem intriga\nquer ir para o céu comigo?\nlá é que se bota barriga.",
+   "E lá subi com a alma\nnum automóvel de vento\nentão a alma me mostrava\ntodo aquele movimento\nas maravilhas mais lindas\nque existe no firmamento.\n\nPassamos no purgatório\ntinha um pedreiro caiando\nmais adiante era o inferno\ntinha um diabo cantando\ne a alma de um ateu\nprêsa num tronco apanhando.\n\nAfinal cheguei no céu\na alma bateu na porta\ncom pouco chegou São Pedro\nque estava pela horta\nperguntou-lhe: esta pessoa\nainda é viva ou é morta?\n\nEntão a alma respondeu:\né viva, estava no mundo\nnão tinha de que viver\nestá feito um vagabundo\nlá quem não fôr bem sabido\npassa fome vive imundo.",
+   "São Pedro aí perguntou:\no mundo lá como vai?\neu aí disse: meu Santo\nlá, filho rouba do pai\nestá se vendo que o mundo\npor cima do povo cai.\n\nEu ainda levava um pouco\nda gostosa imaculada\ndei a ele e ele disse:\naguardente raciada!\ne aí me disse: entre\naqui não lhe falta nada.\n\nArrastou uma cadeira\ne mandou eu me sentar\nchamou um criado dele\ndisse: cuide em se arrumar\nvá lá dentro e diga a ama\nque bote um grande jantar.\n\nQuando acabei de jantar\no Santo me convidou\ndisse: vamos lá na horta\nfui, ele me mostrou\ncoisas que me admirava\ne tudo me embelezou.",
+   "Vi na horta de São Pedro\narvorêdos bem criados\ntinha pés de plantações\nque estavam carregados\npés de libras esterlinas\nque já estavam deitados.\n\nVi cêrca de queijo e prata\ne lagoa de coalhada\natoleiro de manteiga\nmata de carne guisada\nriacho de vinho do pôrto\nsó não tinha imaculada.\n\nPrata de quinhentos réis\neles lá chamam caipora\nbotavam trabalhadores\npara jogar tudo fora,\nesses niqueis de cruzados\nlá nascem de hora em hora.\n\nEntão São Pedro me disse:\nquero fazer-lhe presente\nquando você fôr embora\nvou lhe dar uma semente\nvocê mesma vai escolher\naquela mais excelente.\n\nDeu-me dez pés de dinheiro\nalguns querendo botar,\nfilhos de queijo do reino",
+   "já querendo safrejar.\nuns caroços de brilhante\npra eu na terra plantar.\n\nGalhos de libras esterlinas\ndeu-me cento e vinte pés\ndeu-me um saco de semente\nde cédulas de cem mil réis\ndeu-me maniva de prata\ne diamante umas dez.\n\nAí chamou Santa Bárbara\nesta veio com atenção\nSão Pedro aí disse a ela:\neu quero uma arrumação\neste moço quer voltar\narranje-lhe uma condução.\n\n— Bote cangalha num raio\ne a sela num trovão\nveja se arranja um corisco\npara ele levar na mão\nporque daqui para a terra\nexiste muito ladrão.\n\nEu desci do céu alegre\ncomigo não foi ninguém\npassei pelo purgatório\nouvi um barulho além\nera a velha minha sogra\nque dizia: eu vou também.",
+   "Eu lhe disse: minha sogra\neu não posso a conduzir\nela me disse: eu lhe mostro\nporque razão hei de ir\ne se não fôr apago o raio\nquero ver você seguir.\n\nNisso o raio se apagou\ndesmantelou-se o trovão\no corisco que trazia\nescapoliu-se da mão\ne tudo quanto eu trazia\ncaiu desta vez no chão.\n\nAí a velha voltou\nrogando praga e uivando\nquando entrou no purgatório\nfoi se mordendo e babando\ndizendo tudo de mim\nlançando fogo e falando\n\nBem dizia meu avô:\nsogra, nem depois de morta\nfede a carniça de corpo\na lingua da alma corta\nnão diz assim quem não viu\numa sogra em sua porta.",
+   "Eu vinha com isso tudo\nque o santo tinha me dado\nmas minha sogra apanhou\no diabo descuidado\nfiquei pior do que estava\nperdi o que tinha achado.\n\nE quando eu cheguei em casa\na mulher quase me come\nainda pegou um cacête\ne me chamou tanto nome\ne disse que eu casei com ela\npara matá-la de fome.\n\nSe não fôsse minha sogra\neu hoje estava arrumado,\nmas ela no purgatório\nachou tudo descuidado\nabriu a porta e danou-se\nveio deixar-me encaiporado.\n\nNunca mais voltei ao céu\npara falar com São Pedro\ne ainda mesmo que possa\nnão vou porque tenho mêdo\nposso encontrar minha sogra\ne vai de novo outro enrêdo"
+  ],
+  "audioFile": "audio/uma-viagem-ao-ceu.mp3",
+  "audioDuration": 510.672,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 60.048
+   },
+   {
+    "title": "Parte 2",
+    "start": 60.048,
+    "duration": 64.656
+   },
+   {
+    "title": "Parte 3",
+    "start": 124.704,
+    "duration": 61.8
+   },
+   {
+    "title": "Parte 4",
+    "start": 186.504,
+    "duration": 61.944
+   },
+   {
+    "title": "Parte 5",
+    "start": 248.448,
+    "duration": 69.192
+   },
+   {
+    "title": "Parte 6",
+    "start": 317.64,
+    "duration": 69.504
+   },
+   {
+    "title": "Parte 7",
+    "start": 387.144,
+    "duration": 62.016
+   },
+   {
+    "title": "Parte 8",
+    "start": 449.16,
+    "duration": 61.512
+   }
+  ]
  }
 ];
