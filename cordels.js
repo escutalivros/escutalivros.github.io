@@ -3172,5 +3172,49 @@ window.CORDELS = [
     "duration": 151.512
    }
   ]
+ },
+ {
+  "id": "genios-das-mulheres",
+  "title": "Gênios das Mulheres",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-genios-das-mulheres.png",
+  "description": "Poema satírico em décimas de Leandro Gomes de Barros (Recife, 1907, volume FCRB LC6046): o poeta diz que foi estudar a conduta feminina e descreve, com humor de época, os gênios das mulheres de cada idade e de cada tipo. Ortografia original de 1907 mantida.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:FCRB_LC6046_-_Genios_das_Mulheres.djvu",
+  "pages": [
+   "Leitor, eu fui estudar\nA conducta femenina\nEncontrei toda materia\nQue pode ter n'uma mina\nDescobri alguns brilhantes,\nRubin, chrystal, diamantes,\nPhosphoros em grande quantidade\nSalitre, enxôfre e carvão,\nA mulher no coração\nTem disso uma immensidade.\n\nA lingua é contaminada\nDe materia inflamaveis,\nDe muitos fluidos electricos\nE corpos desagradaveis,\nTem no peito um gavetão\nDeposito de engratidão,\nOdio, amor, e mau costume,\nNo pé do pulmão esquerdo\nTem um enorme torpêdo\nD'onde despara o ciume.\n\nTem na face duas joias\nDe um brilho diamantino\nMais bella de que a lua\nTão forte como o destino.\nNo peito, um subterranio\nE bem no centro do craneo\nUm motor, que é o juizo\nNos labios, o magnitismo\nQue atrae por um só riso\nO homem a qualquer abysmo.\n\nTem bem no pé da laringe\nUma valvula de amargura\nPor onde dispede a ira\nE entra a maldade pura\nEntão ao baço encostado\nTem um cofre preparado\nPara calculos de illudir,\nJunto do rin um deposito\nFormado ali a proposito\nPara a qualquer consumir.\n\nFoi o que pude estudar\nNeste genero de belleza\nA' muitas cousas occulta\nQue só sabe a natureza\nPorque vemos na historia\nA mulher como uma gloria\nE um pezadelo eterno—\nA mulher na illusão\nDe manhã é um verão\nDe tarde um tempo de inverno.\n\nNas jovens de quinze annos\nEncontrei facilidade,\nNas de dezoito e de vinte,\nFanatismo em amizade,;\nEncontrei nas de quarenta\nQuarenta e cinco e cincoenta,\nRaio, curisco, e truvão,\nTodas especies de drogas.\nTem se encontrados nas sogras\nCom pequena excepção.\n\nA mulher alva e pequena,\nDe olhar vivo, e ligeiro,\nEsta faz mais mêdo ao homem\nDo que trovão, em janeiro\nA morena magra e alta\nEssa se julga sem falta\nSendo a mais pecaminosa,\nEssas de um olhar zarolho\nDe uma bilidia no olho\nJesus! como é perigosa!\n\nEssas magras e bem pequenas\nDos cabellos mastigados\nO homem que a possuir\nTem os dias desgraçados\nE depois se for idosa!\nJesus! como é preguiçosa\nE damnada por enredo\nSe for uma alva e amarella\nO homem que tiver ella\nAbra o olho e tenha mêdo.\n\nUma d'essas se cazando\nCom homem magro e pequeno\nAs salivas d'elles juntas\nFormam o mais forte veneno\nE' peior do que sicuta\nPois tem fôrça absoluta\nE genio de satanaz\nCom esta especie de droga\nQuando umas d'essa for sogra\nFaça idéia ella o que faz."
+  ],
+  "audioFile": "audio/genios-das-mulheres.mp3",
+  "audioDuration": 242.16,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 242.16
+   }
+  ]
+ },
+ {
+  "id": "um-beijo-aspero",
+  "title": "Um Beijo Áspero",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-um-beijo-aspero.jpg",
+  "description": "Quadras humorísticas de Leandro Gomes de Barros (Recife, 1907, volume FCRB LC6046): o narrador conta que enjeitou Chiquinha em casamento por medo dos beijos dela, que deixam marca, e descreve os defeitos da moça sempre fechando com o refrão de que só não a pede em casamento porque teme um beijo dela. Ortografia original de 1907 mantida.",
+  "source": "Wikimedia Commons (scan FCRB/RUBI)",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:FCRB_LC6046_-_Genios_das_Mulheres.djvu",
+  "pages": [
+   "Beijos como os de Chiquinha\nQueira a Deus alguem encontre,\nSão beijos que deixam marca:\nQuem recebel-o se aprompte.\n\nElla uma vez deu-me um\nQue zanguei-me por causa d'ella\nElla vá dar no diabo\nOutro beijo egual aquelle.\n\nNo lado esquerdo do rosto\nCravou-lhe um agudo dente\nQue seria mais favoravel\nAs presas de uma serpente.\n\nEu fiquei desesperado!\nZanguei-me neste momento\nE foi devido a este beijo\nQue engeitei-a em casamento.\n\nFiquei massado com ella\nQuando vi o sangue sahir\nFui embora porque ella\nQuiz ainda repetir.\n\nO padrinho foi visital-a\nElla deu-lhe dois abraços\nQue vio-se o pobre velho\nPartido em quatro pedaços.\n\nUm dia deu ella um beijo\nEm uma sua camarada:\nTirou-lhe uma parte do rosto\nDeixou-a inutilisada.\n\nAssim mesmo ainda ha gente\nQue tem um grande desejo\nDe arriscar a propria vida\nE conseguir d'ella um beijo.\n\nEu sou um dos que confesso\nQue com toda esta amargura\nCreio que aquella bocca d'ella\nAinda é minha sepultura.\n\nElla não é lá bonita\nMas sempre tem um gracejo:\nSó não peço em casamento\nPorque temo d'ella um beijo.\n\nElla não é bem rosada\nNem tambem muito amarella:\nTem a côr como açafrôa\nOu então flor de marcelia.\n\nOs dentes são bem compridos.\nAs sombracêlhas ruidas\nOs beiços grossos e rachados\nCom seis ou oito feridas.\n\nMas com tudo isso mesmo\nNão deixo de amar a ella:\nSó não peço-a em casamento\nPorque temo os beijos della.\n\nElla é até muito myope\nSó tem o logar do nariz:\nAssim mesmo desta fórma\nSe julga muito feliz.\n\nSe não fosse vinte defeitos\nQue ella tem por natureza,\nTodo mundo que a visse\nAchava muita belleza.\n\nAssim mesmo sem cabello,\nDentusca, céga, amarella,\nSó não peço a em casamento\nPorque temo um beijo d'ella\n\nSoffre da gotta e asthmatico\nDe continuo uma erysipela;\nMuita sarna pelo corpo,\nAssim mesmo eu gosto d'ella.\n\nEu fechava os olhos a tudo\nE me casava com ella,\nNão faço este sacrificio\nPorque temo um beijo d'ella.\n\nO canto d'ella parece\nA voz de uma alma perdida,\nAssim mesmo desta forma\nTem bem gosto em sua vida."
+  ],
+  "audioFile": "audio/um-beijo-aspero.mp3",
+  "audioDuration": 203.256,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 203.256
+   }
+  ]
  }
 ];
