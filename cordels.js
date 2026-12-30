@@ -4366,5 +4366,119 @@ window.CORDELS = [
     "duration": 16.848
    }
   ]
+ },
+ {
+  "id": "a-mulher-na-rifa",
+  "title": "A Mulher na Rifa",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-a-mulher-na-rifa.png",
+  "description": "Sátira em sextilhas de Leandro Gomes de Barros (folheto de 1917): Joanna, viciada no jogo do bicho, empenha o marido João Molle numa venda para conseguir dinheiro — e ele, para se vingar e pagar o marinheiro, bota a própria mulher na rifa. Texto integral da edição de 1917, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1917 (Recife, venda na casa do autor, rua do Motocolombó, Afogados); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Leandro_Gomes_de_Barros_-_A_mulher_na_Rifa%3B_Vaccina_para_n%C3%A3o_ter_sogra%3B_Chromo_%281917%29.pdf",
+  "pages": [
+   "A MULHER NA RIFA\n\nO casamento hoje em dia\nQausi todo mundo o quer\nMuitos contemplam familia\nComo outra cousa qualquer\nA mulher empenha o marido\nO marido rifa a mulher.\n\nMarido é perna de banco\nSempre a mulher diz assim\nO marido diz tambem\nA mulher e o capim\nMorre um nascem mais dez\nInda mesmo em terra ruim.\n\nEu conheci um casal\nQue não éra desunido\nA mulher foi n'uma venda,\nLá empenhou o marido\nEile botou-a na rifa\nFoi um rolo desmedido.",
+   "Então a mulher dizia\nEmpenhei fiz muito bem\nEu só não quero empenhar\nE' o marido de alguem\nA gente se arremideia\nE' com aquillo que tem.\n\nTambem o marido disse\nMinha acção não foi mesquinha\nPrecisava de dinheiro\nOutro recurso não tinha\nNão joguei mulher alheia\nA que rifei era minha.\n\nInda recordo as lições\nQue meu bisavô me deu\nEssse sempre me dizia\nSó pegue no que for seu\nE eu não quero objecto\nQue dure mais do que eu.\n\nA mulher tambem dizia\nCasei a primeira vez\nMas se o fulano morrer\nCaso mais duas ou trez\nSe não faltar namorado\nSerei noiva todo mez",
+   "O marido diz tambem\nMulher é como roçado\nLimpa-se a primeira vez\nDepois do milho espigado\nA gente tira os caroços\nA palha bota-se ao gado.\n\nA mulher por outro lado\nDiz que marido e tamanco\nSó prestam emquanto são novos\nIsso é pensamento franco\nParte das mulheres dizem\nMarido é perna de banco.\n\nE quando o marido bébe\nE a mulher joga bicho\nElle bébe por pirraça\nElla joga por capricho\nAlguns trapos que teve um\nHão de guardal-os no lixo\n\nAguardente à um casal\nFaz um serviço de gancho,\nJogo de bicho tambem\nFaz o desgraça no rancho,\nAjuntando-se esses dois\nFaz um grande desarancho.",
+   "Esse tal jogo de bicho\nEu conheço elle quem é\nO que metter-se com elle\nDesespera até dá fé\nNo bolso inda tenho as marcas\nDo que fiz no jacaré.\n\nAguia quasi me põe louco\nA cabra fez eu cahir\nN'um lugar tão perigoso\nQue deu trabalho a sahir\nCachorro botou-me em canto\nQue eu não poude resistir.\n\nA sogra de meu visinho\nVendeu um sitio na praia,\nJogou tudo no coelho\nVendeu até uma saia,\nE fez a filha vender\nUm vestido de cambraia.\n\nUm dia para jogar\nVendeu até o vestido\nDe tarde o bicho não deu\nLá se foi tudo perdido,\nFoi um dia n'uma venda\nHipotecou o marido.",
+   "Uma noite ella sonhava\nQue via um lindo carneiro\nEntão chegou nu'ma venda\nE propoz ao marinheiro.\nFicar com o marido d'ella\nAté ella achar dinheiro.\n\nO marinheiro pensou\nQue éra pichincha acceitar,\nJoão Molle como penhor\nEstava sujeito a ficar,\nTrabalhando para elle\nAté a mulher pagar.\n\nJoão Molle quando chegou\nNão quiz saber do motivo\nDisse mulher do diabo\nEntão eu para que sirvo\nMinha mãe não era prêta\nComo eu posso ser captivo.\n\nEntão Joanna respondeu-lhe\nEu não fiço em abandono\nVocê sêrá algum rei\nOnde diabo é seu throno?\nPara que um objecto\nQue não acode a seu domno?",
+   "João Molle disse demnada\nEu fico no captiveiro\nPorem se achar um que a compre\nVendo-a por qualquer dinheiro\nSó quero que a cousa renda\nO que eu pague ao marinheiro.\n\nOra João Molle empenhado\nEstava o negocio perdido\nJoanna pouco se emportava\nDe ficar sem o marido\nE elle estava no caso\nDe mais tarde ser vendido.\n\nFoi a um parente fallou-lhe\nEm dois mil reis emprestado\nQueixando-se que a mulher\nO tinha negociado\nO parente d'elle disse\nEu tambem estou derrotado.\n\nSua mulher empenhou-o\nDisse-lhe alli o parente\nFoi melhor do que a minha\nQuando nada foi prudente\nA minha metteu-me o páo\nQue ainda hoje estou doente.",
+   "Disse João Molle tambem\nAmanhã se Deus quizer\nEu vendo o ultimo traste\nQue em minha casa tiver\nNão achando o que vender ;\nBoto na rifa a mulher.\n\nElla já é velha e feia\nUm braço está empenado\nEstá soffrendo de erizipela\nTem rheumatismo e puchado,\nTambem a miseria as vezes\nServe muito a um desgraçado.\n\nE butou ella na rifa\nSahio na rua a vender,\nNinguem conhecia ella\nElle não ia dizer\nDizendo, até o diabo\nEra custoso a querer.\n\nO todo da hipoteca\nEram mil e quatro centos\nElle apurou dez tustões\nJa nos ultimos momentos\nOutro lhe disse que á Joanna\nDevia mil e seiscentos",
+   "Um carroceiro tirou-a\nJulgando ella ser bonita,\nMas quando chegou de tarde\nViu uma cousa exquisita,\nDizia João Molle hoje\nPassou em mim uma fita.\n\nE' o que nós estamos vendo\nNeste seculo adiantado\nCasa a fome com a peste\nMizeria com desgraçado,\nE assim mesmo não falta\nQuem não queira ser casado\n\nNão sei se é a tentação\nOu sympathia de nome\nCasa-se uma mizeravel\nCom um herdeiro da fome,\nElla jejua á um mez\nElle á um anno que não come"
+  ],
+  "audioFile": "audio/a-mulher-na-rifa.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 47.664
+   },
+   {
+    "title": "Parte 2",
+    "start": 47.664,
+    "duration": 60.12
+   },
+   {
+    "title": "Parte 3",
+    "start": 107.784,
+    "duration": 61.56
+   },
+   {
+    "title": "Parte 4",
+    "start": 169.344,
+    "duration": 60.456
+   },
+   {
+    "title": "Parte 5",
+    "start": 229.8,
+    "duration": 60.192
+   },
+   {
+    "title": "Parte 6",
+    "start": 289.992,
+    "duration": 61.536
+   },
+   {
+    "title": "Parte 7",
+    "start": 351.528,
+    "duration": 62.16
+   },
+   {
+    "title": "Parte 8",
+    "start": 413.688,
+    "duration": 47.016
+   }
+  ]
+ },
+ {
+  "id": "vaccina-para-nao-ter-sogra",
+  "title": "Vaccina para Não Ter Sogra",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-vaccina-para-nao-ter-sogra.png",
+  "description": "Poema humorístico em sextilhas de Leandro Gomes de Barros (folheto de 1917): um inglês revela a 'vaccina' infalível para não ter sogra — um preparado de cuspo de sogra ferina passado na unha — e a receita faz sucesso entre genros, frades e confessados. Texto integral da edição de 1917, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1917 (Recife, venda na casa do autor, rua do Motocolombó, Afogados); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Leandro_Gomes_de_Barros_-_A_mulher_na_Rifa%3B_Vaccina_para_n%C3%A3o_ter_sogra%3B_Chromo_%281917%29.pdf",
+  "pages": [
+   "VACCINA PARA NÃO TER SOGRA\n\nPorque é que a medicina\nEstuda tanto e não logra\nPor exemplo um preparado\nQue dê mais valor á droga ?\nPorque rasão não inventa\nVaccina p'ra não ter sôgra ?\n\nIsto dizia eu um dia,\nFallando com um inglez.\nDisse o inglez: Mim já vio\nEssa vaccina uma vez,\nE' um remedio sublime,\nMim antes de casar fez.\n\nEu então lhe perguntei:\nComo é essa vaccina ?\nDisse o inglez: Oh ! tu péga\nUma sogra bem ferina,\nBota o cuspo della em ti,\nQue sogra ahi amofina.",
+   "Mim garante que botando,\nTu fica logo sem ella,\nBota pouco, só na unha,\nQue a baba é uma mazella,\nCom meia hora depois,\nA velha estica a canella.\n\nArrumei a baba de uma\nSogra de um tal Muscatér,\nPassei só cuspo na unha,\nNão foi ao couro siquer,\nMorreu logo minha sogra\nE a avó de minha mulher.\n\nEu indo me confessar,\nContei a Frei Rato Gama.\nO frade então perguntou-me :\nComo o remedio se chama ?\nEu quero me vaccinar\nE dar fim a mãe de minh'ama.\n\nPorque um casal sem sogra,\nE' um trem sem conductor,\nUma venda sem patrão,\nE um serviço sem feitor,\nE' como um sitio sem dono,\nQuem quer que seja o senhor.",
+   "Disse o frade : Bem que dizem :\nO direito não entorta,\nPara livrar-se de um doudo,\nBota-se outro na porta,\nA baba de uma serpente\nFaz a outra ficar morta.\n\nCom essa vaccina, agora\nO mundo ha de melhorar,\nA terra toma um impulso,\nTudo ha de prosperar,\nA mocidade de agora\nNão teme mais se casar.\n\nPorque póde supportar-se\nUma dôr no coração,\nUm rheumatismo nas juntas,\nUm nervoso, uma inchação,\nMas uma sogra gasguita\nSe supportará ou não.\n\nSogra bôa, diz á filha :\nVocê veja seu marido,\nElle achando molle encalca,\nO homem é bicho atrevido,\nSeu pai tambem foi assim,\nMas, commigo tem tossido.",
+   "Elle lhe tomando o folego,\nAdeus ! minha encommenda !\nE quando elle é vadio,\nMorre velho e não se emenda,\nElle fazendo uma vez,\nD'ora em diante assenta tenda.\n\nSeu pai tinha muita manha,\nDengo que só um menino,\nLuxo que só mulher velha,\nEstava ficando um ferino,\nCom tapas e descomposturas\nE' hoje um marido fino.\n\nE você sabe que eu sou\nUma mulher virtuosa,\nMas para certos maridos,\nSó sendo bem rigorosa,\nE' louca a que se faz molle\nOu se faz bem amorosa.\n\nAgora analysem bem,\nUma boa faz assim,\nDá desses conselhos á filha,\nO que não fará a ruim ?\nEnterra o genro inda vivo,\nPéga Deus e dá-lhe fim.",
+   "Uma vez um missionario\nFoi confessar um rapaz,\nEsse disse : Padre mestre,\nEu sou um homem incapaz,\nMatei até minha sogra\nE pena alguma me faz.\n\nEntão perguntou um padre :\nE como isso succedeu ?\nDisse o rapaz. Foi vaccina\nQue um boticario me deu,\nVaccinou-a a meia noite\nElla de manhã morreu.\n\nEntão o padre lhe disse :\nFilho, isso não foi tão máo,\nSi tu a tivesse morto\nCom ferro, com pedra ou páo\nJejuarias tres dias,\nCom queijo e com bacalhau.\n\nPegaram-se duas sogras,\nFazia medo o barulho,\nUma engolia a outra,\nE foi nojento o enbrulho,\nPegaram a 4 de Maio,\nFindaram a 5 de Julho.",
+   "No logar que ellas morreram,\nVinte annos não choveu,\nA carniça da melhor,\nEssa sempre apodreceu,\nIsto é, porem a lingua\nO urubú não comeu.\n\nMinha sogra, como sogra\nNão podia haver peior,\nComo visinha soffivel,\nTambem não era melhor,\nCem leguas de visinhança\nFoi a distancia menor."
+  ],
+  "audioFile": "audio/vaccina-para-nao-ter-sogra.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 51.288
+   },
+   {
+    "title": "Parte 2",
+    "start": 51.288,
+    "duration": 61.392
+   },
+   {
+    "title": "Parte 3",
+    "start": 112.68,
+    "duration": 62.424
+   },
+   {
+    "title": "Parte 4",
+    "start": 175.104,
+    "duration": 63.36
+   },
+   {
+    "title": "Parte 5",
+    "start": 238.464,
+    "duration": 64.248
+   },
+   {
+    "title": "Parte 6",
+    "start": 302.712,
+    "duration": 30.24
+   }
+  ]
  }
 ];
