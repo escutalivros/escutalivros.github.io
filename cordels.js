@@ -3996,5 +3996,117 @@ window.CORDELS = [
     "duration": 140.208
    }
   ]
+ },
+ {
+  "id": "peleja-de-joaquim-jaqueira-com-joao-melquiades",
+  "title": "Peleja de Joaquim Jaqueira Com João Melquíades",
+  "author": "João Melquíades Ferreira da Silva",
+  "category": "Cordel",
+  "cover": "cover-peleja-de-joaquim-jaqueira-com-joao-melquiades.png",
+  "description": "Cordel de João Melquíades Ferreira da Silva (1869–1933): em Manaus, o cantador Joaquim Jaqueira desafia Melquíades para um duelo de cantoria, e a peleja vira uma lição cantada de geografia do Brasil, estado por estado, até os dois se reconhecerem e irem tomar cerveja juntos. Texto integral da edição das Filhas de José Bernardo da Silva (Juazeiro do Norte), ortografia original mantida, transcrito visualmente página por página do scan do folheto.",
+  "source": "Domínio público — Biblioteca Virtual de Cordel da Secretaria de Educação de Olinda (Nuvem de Livros), scan integral do folheto ed. Filhas de José Bernardo da Silva, Juazeiro do Norte (FIM datado de Juazeiro do Norte, 20/07/79); autor João Melquíades Ferreira da Silva (1869–1933), falecido há mais de 70 anos",
+  "sourceUrl": "https://sites.google.com/edu.olinda.pe.gov.br/nuvemdelivros-olinda/literatura-em-cordel/cl%C3%A1ssicos-do-cordel",
+  "pages": [
+   "Sabendo Joaquim Jaqueira\nque Melquíades era chegado\nna capital de Manaus\ncomo um cantor afamado\nmandou logo convidá-lo\npara um duelo pesado\n\nMelquíades aceitou o convite\nque lhe fez Joaquim Jaqueira\npara ver se esse cantor\ncomo cantor da fronteira\nlhe apresentava serviço\nque lhe fizesse barreira\n\nO povo amazonense\nfez uma reunião\na fim de apreciar\nos cantores em discussão\nos cantores se juntaram\ndaí começou a questão\n\nJaqueira—Melquíades você me diga\nque veio ver no Amazonas\nneste abismo do Brasil\ncomposto por muitas zonas\nfloresta em que as feras\ndo território são donas?",
+   "Melquiades—Jaqueira, você não sabe\nque eu sou um militar\nsujeito a pegar nas armas\natravesso golfo e mar\na serviço do governo\neu entro em qualquer lugar\n\nJ—Melquíades, você sabe\nque cantor doutra fronteira\nchegando aqui, está sujeito\nàs condições de Jaqueira?\ne sem eu examiná-lo\nnão canta nesta ribeira\n\nM—Homem que pega em viola\npara mim não é doutor\nnem é juiz de direito\nnem é sábio professor\nonde conheço este direito\nnão me sujeito a cantor\n\nJ—Melquiades, deixa de orgulho\neu não como pabolagem\ncanta na ortografia\nse quer ganhar na viagem\nmartelo é pra cabroeira\neu não acho ser vantagem\n\nM—Queres cantar na politica?\ntraz a tua livraria\nescolhe na biblioteca\na melhor filosofia\neu vou te mostrar quem sou\nna arte da cantoria",
+   "J—Melquiades, eu te quero ver\nna física e geografia\no senhor cantar as águas\ndemonstrando teoria\nas águas em movimento\nque faz o mar noite e dia?\n\nM— Eu para cantar as águas\nnão é história comprida\no movimento do mar\nadmira a sua lida\no mar é um grande rio\nque traz a terra envolvida\n\nJ—Melquiades, você me diga\nse sabe perfeitamente\nporque razão a maré\nfaz minguante e faz crescente\no mar que fluxa e refluxa\ncom modos tão diferentes?\n\nM—Na época da lua nova\na maré será maior\nnão sendo nova nem cheia\na maré será menor\no mar encana suas águas\nno sorvedouro melhor\n\nJ—Melquiades, dê-me o roteiro\ndesta água tão pesada\ncomo se extrai o sal\ndesta água temperada\nsendo clara como o céu\ngrossa e muito salgada?",
+   "M - Sabes que nosso oceano\ntem um poder natural\nfavorece a vida humana\num mundo de mineral\nmil gramas dágua salgada\ndão trinta e quatro de sal\n\nJ—Melquiades, perfeitamente\npodemos continuar\nos movimentos das águas\nquero ver o esquadriar\nquero que dê-me roteiro\nsobre o roteiro do mar\n\nM—Nas barras superiores\nnas ondas aglomeração\no mar para ser o mar\ncumprir bem sua missão\nnão tem hora de repouso\nem toda circulação\n\nJ—Melquiades, já conheci\nque sabes perfeitamente\nporque razão é que o mar\ncom sua força movente\nsuas águas fazem carreira\nsó em busca do poente?\n\nM—Jaqueira, é porque a terra\nse move e faz viração\npara o lado do poente\ntanje a sua rotação\no mar tambem faz carreira\npara a mesma direção",
+   "J--Melquiades, eu com você\njá não quero mais peleja\ncante o senhor o Brasil\nque ouvir, o povo deseja\nquando findar esta obra\nvamos nós tomar cerveja\n\nM -Então Jaqueira, eu vou\nfalar muito descansado\nsobre o nosso Brasil\nentre seus grandes estados\ndepois sobre as capitais\ndou então seus resultados\n\nM -Começo do Amazonas\nManaus é a capital\nsetenta mil habitantes\nna praça é seu pessoal\num governo e um bispado\num cais e um litoral\n\nAmazonas extrema com o Peru\nas Guianas, Amapá, Itabatinga\nseus produtos são: madeiras de seringa\ntem caboclo de flecha que anda nu\na comarca é Manacapuru\nna latitude da grande cordilheira\ntracajá, tartaruga vão pra feira\nos igarapés têm clima doentio\nos afluentes engrossam o grande rio\npro Atlântico o Amazonas faz carreira\n\nO Estado do Pará\nsua capital Belém",
+   "com 500 mil habitantes\npara o pessoal tambem\ntem a sede e o bispado\npela a catedral que tem\n\nFlorescente é o Estado do Pará\nvende castanha, borracha ao estrangeiro\nde baunilha e cacau se fez dinheiro\nos emigrantes de fora vêm ganhar\ntem um museu que admira esse lugar\num arsenal de marinha por defesa\no trapiche da barra é uma riqueza\nescalando os vapores na carreira\ntremulando no cais uma bandeira\nbem na bôca da barra, a fortaleza\n\nA capital S. Luiz\nMaranhão é o estado\nem comércio e agricultura\njá vai muito adiantado\nseiscentoss mil habitantes\nseu pessoal calculado\n\nMaranhão tem sublimes vegetais\nos produtos do grande Maranhão\nsão: o milho, o arroz e o algodão\nmuitos rios e terrenos tropicais\nse estende com muitos minerais\ntem o povo um governo mais votado\nsenadores trabalham no estado\nadiantado na arte tipográfica\nconfirmando a linha geográfica\no Maranhão numa linha colocado",
+   "Estado do Piauí\ncapital é Terezina\ncom cinco estados do Brasil\no Piauí se combina\n200 mil habitantes\nsua capital domina\n\nPiauí diz pela topografia\nrege o povo um grande tribunal\nUeiras foi antiga capital\nseu comércio faz liga com Caixias\ndiz Lacerda em sua geografia:\nmuito engraçado é o solo do sertão\npara o gado tem boa criação\ntem miunças, muares e cavalar\nAmarração é o porto de embarcar\nseus produtos com ramais de algodão\n\nEstado do Ceará\na capital Fortaleza\no centro vive composto\nde horrores e de pobreza\nas meninas cearenses\nsão dotadas de beleza\n\nNas comarcas que há no Ceará\ntem cidades de cargos importantes\num tribunal de justiça tão galante\nmuitos brejos tem o grande Quixadá\ntinha um governo que o povo fez matar\nos senadores trabalham no senado\nalém disso é muito adiantado\nsomente na safra do café",
+   "tem muitos milagres em Canindé\no Juazeiro é no centro do Estado\n\nRio Grande do Norte\nsua capital é Natal\nFortaleza de Rei Magno\ndefende seu arraial\n80 mil habitantes\narrola seu pessoal\n\nRio Grande do Norte é um estado\npequeno, de terra tão febril\nsuas matas têm muito pau brasil\nCeará-Mirim é um brejo adiantado\nseus sertões são de homens mui falados\npela comarca do grande Seridó\nde Parelhas, Jardim e Caicó\na travessa o grande rio faz\ndespejando no rio Piranha, bocanhás\npara o mercado de Macau e Mossoró\n\nEstado da Paraíba\nJoão Pessoa a capital\nrepública legislativa\nno seu terreno central\nnoventa mil habitantes\narrola seu pessoal\n\nO solo do lar paraibano\no governo trabalha com bom zelo\ntem um forte na praia, o Cabedelo\num pavilhão asteado trêmulo pano\ntêm a festa das Neves todo ano\nParaíba se torna uma beleza",
+   "tem tecidos e produtos de riqueza\nmagnífica resplandecente a catedral\ntem um relógio de sino, com a capital\nde hora em hora batendo com certeza\n\nEstado de Pernambuco\nRecife é a capital\nboa forma de governo\ntem palácio e catedral\ntem cinco linhas de ferro\ntem um quartel general\n\nRecife a terceira capital\ntem um forte em defesa do estado\ntem o trem como o mais agigantado\ndefendendo seu cais e litoral\nmuito forte é o partido federal\nsenadores do estado brasileiro\ncinco linhas de ferro têm roteiro\nnas florestas há muito pau brasil\ntem tecidos de pano tão febril;\nPernambuco é leão muito guerreiro\n\nO Estado de Alagoas\nMaceió é a capital\nnoventa mil habitantes\narrola seu pessoal\nboa forma de governo\ntem palácio e catedral\n\nMaceió para se negociar\nseu comércio caminha num progresso\nos navios que passam do regresso\ntopam lama e podem se afundar",
+   "Porto Calvo foi comarca de Pilar\nCamaragibe é o rio de valia\naquedutos potáveis que resfria\nde açúcar, algodão e muito fumo\ntrafegando os artigos de consumo\ncom Pernambuco e o Estado da Bahia\n\nO Estado de Sergipe\nAracaju capital\nrepública legislativa\ne muito trem na central\n700 mil habitantes\narrola seu pessoal\n\nSergipe na sua capital\nrege o povo um grande presidente\na união que existe nessa gente\né a ordem do governo estadual\nCotinguiba é o rio principal\ndesafia de peito o oceano\na agricultura aumenta todo ano\nas comarcas que fazem arrecadação\nexportando milho, arroz e algodão\nbom comércio é do povo sergipano\n\nEstado da Bahia\ncapital S. Salvador\nem comércio e agricultura\né cidade superior\nfoi onde teve o Brasil\no primeiro governador\n\nOs habitantes que têm mais garantia\ndos primeiros guerreiros de pelejas",
+   "Trezentos e sessenta e sete igrejas\nexistem somente na Bahia\nas comarcas do centro tudo cria\ntrabalham em grande exportação\nos navios que vêm em direção\ndescarregam em guindaste que agarra\nfortaleza que tem em sua barra\nos artilheiros fazendo prontidão\n\nEstado do Espírito-Santo\na capital é Vitória\nentre Bahia e o Rio\nlhe faz linha divisória\n200 mil habitantes\nconfirma a sua história\n\nO comércio do povo de Vitória\nfaz liga com o Rio de Janeiro\ndaí gasta um dia de fragueiro\ndia e noite em viagem transitória\no prático da barra tem a glória\nde arriscar o paquete neste rio\nnum talhado de pedra sem desvio\nmuito estreito é um ponto num recanto\né a barra do Espírito-Santo\no princípio da desgraça dum navio\n\nEstado do Rio de Janeiro\nfoi a capital federal\nonde regia a república\ndo primeiro tribunal\nno mundo não há uma parte\nigual ao seu litoral",
+   "No Estado do Rio de Janeiro\nonde morava o governo da nação\ncombinando com a reunião\nonde ativo exercia tão guerreiro\no batalhão de quarenta era o primeiro\nque defendia o governo em palacete\ntem a fama a rua do paquete\ncatedral magnífica como vede\na artilharia de guerra tem a sede\nno Botafogo, o palácio do Catete\n\nMinas Gerais que tambem\né um dos ricos estados\nem comércio e agricultura\ne em criação de gado\nMinas possui tanta terra\nque ocupa dois bispados\n\nBarbacena é a cidade de Campanha\nS. José, Tiradentes, Jaubarai\ntem as margens do Ipiranga e Uruguai\ncom a grande cidade Mar de Espanha\nMariana é a cidade de façanha\nas vertentes cidade de desejo\nJuiz de Fora, transita o sertanejo\nRio das Mortes com sua rapidez\na cidade de S. João de El-Rei\narmazenando e vendendo muito queijo\n\nO estado de S. Paulo\neste é rico em mineral\n6 milhões de habitantes\nsômente na capital\nboa forma de governo\nmuito terreno central",
+   "S. Paulo é um estado brasileiro\no governo garante com mais fé\npela grande saída do café\npra qualquer um comércio estrangeiro\na alfândega de Santos dá dinheiro\nsustenta uma grande academia\nbaterado os sertões têm muita cria\ntem o clima saudável que nos popa\nos navios mercantis da Europa\né entrando e saindo todo dia\n\nSanta Catarina é\nFlorianópolis a capital\nrepública legislativa\nmuito terr-no central\nas suas celigrafias\nna margem do oriental\n\nSanta Catarina Estado de fartura\nseu comércio é muito mercantil\ndos Estados Unidos do Brasil\nnão tem outro de mais agricultura\ntapetados são os campos de verdura\ntem marmelo, e daran, e tem banana\ntem o peixe barato na semana\nexportando farinha de mandioca\nabundante de goma e tapioca\ne engenho quebrando muita cana\n\nO Rio Grande do Sul\ntem mais bondade a falar\noitenta mil habitantes\npovo muito popular",
+   "couro e carne de jabá\nexportando em grande escala\n\nRio Grande do Sul é um estado\nque as comarcas têm grande movimento\nSantana, S. Borja e Livramento\nCanta-Fava, Bagé e Rio Pardo\nseus sertões é que criam muito gado\nmuita uva e vinho de exportar\nfarinha de trigo existe no lugar\npitoresco é o estado mais sadio\nRio Grande a barra do seu rio\nfaz os panquetes da costa recuar\n\nEstado do Paraná\nCuritiba é a capital\nboas forma de governo\ntem palacio estadual\n800 mil habitantes\narrola seu pessoal\n\nO Estado do grande Paraná\ntem as minas de ouro e carvão\npara o gado tem boa criação\ntem café, tem mate e muito chá\ntem a margem do rio Paranaguá\nseu comércio sempre está em derriba\ntem a foz do rio Iguaiba\nbons hotéis para homens viajantes\né Estado febril e comerciante\nParaná a capital é Curitiba\n\nO Estado de Goiás\né Goiânia a capital",
+   "600 mil habitates\narrolar seu pessoal\nrepública legislativa\ntem palácio e catedral\n\nGoiás que extrema com Bahia\ncom Minas, Pará e Maranhão\nde Goiás a Mato Grosso, a divisão\né formado por grande serrania\nmuito gado e rebanho tudo criar\nem legume é Estado florescente\nos goianos que trabalham seriamente\ntem Goiás: ouro, ferro e diamantes\nexportando os mais comerciantes\nmilho, arroz, algodão e aguardente\n\nO Estado de Mato Grosso\na capital Coiabá\na sua população\njá não se pode falar\na cidade mais importate\né a cidade Corumbá\n\nMato Grosso extrema com o Pará\nem legume é estado decadente\nsó porque não tem rio suficiente\ntem as margens do rio Corumbá\nmais em baixo lhe exporta o Cuiabá\ndo Brasil, Mato Grosso na fronteira\nextrema com Paraguai, outra nação\nfinalmente cheguei na divisão\ndos confins desta terra brasileira",
+   "M —Jaqueira, eis aqui a discrição\ndos estados do nosso bom país\nme desculpe, colega, pois não quis\nmais do que dar-lhe uma instrução\npor agora, te peço: dá-me a mão\nque preciso deixar a cantoria\ndeixemos para outro qualquer dia\nque eu tenho negócios a tratar\noutra hora qualquer posso lhe dar\noutras mais lições de geografia\n\nJ —Melquíades, gostei bastante\ndo teu belo fraseado\nagora fiquei sabendo\nque tu és mesmo letrado\nvamos tomar a cerveja\npor hoje estás despachado\n\nForam ambos à cerveja\num glosava outro bebia\nentão os amazonenses\nconheceram nesse dia\nque era João Melquíades\num bamba na poesia"
+  ],
+  "audioFile": "audio/peleja-de-joaquim-jaqueira-com-joao-melquiades.mp3",
+  "audioDuration": 1325.64,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 62.424
+   },
+   {
+    "title": "Parte 2",
+    "start": 62.424,
+    "duration": 80.808
+   },
+   {
+    "title": "Parte 3",
+    "start": 143.232,
+    "duration": 79.944
+   },
+   {
+    "title": "Parte 4",
+    "start": 223.176,
+    "duration": 79.152
+   },
+   {
+    "title": "Parte 5",
+    "start": 302.328,
+    "duration": 86.064
+   },
+   {
+    "title": "Parte 6",
+    "start": 388.392,
+    "duration": 88.2
+   },
+   {
+    "title": "Parte 7",
+    "start": 476.592,
+    "duration": 86.448
+   },
+   {
+    "title": "Parte 8",
+    "start": 563.04,
+    "duration": 86.88
+   },
+   {
+    "title": "Parte 9",
+    "start": 649.92,
+    "duration": 85.608
+   },
+   {
+    "title": "Parte 10",
+    "start": 735.528,
+    "duration": 86.328
+   },
+   {
+    "title": "Parte 11",
+    "start": 821.856,
+    "duration": 85.536
+   },
+   {
+    "title": "Parte 12",
+    "start": 907.392,
+    "duration": 94.608
+   },
+   {
+    "title": "Parte 13",
+    "start": 1002,
+    "duration": 86.712
+   },
+   {
+    "title": "Parte 14",
+    "start": 1088.712,
+    "duration": 86.304
+   },
+   {
+    "title": "Parte 15",
+    "start": 1175.016,
+    "duration": 86.76
+   },
+   {
+    "title": "Parte 16",
+    "start": 1261.776,
+    "duration": 63.864
+   }
+  ]
  }
 ];
