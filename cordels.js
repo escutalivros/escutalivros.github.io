@@ -4219,5 +4219,152 @@ window.CORDELS = [
     "duration": 108.168
    }
   ]
+ },
+ {
+  "id": "o-fiscal-e-a-lagarta",
+  "title": "O Fiscal e a Lagarta",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-fiscal-e-a-lagarta.png",
+  "description": "Sátira em sextilhas de Leandro Gomes de Barros (folheto de 1917): debaixo de um pé de fumo, uma lagarta que devora a plantação discute com o fiscal do consummo que a flagra roendo — e o inseto devolve cada acusação, mostrando que o fiscal, que entra nas casas sem licença e volta muitas vezes no ano, faz ao povo dano maior que o dela. Texto integral da edição de 1917, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918) reunindo os três poemas, edição de 1917; transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Leandro_Gomes_de_Barros_-_O_fiscal_e_a_lagarta%3B_O_governo_e_a_lagarta_contra_o_fumo%3B_A_d%C3%B4r_de_barriga_de_um_noivo_%281917%29.pdf",
+  "pages": [
+   "O FISCAL E A LAGARTA\n\nEstava um dia uma lagarta\nDebaixo de um pé de fumo\nQuando levantou a vista\nViu um fiscal do consummo,\nDisse a lagarta comsigo:\nEu hoje me desarrumo.\n\nO fiscal perguntou logo\nInsecto, o que estás roendo?\nA lagarta perguntou-lhe\nFiscal, que andas fazendo?\n—Aperriando o commercio\nTomando tudo e comendo.\n\nDisse o fiscal: para imposto,\nO governo me nomeia,\nA lagarta respondeu-lhe\nVocê precisa é cadeia,\nPara perder o costume\nDe andar roubando de meia\n\nDisse o fiscal: o governo\nNão puderá se manter,\nSem procurar o imposto\nDe quem comprar e vender,\nArtista e agricultor\nPagam por justo dever.",
+   "Disse a lagarta: o governo\nNão podia trabalhar?\nDeixar de ser sanguessuga,\nO sangue humano chupar.\nElle plante canna e fumo\nSe quer beber e fumar !\n\nBota um pobre uma bodéga\nAlem de vender fiado,\nQuando vê bater-lhe á porta\nUm dragão engravatado,\nCom o bucho muito grande\nE o bigode raspado.\n\nEmboca de casa a dentro\nVai logo cascaviar,\nNão pede ao dono da casa\nA licença para entrar,\nE' igualmente ao cachorro\nEntra sem ninguem mandar.\n\nO fiscal disse: e você\nAcha que faz pouco damno?\nDisse a lagarta: en conhesso.\nQue sou inseto tyranno\nPorém, só venho uma vez\nVocê vem muitas no anno.\n\nE ha de tratal-o bem\nCom bôa dormida e ceia\nSe não lhe mostrar carinho\nE fizer-lhe cara feia,\nO cobre vai para o cofre\nE o dono para a cadeia."
+  ],
+  "audioFile": "audio/o-fiscal-e-a-lagarta.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 65.448
+   },
+   {
+    "title": "Parte 2",
+    "start": 65.448,
+    "duration": 77.064
+   }
+  ]
+ },
+ {
+  "id": "o-governo-e-a-lagarta-contra-o-fumo",
+  "title": "O Governo e a Lagarta contra o Fumo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-governo-e-a-lagarta-contra-o-fumo.png",
+  "description": "Sátira em sextilhas de Leandro Gomes de Barros (folheto de 1917): o povo do mato luta com duas pestes que ninguém rebate — o Governo, com seus impostos e coletores, e a lagarta, que reduz a lavoura a pó. Numa sequência de quadros, o coletor multa o caçador de paca, o português da padaria, o italiano da canasta e outros trabalhadores, enquanto o diabo e as sogras entram na roda das pragas. Texto integral da edição de 1917, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918) reunindo os três poemas, edição de 1917; transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Leandro_Gomes_de_Barros_-_O_fiscal_e_a_lagarta%3B_O_governo_e_a_lagarta_contra_o_fumo%3B_A_d%C3%B4r_de_barriga_de_um_noivo_%281917%29.pdf",
+  "pages": [
+   "O GOVERNO E A LAGARTA CONTRA O FUMO\n\nFaz pena o clamôr do povo\nNesses incostos de matta,\nLuctando com duas pestes\nQue não ha quem as rebata;\nA primeira é o Governo,\nA segundo é a lagarta.\n\nA lagarta porque põe\nA lavoura toda em pó\nEssa corre do feijão\nDesde a raiz ao sipó\nAntes lagarta dez vezes\nDo que fiscal uma só.\n\nOutrora o póvo rezava\nFazia o pelo signal\nDizendo livre-nos Deus\nDo inimigo e do mal\nHoje diz quando se benze\nLivre-nos Deus de um fiscal.\n\nFaltou um palmo de gato\nPara um fiscal ser dragão\nHavia trez candidatos\nFiscal juiz e escrivão\nNem um destes pôde ser\nEmpatou a eleição.",
+   "O diaba vendo aquillo\nPara evitar de questão\nMandou do Gremio infernal\nSeis membro em commissão\nDar a cadeira ao juiz\nO cartorio ao escrivão.\n\nDessa vez a commissão\nDeu o talão ao fiscal\nDando-lhe pleno poder\nDe procurador geral\nE cobrar aqui na terra\nO imposto federal.\n\nQuando o fiscal tomou posse\nDaquella nomeação\nOlhou em torno do mundo\nApossou-se de um talão\nE disse a humanidade\nCae toda na minha mão.\n\nHei de fazer com o pôvo\nO que se faz com camello\nEntão a agricultura\nDessa não fica nem pêlo\nE o commercio se aprompte\nQue eu vou matal-o no sello.\n\nA industria essa já sabe\nVai pagar o desafouro:\nO ferreiro sella o ferro\nO ourive sella o ouro\nO mascate sella o metro\nE o sapateiro o couro.",
+   "O alfaiete a agulha\nE o marceneiro o torno\nTodo mestre de maceira\nSella o pão ainda morno\nO dono da padaria\nBota estampilha no forno.\n\nPara rezar terço agora\nSellam quem tira a novena\nO escrivão de casamento\nPrecisa sellar a pena\nO juiz sella o noivo\nO noivo sella a pequena.\n\nHontem a tarde eu vi um grupo\nUm e outro se queixando\nUm velho arrancando as barbas\nOutro os cabellos puchando\nAonde tinha um fumeiro\nEsse falava escumando.\n\nEntão dizia: esse imposto,\nE' um mal que se não pára\nAlem de já ter pagado\nUma collecta tão cara\nO diabo de um fiscal\nChegou afiriu-me a vara.\n\nDisse o homem da bodéga\nVeja o que fez o damnado\nEntrou na minha bodéga\nFoi ao livro de apurado\nComo se elle fosse patrão\nE eu fosse seu empregado.",
+   "Esse anno de desesete\nAnno do pirarucú\nElle damnou-se no mundo\nSellou até cururú\nFez do commercio carniça\nE elle um grande urubú.\n\nAonde dorme um fiscal\nDe manhã chega a entriga\nAo meio dia sarampo\nMais tarde bate bexiga\nAs cinco horas da tarde\nChega lagarta e formiga.\n\nNão val a pena hoje em dia\nBrasileiro trabalhar\nMatando os filhos com fome\nPara o governo engordar\nE desgraçado daquelle\nQue soffrer e se queixar.\n\nMuitos devido a isso\nDeixaram de plantar fumo\nOutros ficaram no pó\nQue nunca muis tomam prumo\nPorque o que trrbalhou\nDeu ao fiscal do consumo.\n\nDeus não olha para terra\nAonde um fiscal nasceu\nPorque foi uma das pragas\nQue no mundo appareceu\nCobrando da humanidade\nAquillo que não vendeu.",
+   "Antes um mez de verão\nE rosca em raiz de fumo\nUma casa de tijollo\nCom um grande desaprumo\nDo que em qualquer negocio\nAndar fiscal de consumo.\n\nDando o mosquito no fumo\nCahindo a flor do feijão\nDando formiga no milho\nLagarta no algodão\nNão apparecendo imposto\nE' pouca a destruição.\n\nAonde passa um fiscal\nAté a terra esmoresse\nEm casa commercial\nAté o ferro apodresse\nO mal se arroja nas portas\nTodo bem desapparesse.\n\nEstava o diabo e a sogra\nEm uma tremenda briga\nO diabo disse á sogra\nTu és peior que formiga\nDisse-lhe a sogra damnado!\nUm coletor te persiga...\n\nO diabo amedrontado\nFicou com cara de chouro\nRespondeu-lhe miseravel,\nLonge de mim teu agôro\nDamna-te com tua praga\nPara a casa do besouro...",
+   "Trez sogras abram-te o corpo\nA nova seita te abrace\nUm máo visinho te acompanhe\nPcr todo lugar que passe\nRevisor da Gretueste\nSe entrigue com tua classe.\n\nNote o leitor, o diabo,\nViu nesta praga um horror;\nAcha que perseguição\nDe um fiscal ou colletor\nExcéde a todo castigo\nSeja lá elle qual for.\n\nDisse um caçador de paca\nDessa vez eu creio que morro\nSó mesmo se a providencia\nDo céo mandar-me socorro\nUm collector vê que eu caço\nQuer me sellar o cachorro.\n\nO velho em grande furor\nExclamava que desgraça!\nMeu cachorro está tão velho\nQue nem olha para caça\nVive com a bocca aberta\nNem ver o bicho que passa.\n\nChorava um Portuguez velho\nQue a tempos aqui vivia\nMas por arte do diabo\nFoi lá um fiscal um dia\nViu elle fazendo pão\nCollectou-lhe a padaria.",
+   "Um italiano velho\nQue ja muito mal se arrasta\nVende uma caixa de troços\nQue não ganha o quanto gasta\nUm collector chegou lá\nExaminou-lhe a canasta.\n\nAchou um frasco de tonico\nEstava até desarrolhado\nExclamou o collector:\nGringo você está multado,\nPorque não pode vender\nExtracto sem ser sellado.\n\nPerdone senhó, perdone\nDizia o italiano\nE'u estó aqui aléxato\nNão canhei nata este anno\nRespondeu-lhe o collector\nPode chorar carcamano.\n\nE o gringo abrindo a caixa\nDisse tem é bicho assim\nExclamou o collector\nVocê não mostrou a mim\nE sem tirar a licença\nNão pode vender cupim."
+  ],
+  "audioFile": "audio/o-governo-e-a-lagarta-contra-o-fumo.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 65.136
+   },
+   {
+    "title": "Parte 2",
+    "start": 65.136,
+    "duration": 74.16
+   },
+   {
+    "title": "Parte 3",
+    "start": 139.296,
+    "duration": 76.344
+   },
+   {
+    "title": "Parte 4",
+    "start": 215.64,
+    "duration": 75.6
+   },
+   {
+    "title": "Parte 5",
+    "start": 291.24,
+    "duration": 76.224
+   },
+   {
+    "title": "Parte 6",
+    "start": 367.464,
+    "duration": 78.96
+   },
+   {
+    "title": "Parte 7",
+    "start": 446.424,
+    "duration": 60.96
+   }
+  ]
+ },
+ {
+  "id": "a-dor-de-barriga-de-um-noivo",
+  "title": "A Dôr de Barriga de um Noivo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-a-dor-de-barriga-de-um-noivo.png",
+  "description": "Poema humorístico de Leandro Gomes de Barros (folheto de 1917): o caso de Zé Lumbriga, que se casou e se desgraçou com uma dôr de barriga em plena festa — entre a feijoada, o vigário, o sacristão e o confessionário, a vergonha do noivo vira a graça do folheto. Texto integral da edição de 1917, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918) reunindo os três poemas, edição de 1917; transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Leandro_Gomes_de_Barros_-_O_fiscal_e_a_lagarta%3B_O_governo_e_a_lagarta_contra_o_fumo%3B_A_d%C3%B4r_de_barriga_de_um_noivo_%281917%29.pdf",
+  "pages": [
+   "A dôr de barriga de um noivo\n\nHa pessôas nesta terra\nQue me chamam fallador,\nMas tal defeito não tenho,\nPoderá crer o leitor.\nApenas tenho um defeito\nSou muito reparador\n\nQue o caso se deu\nEm certo lugar,\nEu irei contar\nO que aconteceu\nNão é falso meu.\nQue não uso disto\nEu só conto isto\nPorque se passou,\nDisse quem contou\nFoi por todos visto.\n\nHa diabo neste mundo,\nQue eu não sei para que casa.\nPara fazer a derrota\nDa infeliz que se arrasa:\nE' como dois jogadores\nUm augmenta, outro o atraza,\n\nComo Zé Lumbriga\nQuando se casou,\nQue se desgraçou,\nCom dôr de barriga\nE elle que diga\nSe assim não se deu.",
+   "De nada valeu\nMedico e boticario,\nNão sei o vigario\nComo não morreu.\n\nEsse tal Zé Lumbriga\nE' filho de Pança Inchada,\nEntão pediu uma filha\nDe Josepha Panellada,\nO leitor preste attenção\nAo que se deu na estrada.\n\nO sol alteava,\nNum dia de Abril\nO céo cor de anil\nNesse dia estava,\nA brisa cortava\nA face dos prados,\nMontes escarpados,\nComo quem sorria,\nO vento dizia:\nLá vão uns noivados.\n\nEram bellos nesse dia\nOs enfeites naturaes;\nSublimes carramanchões\nFeitos pelos matagaes,\nEnsaiavam as cantilenas\nOs saudosos sabiás.\n\nO povo seguia.\nNaquelle delirio\nRoçando no lyrio\nQue no campo havia",
+   "O padrinho sentia\nO noivo cançado,\nAndando envergado\nCoçando a barriga;\nEra Zé Lumbriga\nQue ia derrotado.\n\nNa vespera do casamento,\nO noivo tinha comido,\nUm quarto de bode assad\nE um veado cosido;\nUm resto de cabidella\nQue um irmão tinha trazido.\n\nMais tarde comeu\nUm litro de pipocas\nE dez tapiocas\nQue a noiva lhe deu,\nA agua que bebeu.\nNinguem calculou,\nUm póte seccou\nE uma bacia,\nA agua que havia,\nAlli, se acabou.\n\nPela manhã levantou-se;\nPerguntou: tem gerimun?\nDisse-lhe a noiva: tinham dois,\nMas agora só tem um.\nDisse o noivo cosinhe elle,\nPara quebrar o jejum.\n\nE tinha sobrado\nUma feijoada:",
+   "Fava conzinhada\nQue tinha ficado\nCom bredo guisado ;\nE muito toucinho\nE mais o fucinho\nD'um porco bahé ;\nExclamava Zé\nComo está bomzinho !\n\nE foram para a igreja\nJá o noivo encomodado,\nAs tripas roncando muito\nO ventre bastante inchado,\nTanto que a noiva lhe disse:\nZé, seu bucho está damnado!\n\nNão se confessou\nNo confessionario,\nPorque o vigario\nNão o aguentou\nO bruto arrotou\nDentro da matriz.\nEm todo paiz\nCausou sensação\nAté Santo Antão\nTapou o nariz.\n\nAlguem julgará que é falsa ;\nQuem viu foi homem de fé,\nPois foi em Victoria\nNa estrada nova,\nElle viu a cova,\nQue a roupa enterraram,\nNa cova botaram",
+   "O véo e a capella\nToda roupa della\nLá depositaram.\n\nNão demoraram na rua\nDevido a esse accidente,\nO pae da noiva ia triste,\nO noivo muito doente\nAté o proprio cavallo\nBufava damnadamente.\n\nO noivo dizia:\nQue feijão damnado\nVou tão derrotado\nQue não boto o dia,\nJá tenho agonia\nSinto a voz cançada !\n—Comida malvada !\nA noiva dizia:\nVocê bem sabia\nEu vou ensopada.\n\nUma testemunha disse :\nSe chegar em casa vivo\nTome immediatamente\nUm purgante muito activo\nAzeite de carrapato\nPois é o mais purgativo.\n\nO sogro comprou\nUm litro de azeite,\nE disse: se ageite\nQue aqui mesmo eu dou,\nÀ um rapaz gritou :",
+   "Pegue Zé lumbriga\nCortoram uma ortiga\nCom espinhos e tudo,\nFizeram um canudo\nE... lá vai bexiga.\n\nO azeite quando entrou\nAchou a barriga inchada,\nDeu umas cinco ou seis voltas\nE se ouviu a trovoada\nNão houve uma testemunha\nQue não ficasse ensopada.\n\nAlli tinha um moço,\nTrouxe um cascabulho\nFez delle um embrulho\nLevou-o a um Pôço,\nNaquelle alvoroço\nSabe o que se deu?\nO rapaz morreu\nPor esfregar elle !\nO cavallo delle\nO dono o perdeu...\n\nTambem Zé Lumbriga disse\nQue nunca mais comeria\nFeijão com carne de porco\nGuardado do outro dia,\nAinda visando a morte\nTal diabo não comia.\n\nSe ainda comer\nE' de desgraçado;\nBem viu o veado",
+   "O que quiz fazer.\nFaz pena dizer\nO que se passou;\nA noiva ficou\nProstrada de vez\nMuito mais de um mez\nNão se levantou.\n\nDepois que chegaram em casa\nA mãe da noiva estranhou\nPerguntou que tem Maria\nQue está como quem chorou?\nO que fez ella do véo?\nA capella onde ficou?\n\nOra onde ficou !?\nDisse-lhe o marido,\nTodo o acontecido\nO velho contou:\nZê se desgraçou,\nFoi horrivelmente,\nDeixou indecente\nO confessionario,\nAté o vigario\nFicou lá doente!...\n\nQue diabo tinha elle ?\nPerguntou a mãe da moça\nQue tinha? disse-lhe o velho:\nAquella farofa insouça\nAté no pé do altar\nFicou uma enorme pouça.\n\nElle deu um vento\nNo confessionario",
+   "Que quasi o vigario\nDeixa o casamento,\nE o pagamento\nQue elle quiz fazer;\nPode tudo crer,\nEstirou a mão\nMas o sachristão\nTemeu receber!..."
+  ],
+  "audioFile": "audio/a-dor-de-barriga-de-um-noivo.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 67.872
+   },
+   {
+    "title": "Parte 2",
+    "start": 67.872,
+    "duration": 70.68
+   },
+   {
+    "title": "Parte 3",
+    "start": 138.552,
+    "duration": 70.608
+   },
+   {
+    "title": "Parte 4",
+    "start": 209.16,
+    "duration": 70.92
+   },
+   {
+    "title": "Parte 5",
+    "start": 280.08,
+    "duration": 70.92
+   },
+   {
+    "title": "Parte 6",
+    "start": 351,
+    "duration": 71.064
+   },
+   {
+    "title": "Parte 7",
+    "start": 422.064,
+    "duration": 72.312
+   },
+   {
+    "title": "Parte 8",
+    "start": 494.376,
+    "duration": 16.848
+   }
+  ]
  }
 ];

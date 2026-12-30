@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.37">
+<meta name="build" content="20261218.38">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -112,7 +112,7 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
 .pChap{color:var(--muted);font-size:14px}
 input[type=range]{width:100%;accent-color:var(--gold);margin:16px 0 4px}
-/* ===== Barra de progresso do player (build 20261218.37): progresso + buffer ===== */
+/* ===== Barra de progresso do player (build 20261218.38): progresso + buffer ===== */
 .seekBar{position:relative;width:100%;height:22px;margin:16px 0 4px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
 .seekBar::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.14)}
 .seekBuf{position:absolute;left:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.38);width:0%}
@@ -258,7 +258,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.37</footer>
+  <footer class="build">ZEUS · build 20261218.38</footer>
 </section>
 
 <!-- APP -->
@@ -371,7 +371,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.37</footer>
+      <footer class="build">ZEUS · build 20261218.38</footer>
     </section>
 
     <!-- DETAIL -->
@@ -447,7 +447,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.37";
+const BUILD = "20261218.38";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -1140,7 +1140,7 @@ function renderPlayerHead(){
   document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
   updateMediaSession();
 }
-/* Áudio no Internet Archive (build 20261218.37 — DESENHO-IA §2.3):
+/* Áudio no Internet Archive (build 20261218.38 — DESENHO-IA §2.3):
    capítulos com iaUrl tocam do IA; IA_AUDIO_OFF = true é a trava de
    rollback que volta tudo ao caminho local audio/… */
 const IA_AUDIO_OFF = false;
@@ -1209,7 +1209,7 @@ audio.addEventListener("ended", () => {
     else { setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" }); renderPlayerHead(); }
   }
 });
-/* Barra de progresso do player (build 20261218.37): mostra o trecho já
+/* Barra de progresso do player (build 20261218.38): mostra o trecho já
    reproduzido (dourado) e o trecho já carregado/buffer (claro) do capítulo,
    e busca pela barra com toque/arrastar (pointer events). */
 function bufferedEnd(){
@@ -1297,7 +1297,7 @@ function updateMediaSession(){
     });
   }catch(e){}
 }
-/* POSITION STATE (build 20261218.37 — A CORREÇÃO do cartão de mídia):
+/* POSITION STATE (build 20261218.38 — A CORREÇÃO do cartão de mídia):
    a build .15 registrou os handlers seekbackward/seekforward, mas NUNCA
    chamou navigator.mediaSession.setPositionState. Sem um position state
    válido, o Chrome/Android ignora os botões de seek no cartão da tela de
