@@ -3950,5 +3950,51 @@ window.CORDELS = [
     "duration": 61.68
    }
   ]
+ },
+ {
+  "id": "combate-de-jose-colatino-com-o-carranca-do-piaui",
+  "title": "Combate de José Colatino com o Carranca do Piauí",
+  "author": "João Melquíades Ferreira da Silva",
+  "category": "Cordel",
+  "cover": "cover-combate-de-jose-colatino-com-o-carranca-do-piaui.png",
+  "description": "Cordel de João Melquíades Ferreira da Silva (1869–1933): José Colatino, genro do capitão Deodato no Quixadá, vive arranjando brigas e acumulando surras por valentia, até partir para o Piauí para enfrentar o Carranca, valentão que dominava a cidade de Oeiras, e vencê-lo. Texto integral da edição de Manoel Camilo dos Santos, ortografia original mantida.",
+  "source": "Domínio público — Biblioteca Virtual de Cordel da Secretaria de Educação de Olinda (Nuvem de Livros), scan integral do folheto ed. Manoel Camilo dos Santos; autor João Melquíades Ferreira da Silva (1869–1933), falecido há mais de 70 anos; a mesma obra consta no Portal Domínio Público",
+  "sourceUrl": "https://sites.google.com/edu.olinda.pe.gov.br/nuvemdelivros-olinda/literatura-em-cordel/cl%C3%A1ssicos-do-cordel",
+  "pages": [
+   "Vamos ouvir a história\nde um rapaz valentão\nque andava de casa em casa\na procura de questão\nera José Colatino\nque tinha essa intenção.\n\nO capitão Deodato\nmorava no Quixadá\nera um homem muito rico\ndizia ao povo de lá:\n— que sua família era\na melhor do Ceará.\n\nO capitão tinha uma filha\nmas se ouvia dizer\n— que noivo para Chiquinha\nera difícil aparecer\nparece que êle tinha\na filha para vender.\n\nDepois de escolher noivos\npela sorte ou destino\napareceu um rapaz\nmocinho quase um menino\nentão casou-se Chiquinha\ncom o José Colatino.\n\nJosé era um rapaz que\nnão tinha comportamento\nantes de ser valentão\njuntou logo o casamento\ncontava dezoito anos\nquase, ainda em crescimento.\n\nChiquinha, boa mulher\ntratava bem do marido\nporém José Colatino\nempregou o seu sentido\narrotando valentia\ntornou-se um rapaz perdido.\n\nUm dia Zé Colatino\nchegou a inclinação\ndisse: — Chiquinha eu agora\nsou homem de posição\nquem chegar em minha porta\né com o chapéu na mão.\n\nChiquinha disse: — José\nrepare primeiramente\nolha que no Ceará\ntem muita gente valente\nvamos fazer nossos queijos\nnão queira ser insolente.\n\n— Chiquinha eu tenho coragem\nfiado n'uma oração\nquando boto-a no pescoço\nfico logo valentão\nvocê vai ver este povo\ncomo me toma a benção.\n\nChiquinha pôs-se a chorar\ncom muita pena dizia\n— José eu tenho desgosto\ndesta tua valentia\nque só me vem dar trabalho\ncasei porque não sabia.\n\nUma noite Colatino\nna festa do Quixadá\nperdeu o dinheiro no jogo\npois não sabia jogar\nfez o primeiro barulho\ndeu começo ao seu azar.",
+   "José apagou a luz\nrasgou cartas de beralho\nvirou mêsa, quebrou louça\nfazendo grande esbandalho\nquiz dar no dono da casa\npara mostrar seu trabalho\n\nEntão o dono da casa\nnão alisava menino\ndisse: — cabra malcriado\neu quero dar-lhe um ensino\ndeu uma surra de páu\nno tal José Colatino.\n\nO capitão Deodato\nficou muito conspirado\nporque seu genro Zezinho\nse achava desfeitado\nmas disseram que o rapaz\nêle mesmo foi culpado.\n\nDepois José Colatino\nfoi dar em um inspetor\nporque não tinha cercado\na casa do jogador\nlevou a segunda surra\npara não ser agressor.\n\nColatino estava na feira\ne queria dar n'um soldado\nainda abanou os queixos\nde um sub-delegado\nlevou a terceira surra\nficou muito maltratado.\n\nO capitão Deodato\nestava muito desgostoso\ndizia: — êste meu genro\ninda briga de teimoso\nquer brigar sem ter idade,\nnão pode com criminoso\n\nDepois foi visto José\nna beira d'uma estrada\nemboscando um inspetor\narmado de uma espingarda\nlá levou a quarta surra\ne a arma lhe foi tomada.\n\nE José chegou em casa\nfalando muito zangado\ndisse: — Chiquinha eu agora\nsó não matei um safado\nporque me tomou a arma\nmas pegou-me descuidado.\n\nChiquinha disse: — José\ntú vais te acomodar\ntú és ainda criança\nnão sabes o que é brigar\nou tú endireitas a vida\nou morres de apanhar.\n\n— Chiquinha eu vou agora\nsair no mundo a brigar\neu quando vejo um barbado\nminha vontade é o matar\nsó com sessenta processos\né quando eu posso voltar.\n\nSeguiu José Colatino\nnas feiras aonde passava\nqueria mostrar coragem\na todo mundo insultava\nno barulho de fim de feira\nsempre José apanhava.",
+   "Onde José via teima\nqueria ser muito máu\ngritava: — que é isto aqui?\neu já meto o bacalháu\neu aqui não vejo homem...\ncom pouco estava no péu.\n\nJosé voltou com dois anos\ndas fronteiras do Estado\ncom noventa e nove surras\nque o povo tinha lhe dado\no capitão Deodato\nde tudo estava informado.\n\nO capitão Deodato\narrojou-se nessa hora\ndizendo: — \"seu\" Colatino\naqui o senhor não mora\nse suma da minha vista\ndesde já pode ir embora.\n\n— Por isso a minha família\nestá muito injuriada\ne você levando surra\nsem nenhuma ser vingada\nnão me serve ter um genro\nfeito armazém de pancada.\n\nColatino disse: — Chiquinha\no Quixadá não tem vantagem\nvocê fique com seu pai\nque eu vou uma viagem\naté encontrar um homem\nque aguente minha coragem.\n\n— Nesta terra não tem homem\nque eu me ocupe a brigar\nvou caçar um valentão\nque faça eu me zangar;\nChiquinha, do Piauí\ninda mando lhe buscar.\n\nLogo montou a cavalo\ncheio de animação\ndespediu-se de Chiquinha\ndepois de apertar-lhe a mão\nSeguiu para o Piauí\ncastigar um valentão.\n\nNêste tempo no Piauí\nna cidade de Oeiras\nhavia um valentão\nque veio d'uma fronteira\nvivia dando de peia\nno pessoal da ribeira.\n\nTodo mundo tinha mêdo\nda cara do valentão\npois a vassoura da barba\nprêsa pelo cinturão\nquando êle assanhava a barba\natropelava o sertão.\n\nDizia que estava em guerra\nandava de perna manca\ne carregava um punhal\ndo tamanho d'uma alavanca\no povo só lhe chamava\no comandante Carranca.\n\nOs bigodes dele tinha\nas pontas tão estiradas\nque por detrás das orelhas\nele dava nós de laçadas\nquando ele ia dar n'um\nfazia as barbas assanhadas.",
+   "As moças desta cidade\nsó juntavam casamento\nno dia que o Carranca\ndesse seu consentimento\ngovernava as casas alheias\ne com crime e atrevimento.\n\nTôda casa de negócio\nsó comprava ou só vendia\nse o Carranca quisesse\nisso mesmo consentia\nque os caixeiros só vendessem\nem cada semana um dia.\n\nAssim o povo vivia\nsujeito a êsse assassino\napanhava do Carranca\nhomem, mulher e menino\nquando ninguém esperava\nchegou José Colatino.\n\nEntrou José Colatino\nfedendo a chifre queimado\nnão achando venda aberta\nperguntou admirado\npor qual motivo a cidade\ntinha o comércio fechado.\n\nSaiu-lhe uma mulher\nque lhe deu a explicação\ndizendo: — fale mais baixo\naqui tem um valentão,\nque mata só com a vista\né a fera do sertão.\n\n— A riqueza dos fazendeiros\nd'aqui êle tem tomado\nobriga os homens ricos\nlhe trabalhar alugado\nas moças não casam mais\no povo vive assombrado.\n\n— Se o senhor quer escapar\ncorra e vá se esconder\npois só a barba do homem\nfaz todo mundo tremer\ncarrega as moças que quer\ne quem falar tem que morrer\n\n— Colatino disse: — dona\nonde mora êste danado?\nque quero dar-lhe uma surra\nporque estou destinado\narrancar o gafanhaque\ndum criminoso barbado.\n\nTodo povo abriu as portas\nfazendo reunião,\nColatino deu dois tiros\ninsultando o valentão\ncom pouco vinha o Carranca\nrugindo como leão.\n\nAssanhou barba e bigode\ne gritou de cara feia\n— canalha sem minha ordem\nna rua ninguém passeia\nquem mandou abrir as portas\nleva uma surra de peia.\n\nColatino pulou e disse:\n— está bêbado assassino\nbarbado, cara de sola\nladrão, perverso e mofino\nse prepare p'ra morrer\nnas mãos de Zé Colatino.",
+   "— Eu venho do Ceará\nnunca temi a ninguém\nquando eu pego um criminoso\né o dia que passo bem\ntenho 99 nas costas\ne doido p'ra inteirar cem.\n\nColatino já estava\nacostumado apanhar\nse Carranca puxasse as armas\nele ia se ajoelhar\nmas Carranca, esmoreceu\nque não podia falar.\n\nCom pouco Zé Colatino\ngritava mais animado\n— me tragam fósforo e gás\no Carranca está pegado\npois eu quero tocar fogo\nnas barbas deste danado.\n\nO gafanhaque do Carranca\nJosé enrolou na mão\ncospiu na cara do bruto\ndeu-lhe mais um empurrão,\no Carranca tremia que\nas armas caíram no chão.\n\nO Carranca arrependeu-se\nde se meter no cangaço\nsentiu a faca nas barbas\ncom violento talhaço\nviu que do seu gafanhaque\nJosé tirou um pedaço.\n\nCarranca nunca ouviu\nfalar em tanta vantagem\nJosé com noventa e nove\nse era morte ou pabulagem\nassombrou-se com os gritos\npensando que era coragem.\n\nAbriu da perna a correr\nsaiu coberto de poeira\nColatino, inda atirou-lhe\ndeu-lhe mais uma carreira\no Carranca ganhou a mata\nque ia quebrando madeira.\n\nFicou José Colatino\ncomo chefe respeitado\nentregou as terras tôdas\nque Carranca tinha tomado\ne mandou prender Carranca\nque morreu sentenciado.\n\nApós José Colatino\nmuito rico e respeitado\nescreveu para Chiquinha\nque viesse ao seu chamado\nna cidade de Oeiras\nforam viver descansados."
+  ],
+  "audioFile": "audio/combate-de-jose-colatino-com-o-carranca-do-piaui.mp3",
+  "audioDuration": 814.272,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 166.416
+   },
+   {
+    "title": "Parte 2",
+    "start": 166.416,
+    "duration": 169.2
+   },
+   {
+    "title": "Parte 3",
+    "start": 335.616,
+    "duration": 167.592
+   },
+   {
+    "title": "Parte 4",
+    "start": 503.208,
+    "duration": 170.856
+   },
+   {
+    "title": "Parte 5",
+    "start": 674.064,
+    "duration": 140.208
+   }
+  ]
  }
 ];
