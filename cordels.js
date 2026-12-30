@@ -3886,5 +3886,69 @@ window.CORDELS = [
     "duration": 61.512
    }
   ]
+ },
+ {
+  "id": "a-alma-de-uma-sogra",
+  "title": "A Alma de uma Sogra",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-a-alma-de-uma-sogra.png",
+  "description": "Cordel de Leandro Gomes de Barros (1865–1918): um velho conta à cigana as suas cinco sogras e como a alma da última voltou em sonho com um falso tesouro enterrado. O folheto traz ainda o segundo poema «As Proesas de um Namorado Mofino», com as fanfarronadas de Zé-Pitada diante de Marocas. Transcrição visual integral do scan local, ortografia original mantida.",
+  "source": "Domínio público — transcrição visual integral do scan local do folheto (arquivo alma-de-uma-sogra.pdf em cordel-src/2026-12-29-tarde/candidatos, 16 páginas de scan: páginas impressas 1–15 com os dois poemas e contracapa com o «Aviso» assinado «Leandro Gomes», que comprova a autoria de Leandro Gomes de Barros)",
+  "sourceUrl": "",
+  "pages": [
+   "Em dias do mez passado\nVi n'uma reunião,\nUm trocador de cavallos,\nUm velho tabellião,\nUm criado de um vigario\nE a avó de um sachristão.\n\nVeio uma dessas ciganas\nQue lê a mão da pessoa,\nLeu a mão de um velho e disse:\nVossa mercê anda atôa,\nDe cinco sogras que teve\nNão obteve uma bôa.\n\nE' muito exacto cigana,\nDisse o velho a suspirar,\nA melhor de todas cinco,\nEssa obrigou-me a chorar,\nDepois de morta tres mezes,\nQuase me faz expirar.",
+   "Disse o velho, minha vida,\nDá muito bem uma scena,\nDá um romance e um drma,\nE a obra não pequena.\nO velho tabellião\nQuase qu chora com pena.\n\nO velho ali descreveu\nTodas scenas que deram\nAlguns daquelles ali,\nForam escutar não poderam\nFoi um serviço de gancho\nO que essas sogras fizeram.\n\nEntão a primeira sogra,\nFoi uma tal Marianna,\nTinha os dentes arqueados\nComo a cobra canninana,\nElle casou-se na quarta\nBrigou no fim da semana.\n\nA segunda era uma typa\nAlta, magra e corcovada,\nDamnada para passeios.\nEnredadeira Exaltada\nCavilosa e feiticeira,\nIntrigante e depravada.\n\nPor felicidade delle\nChegou-lhe a fortuna um dia,",
+   "Deu a munganga na velha\nChegou-lhe a hydrophobia,\nFoi morta a tiro no campo\nGraças ao povo que havia.\n\nA terceira se chamava\nGenovéva bota-abaixo,\nEspumava pela boca\nQue a baba cahia em caixo,\nUm dia partiu a elle\nFez-lhe da cabeça um facho.\n\nA quarta era fogo-vivo\nSe chamava Anna-Martello\nFilha de uma tal medonha,\nBala de bronze, cutello,\nParecia um jacaré\nDesses do papo amarello.\n\nEra da côr de gibóia,\nO rosto muito cascudo\nE tinha no céo da bocca\nUm dente gracde e agudo\nEssa engoliu pelas ventas\nUm genro com roupa e tudo.\n\nMeu amigo disse o velho,\nEu me casei innocente\nPorque antes de me casar\nA velha era tão prudente",
+   "Eu disse com os meus botões,\nTenho uma sogra excellente.\n\nDepois que casei, um dia\nEu inda estava deitado,\nVi a velha dar um pulo\nE abecar o creado,\nArrancar-lhe o coração\nE disse este, eu como assado.\n\nVeia á porta do meu quarto,\nDisse: pedaço de um burro,\nInda não se levantou?\nQuer se levantar a murro?\nVoscê, ou cria coragem,\nOu cria cheiro de esturro!...\n\nA derradeira de todas\nNão era muito ruim,\nMe levantava algum falso,\nFallava muito de mim,\nEu teria me banhado\nSe as outras fossem assim.\n\nSempre tinha alguns defeitos,\nMas tambem não era tanto,\nUma vez quiz obrigr-me\nPassar tres dias n'um canto,\nCom um defuncto nas costas,\nFazendo oração a um santo.",
+   "Mas se ella não fosse assim\nA velha fazia gosto,\nMe fazia algum favor\nE depois lançava em rosto\nSe brigavamos Ianeiro,\nFicavamos bem em Agosto.\n\nElla depois de morrer,\nFez um papel temerario\nAjuntou-se co' a alma\nDa avó de um boticario\nE me passaram por sonho\nUm dos contos de vigario.\n\nEssa avó do boticario,\nEm vida votou-me tedio\nPor ter o neto botica\nE eu não comprar remedio;\nMorreu ella e minha sogra\nQuase desgraçam meu predio.\n\nDisse-me a velha em sonho,\nCave lá no pé do muro,\nLá achará uma jarra\nCom moedas de ouro puro,\nE' teu e de minha filha,\nSerão ricos no futuro.\n\nAcordei disse á mulher\nTudo que tinha sonhado",
+   "Disse ella, vá atraz\nDesse thesouro enterrado,\nEscavaque o pé do muro,\nSó se lá tiver peccado.\n\nEntão tornei a dormir\nEllas voltaram de novo\nMe disseram a jarra lá\nEstá cheia que só um ovo\nMulher só diz é asneira\nVá excutar este povo!\n\nVá cavar no pé do muro,\nAonde teve um coqueiro,\nDebaixo da raiz delle\nAcha uma lage primeiro\nE debaixo dessa lage\nTem a jarra de dinheiro.\n\nDe manhã me levantei\nE fui logo para lá\nCavei, cncontrei a lage\nDisse contente oh! vem cá\nSabe o que achei? um cortiço\nDe bezouro mangangá.\n\nAli os bezouros todos\nFrecharam em cima de mim,\nEu nem sei como corri,\nJulgnei ali ser meu fim,",
+   "Ouvi a velha gritar,\nBezouros bons, assim sim!\n\nPassei um anno e dous mezes\nCom febre sobre o chão duro,\nTinha febre todo dia\nTrancado num quarto escuro\nE a alma da damnada\nMe esperando no monturo.\n\nA mulher estava dormindo\nPor sonho viu ella vir\nE lhe disse minha filha\nTu não podes resistir\nEu trago aqui um escravo\nQue vem para te servir.\n\nA mulher lhe perguntou\nE lá pelo mnndo eterno\nExiste tambem escravo?!\nFilha lá tudo é moderno\nMinha mãi onde achou este?\nDisse a velha, no inferno.\n\nMinha mulher disse ali,\nJesus, Maria e José,\nA velha espanton-se, e disse:\nAtrevida! como é?\nQue chama por tres pessoas\nDe quem eu perdi a fé.",
+   "Disse a velha se mordendo,\nEu parto senão me acabo,\nDiabos carreguem meu genro,\nQue nem sogra dá-lhe cabo,\nSahiram então se mordendo\nA velha com o diabo.\n\nEssa tal de bota-abaixo\nNo dia que ella morreu\nEu lhe mostrei uma imagem\nPois a velha inda se ergueu\nArrebatou-me a imagem\nDeu um bote e me mordeu.\n\nDepois de morta tres annos\nOnde sepultaram ella\nNasceu em cima da cova\nTres toceiras de mazella\nUm livro de nova seita\nAchou-se no caixão della.\n\nA cobra era nova seita\nEu conheci o mysterio\nE eu pude conhecer\nQue o acto não era serio,\nTanto que eu disse logo,\nDesgraçou-se o cemitrio."
+  ],
+  "audioFile": "audio/a-alma-de-uma-sogra.mp3",
+  "audioDuration": 945.312,
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 46.56
+   },
+   {
+    "title": "Parte 2",
+    "start": 46.56,
+    "duration": 66.12
+   },
+   {
+    "title": "Parte 3",
+    "start": 112.68,
+    "duration": 66.888
+   },
+   {
+    "title": "Parte 4",
+    "start": 179.568,
+    "duration": 68.976
+   },
+   {
+    "title": "Parte 5",
+    "start": 248.544,
+    "duration": 65.544
+   },
+   {
+    "title": "Parte 6",
+    "start": 314.088,
+    "duration": 68.976
+   },
+   {
+    "title": "Parte 7",
+    "start": 383.064,
+    "duration": 68.712
+   },
+   {
+    "title": "Parte 8",
+    "start": 451.776,
+    "duration": 61.68
+   }
+  ]
  }
 ];
