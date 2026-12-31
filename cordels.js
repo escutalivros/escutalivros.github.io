@@ -4480,5 +4480,74 @@ window.CORDELS = [
     "duration": 30.24
    }
   ]
+ },
+ {
+  "id": "panellas-que-muitos-mexem",
+  "title": "Panellas que Muitos Mexem",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-panellas-que-muitos-mexem.png",
+  "description": "Sátira política em sextilhas de Leandro Gomes de Barros (folheto de 1915, subtítulo 'Os Guizados da Politica'): o Brasil é uma panella que todos querem mexer — União, Estados e municípios temperam, brigam pelo quengo maior e montam no 'burro velho' do país, enquanto o povo fica com o caldo peior. Segundo poema do folheto 'A Secca do Ceará' (o primeiro já está no catálogo). Texto integral da edição de 1915, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1915 (Recife, à venda na casa do auctor e editor em Areias, Arrabalde do Recife); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Leandro_Gomes_de_Barros_-_A_secca_do_Cear%C3%A1%3B_Panellas_que_muitos_mexem_%281915%29.pdf",
+  "pages": [
+   "PANELLAS QUE MUITOS MEXEM\n\nNão ha quem possa intender\nEsta politica actual\nTudo se queixa a um só tempo\nTudo maldiz-se em geral\nVem quebrar-se o pau nas costas\nDo governo federal.",
+   "Porque ve-se uma bancada\nUm, dois, tres, querem d'um geito\nQuatro, cinco, seis e sete,\nAcham naquillo um defeito\nOito, nove, dez e onze,\nAcham que não está direito.\n\nUm diz: eu quero é assim,\nDiz outro: eu quero é assado,\nDiz outro: eu quero é cosido,\nDiz outro: eu quero é guisado,\nOutro diz: eu quero é crù,\nDiz outro: eu quero é queimado...\n\nO Brasil hoje que está\nFigurando uma panella\nA politica, cosinheira\nEstá tocando fogo nella\nMas tem mil mortos a fome\nPor alli a redor della.\n\nAquelle que tem mais força\nChega com o quengo maior\nAquelle fraco e mirrado\nTraz um quenguinho menor\nVem tarde se mette o quengo\nToca-lhe o caldo peior.",
+   "Diz o que tem quengo grande\nVocê não pode tirar\nA panella me pertence\nSó eu posso desfructar\nDiz o quengo pequenino\nVocê tem com que passar...\n\nSua barriga está cheia,\nEu vou tirar minha parte\nSou brazileiro é preciso\nQue coma bem e me farte,\nSe me faltar a justiça\nEu salto no bacamarte.\n\nDiz outro eu quero a panella\nE' para o lado de cá...\nOutro lhe diz não senhor\nSe está ahi deixe está\nDiz outro eu quero é alli\nDiz outro eu quero aculá.\n\nUm vem puxa pelo beiço\nE outro pela barriga\nOutro agarra pelo fundo\nE nisso vai uma intriga\nE' como cachorros juntos\nVem terminar n'uma briga.",
+   "Em quanto fulano briga\nDiz cicrano eu me aproveito\nPedro corre atraz de Sancho\nPaulo cá procura o geito\nVai ao cofre da nação\nLá fica o buraco feito.\n\nDiz Paulo quem fez foi Sancho\nMas Sancho diz que não fez;\nO thesouro federal\nFicou roubado de vez\nAhi não pode haver crime\nPorque foi dado entre trez.\n\nDizia o velho rifão\nQue esse negocio de trez\nFoi uma sociedade\nQue um dia o diabo fez\nTanto que o proprio diabo\nSahiu logrado de vez.\n\nEra o diabo e a sogra\nE a mãe de um nova ceita\nCompraram um pote de leite\nDepois da compra estar feita\nO diabo conheceu\nQue perdia na receita.",
+   "Botaram o leite a qualhar\nVinha o diabo e mexia\nDepois vinha a sogra delle\nE o pote descobria\nVinha a mãe do nova ceita\nAtraz de tudo e bebia.\n\nQuando o diabo foi ver\nSe o leite estava qualhado\nNem mesmo o fundo do pote\nDe leite estava molhado\nDisse o diabo dos tres\nEu fui que fiquei logrado.\n\nFoi mesmo como a politica\nDesse governo actual;\nO Brazil é a panella,\nO Estado bota sal,\nO Municipio tempera,\nQuem come é o federal.\n\nE desde o principio anda\nUma historia espalhada\nPouca herança e muito herdeiro\nUm herda muito outro nada\nPanella que muitos mexem\nOu sae ensôça ou salgada",
+   "E o Brasil é panella\nQue ainda ninguem graduou-a\nAffonso Penna mecheu-a\nNilo Peçanha salgou-a\nHermes agora botou agua\nDessa vez sim! desgraçou-a.\n\nE ninguem pode entender\nO juizo que se faz\nUm diz: ella estava ensôça\nNilo botou sal de mais\nHermes botou agua e diz\nO erro já vem de atraz.\n\nQuem se encommodar se mude,\nQuem não gostar coma menos,\nO mais que faço é dizer\nFaça os bocados pequenos\nVá plantar feijão macaça\nQue dá em todos terrenos.\n\nEu não tenho o que fazer\nE não afroxo a panella\nVem um bota sal de mais\nOutro destempera ella\nOutro bota sal de novo\nQuerendo se apossar della.",
+   "Correm 10 e 12 atraz\nDe uma só candidatura\nA cadeira é uma só\nE elles essa fartura\nDurmir com um barulho deste\nNem mesmoo diabo atura.\n\nO Brazil um burro velho\nQue já está de lingua branca\nTanto peso em cima delle\nEsse desgraçado estanca\nO Rio montou-se no meio\nS. Paulo saltou na anca.\n\nO Rio de Janeiro diz\nEu sou o domno do burro\nO Rio Grande do Sul\nDiz não o dou nem a murro\nEmbora que nossa terra\nFique fedendo a esturro.\n\nE todos querem montar\nNão sei quem fica montado\nA casaca diz eu monto\nFique quem quizer massado\nA opposição de fora\nDiz, ha! pinheiro Machado!...",
+   "Diz ahi Minas Geraes\nAssim eu monto tambem\nE se eu não montar nelle\nTambem não monta ninguem\nO Rio Grande do Sul\nBota as esporas lá vem!\n\nO burro magro das luctas\nPela a idade caduco\nCom 4 Estados em cima\nLá vem tambem Pernambuco\nOuve Maceió dizer\nEu sou que não sou maluco\n\nManaos, Pará, Maranhão,\nCeará e Matto Grosso\nUns saltam-lhe nas orelhas\nOutros montam no pescoço\nOutros entram pelas ventas\nChupam-lhe osso por osso.\n\nO Acre diz eu tambem\nTenho razão de fallar\nDou muito capim ao burro\nTenho direito a montar\nToda borracha daqui\nVai para o burro estragar",
+   "O que ha em mnihas zonas\nVai para o Rio de Janeiro\nO Estado federal\nNão gosta de seringueiro\nDaqui para lá vai ouro\nDe lá só vem desordeiro.\n\nMarinheiros revoltosos\nIndividuos deportados\nBatedores de carteiras\nSujeitos mal comportados\nJogadores e assassinos\nEntes mal recommendados.\n\nO Ceará coitadinho\nNão tem a quem se queixar\nLança as vistas para o burro\nPorem não pode montar\nSó se um dia apodrecido\nTambem podesse o pegar.\n\nBahia, Rio de Janeiro,\nSão Paulo e Minas Geraes,\nEssem disem o burro é nosso\nA ninguem pertence mais\nDiz Porto Alegre isto é\nFilho dos meus Arsenaes."
+  ],
+  "audioFile": "audio/panellas-que-muitos-mexem.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 18.744
+   },
+   {
+    "title": "Parte 2",
+    "start": 18.744,
+    "duration": 67.608
+   },
+   {
+    "title": "Parte 3",
+    "start": 86.352,
+    "duration": 60.936
+   },
+   {
+    "title": "Parte 4",
+    "start": 147.288,
+    "duration": 62.28
+   },
+   {
+    "title": "Parte 5",
+    "start": 209.568,
+    "duration": 61.44
+   },
+   {
+    "title": "Parte 6",
+    "start": 271.008,
+    "duration": 64.944
+   },
+   {
+    "title": "Parte 7",
+    "start": 335.952,
+    "duration": 63.672
+   },
+   {
+    "title": "Parte 8",
+    "start": 399.624,
+    "duration": 61.68
+   },
+   {
+    "title": "Parte 9",
+    "start": 461.304,
+    "duration": 63.216
+   }
+  ]
  }
 ];
