@@ -4549,5 +4549,131 @@ window.CORDELS = [
     "duration": 63.216
    }
   ]
+ },
+ {
+  "id": "bento-o-milagroso-de-beberibe",
+  "title": "Bento, o Milagroso de Beberibe",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-bento-o-milagroso-de-beberibe.png",
+  "description": "Sátira em sextilhas de Leandro Gomes de Barros (folheto de 1912): em Beberibe, Pernambuco, corre a fama de um santo curandeiro cuja água de pote cura tudo — ressuscita defunto, faz crescer bigode e cavagnac em minutos e rejuvenesce velhos — até o narrador, rejuvenescido, não ser reconhecido pela própria família. Primeiro poema do folheto 'Peleja de Antonio Baptista e Manoel Cabeceira' (o segundo poema entra como título próprio). Texto integral da edição de 1912, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1912 (Typ. do Jornal do Recife; à venda na Rua do Alecrim); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Leandro_Gomes_de_Barros_-_Bento%2C_o_milagroso_de_Beberibe%3B_Peleja_de_Antonio_Baptista_e_Manoel_Cabeceira_%281912%29.pdf",
+  "pages": [
+   "BENTO, O MILAGROSO DE BEBERIBE\n\nPernambuco é um Estado\nAonde tudo se apoia\nE quasi todos os annos\nVem de novo uma pinoia,\nEste anno em Beberibe\nMilagre já está de boia.\n\nO que já morreu está morto\nE quem escapou não morre,\nDevemos aproveitar\nEmquanto o alambique corre,\nAinda que a morte venha\nTem o Bento que soccorre.\n\nUm dia desses, eu vindo\nDa Fabrica Camaragibe,\nDe volta vi muita gente\nNo cáes de Capibaribe,\nTudç, dizia a um tempo :\n—Tem um santo em Beberibe.",
+   "Dirigi-me a um rapaz\nE perguntei-lhe o que era ;\n—Disse o rapaz—é um homem\nQue o povo no cáes espera,\nCura gente com milagre\nE é curador de vera.\n\nEu indaguei como era\nA cura que elle fazia,\nEntão o moço me disse\nQue com certeza sabia\nEra com almas de indios\nE agua de pote, fria.\n\nTanto que o rapaz disse :\n—Vai se fechar o hospital ;\nA pharmacia, adeus viola,\nA medicina vae mal.\nRemedio perdeu a moda,\nSe acaba tudo afinal.\n\nDisse a pessoa—elle lá\nFaz a cousa de maneira,\nQue a «Saude da Mulher»\nE o «Elixir de Nogueira»\nTem o valor das bananas\nDe tarde, no fim da feira.\n\nCom almas de dez caboclos\nE um frasco d'agua fria",
+   "Cura erysipelae lasthma\nRheumatismo e anemia,\nDôr de cabeça, enxaqueca,\nBexiga o dyspepesia.\n\nRenova a pessôa velha,\nPõe na edade que quer,\nFaz cair cabellos brancos\nDa pessôa que os tiver\nFaz serem pretos ou louros,\nDa côr que o dono quizer.\n\nOs reporters de um jornal\nForam lá, tomaram nota.\nDisse-lhe um dos curados\nQue ali não tinha lorota\nO homem aqui tira lingua\nEndireita e depois bota.\n\nChegou um aleijado\nQue causava até assombro,\nAs pernas já estavam seccas\nTinha nas costellas um rombo,\nFoi lá em duas molêtas\nVoltou com ellas no hombro.\n\nAqui havia uma moça\nPobresinha, mas, honrada,\nNão a queriam por pobre,\nJá estava desenganada,",
+   "Com 3 gottas d'agua benta\nFoi pedida, está casada.\n\nDizem que no Amazonas\nElle ganhoa até apostas\nE uma viuva lá\nFoi uma das grandes mostras\nBotou agua no defunto\nTrouxe elle vivo nas costas.\n\nElla foi ao cemiterio\nViu a cova do defunto,\nTirou da agua do Bento\nE passou na cova um unto,\nNão trouxe dois outros vivos\nPorque achei que era muito.\n\nEu fui um dos que fui lá\nQuando elle appareceu,\nMeu bigode era pequeno\nMas num instante cresceu\nTanto que minha mulher\nDisse que não era eu.\n\nQuando os meninos me viram\nFoi sem limite o sussurro,\nUm me ameaçava pau,\nOutro soltava-me murro,\nGritando tudo a um tempo:\nUm pai assim só p'ra burro.",
+   "A mulher me perguntou\nE quem é vossa mercê ?\nEu disse sou seu marido.\nElla disse—quem você ?\nDisse—o caçula de todos:\nEsse é lá papai o que !\n\nDisse o menino papai\nE' um velho rabugento\nTem cento e vinte janeiros\nJá tem o couro cinzento\nO Sr. ainda é rapaz\nRobusto e bem corpulento.\n\nO Sr. diz que é papai ?\nPorém, assim não se safa\nO palitot de papai\nParecia uma tarrafa\nA cabeça côr de neve\nO queixo como garrafa.\n\nO Sr. aqui não entra\nDa calçada logo arribe\nSenão eu metto-lhe o pau\nPois a lei não me prohibe\nEu disse sou teu pai mesmo\nVim hoje de Beberibe.\n\nNa bolsa no corpo em tudo\nEu já sentia desfalque",
+   "Foi tocar nagua do Bento\nSenti inteiro meu frack\nApareceu-me bigode\nE nasceu-me cavangnac.\n\nAhi o menino disse\nHoje eu levo mamãe lá\nElla vive muito rouca\nEu lhe disse: deixe está\nVocê é muito creança\nAinda não sabe o que ha.\n\nSogra muda e mulher rouca\nSão de bem necessidade\nEsses dois incommodos nellas\nSão de grande utilidade\nQuando nada essas assim\nDescançam a humanidade.\n\nO menino perguntou-me\nPapai como isso se deu ?\nDe que forma é esse homem ?\nComo foi que appareceu ?\nCahiu do ceu por descuido ?\nSeria trovão que deu ?\n\nEntão eu disse: não sei\nSe elle foi ou não nascido\nSó sei que elle faz milagre\nE é muito concorrido.",
+   "Muito breve o hospital\nSerá até demolido.\n\nMas que remedio dá elle ?\nO menino perguntou :\n— Eu disse: agua do pote\nFoi o que elle me applicou.\nBebi e com 10 minutos\nO cavagnac apontou.\n\nMuitos dizem que elle é santo\nVeio do céo enviado\nAssim dizem dez ou doze\nA quem elle tem curado\nE' cada espiritão\nQue está ali encostado.\n\nTomara que elle não vá\nPara as bandas de Santo Amaro\nAs sogras no cemiterio\nSó andam tomando faro\nE minha sogra esta lá\nSe sahir me custa caro.\n\nSegundo o que eu tenho ouvido\nDizer o que elle está fazendo\nCego já tem ido lá\nBebe a agua d'elle e volta vendo\nTem ido gente sem pernas.\nE volta de lá correndo.",
+   "A casa onde elle habita\nVive cheia como um ovo\nAs vezes cura 3 mil\nChega outro tanto de novo\nCom 2 ou 3 potes d'agua\nCura elle todo povo.\n\nAqui tem uma mulher\nQue 3 linguas possuia\nAdmira a todo mundo\nComo é que ella comia\nE 3 linguas n'uma bôcca\nEu nem sei como cabia.\n\nTomou agua milagrosa\nNão tem cicatriz alguma\nTratamento de 10 horas\nElla ficou bôa d'uma\nCahiram logo 2 linguas\nQuasi fica sem nenhuma,\n\nAgora note o leitor\nA que ponto ia chegar\nMulher só tendo uma lingua\nJá não se pode aturar\nExistindo uma com 3\nQuem a podia supportar"
+  ],
+  "audioFile": "audio/bento-o-milagroso-de-beberibe.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 49.704
+   },
+   {
+    "title": "Parte 2",
+    "start": 49.704,
+    "duration": 67.392
+   },
+   {
+    "title": "Parte 3",
+    "start": 117.096,
+    "duration": 68.952
+   },
+   {
+    "title": "Parte 4",
+    "start": 186.048,
+    "duration": 67.056
+   },
+   {
+    "title": "Parte 5",
+    "start": 253.104,
+    "duration": 66.528
+   },
+   {
+    "title": "Parte 6",
+    "start": 319.632,
+    "duration": 68.136
+   },
+   {
+    "title": "Parte 7",
+    "start": 387.768,
+    "duration": 67.416
+   },
+   {
+    "title": "Parte 8",
+    "start": 455.184,
+    "duration": 61.656
+   }
+  ]
+ },
+ {
+  "id": "peleja-de-antonio-baptista-e-manoel-cabeceira",
+  "title": "Peleja de Antonio Baptista e Manoel Cabeceira",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-peleja-de-antonio-baptista-e-manoel-cabeceira.png",
+  "description": "Peleja em sextilhas dialogadas (B/C) de Leandro Gomes de Barros (folheto de 1912): o jovem cantador Antonio Baptista, discípulo da escola de Romano, desafia o velho Manoel Cabeceira, e os dois trocam bravatas sobre Romano, Germano e Ugulino, juventude e velhice, até o desafio final de força. Segundo poema do folheto 'Bento, o Milagroso de Beberibe' (o primeiro poema entra como título próprio). Texto integral da edição de 1912, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1912 (Typ. do Jornal do Recife; à venda na Rua do Alecrim); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Leandro_Gomes_de_Barros_-_Bento%2C_o_milagroso_de_Beberibe%3B_Peleja_de_Antonio_Baptista_e_Manoel_Cabeceira_%281912%29.pdf",
+  "pages": [
+   "PELEJA DE ANTONIO BAPTISTA E MANOEL CABECEIRA\n\nA. B.—Sr Manoel Cabeceira\nEu son Antonio Baptista\nCanto a 4 ou 5 annos\nMas nunca per li conquista\nDesejo cantar comsigo\nTirar-lhe o panno da vista\n\nCabeceira—menino quem é você ?\nTão novo e tão malcreado\nIsso foi falta de couro\nSeu pae era descuidado\nNão o cortou em pequeno\nDeixou-o precipitado.\n\nB—Cabeceira eu aprendi\nNa escola de Romano,\nQue no logar que cantava\nDeixava a mostra do panno\nTomei lição com Ugulino\nMe exercitei com Germano.\n\nC—Eu cantei com todos esses\nAntes do senhor nascer,",
+   "Fiz Romano atropellar-se\nE fiz Germano correr\nAbocanhei Ugulino\nPorem não pude o morder\n\nB—Pode ter sido um Romano\nAlgum velho muito antigo\nO que foi meu professor\nSó sendo por um castigo\nE Germano da alagôa\nNunca correu de perigo.\n\nC—Se Germano fosse vivo\nInda fosse cantador\nEu mandaria chamal-o\nJuntava-o com o senhor.\nPara dar de uma vez só\nEm discipulo e professor.\n\nB—Você via nessa hora\nO sol gelar e tremer\nDefunto na sepultura\nErguer a fronte e gemer\nO mar vomitar as aguas\nAs almas do céu descer.\n\nC—no tempo que eu era moço\nQue dava muito em menino\nNo dia que eu pegava\nUm cantador pequenino",
+   "Só quem podia acudil-o\nEra Germano ou Ugolino.\n\nB—Eu podia ter 3 annos\nAinda brincava nú,\nMas um dia fiz um velho\nSubir num mandacarú\nSem roupa, e até calçado\nCom botas de couro crú.\n\nC—Menino você assim\nSe habilita advertir\nSó sabe multiplicar.\nNão sabe diminuir\nO defeito foi do mestre\nQue lhe ensinou a mentir.\n\nB—Digo como José Duda!\nUm cantor de Pernambuco\nRespeite-se o homem velho\nQuando errar que está caduco\nQuem ignorar um velho\nE' tido por um maluco.\n\nC—Em moço sempre cantei\nCom Romano no Teixeira\nUgulino em Sergipe\nIgnacio da Catingueira\nVia-se mais de 10 duzias\nDe cantadores crueiça.",
+   "B—Romano era professor\nGermano decurião\nUgulino era vigario\nPatricio era capellão\nE Verissimo era rapaz\nServia de sachristão.\n\nC—Você fallou na igreja\nDevia ir ao final\nQuando se faz uma obra\nSe aprompta tudo em geral\nFaltou-lhe o bispo e o nuncio\nO papa e o cardeal\n\nB—Meu velho dou-lhe conselho\nAfine mais a memoria\nProcure o bisaco velho\nVer se ainda acha uma historia\nE se despeça da vida\nComo Lucifer da gloria.\n\nC—Não admiro Alexandre\nGuerrear com tal vantagem\nNapoleão luctar tanto\nSó perder uma viagem,\nMas você partir a mim ?\nAcho ter muita coragem.\n\nB—Collega, vamos agora\nVer quem sustenta o rojão",
+   "Com pouco o dia amanhece\nE eu tenho obrigação,\nO senhor está muito velho\nNão aguenta questão.\n\nC—Baptista eu já sou idoso,\nPorem, meu nome inda brilha,\nEu ainda caço de noite,\nRastejo e não perco trilha,\nDou tapa em bocca de moço\nQuo os dentes dançam quadrilha.\n\nB—Eu sempre ouvia dizer\nPor minha mãe e meu pae,\nCarreira de velho é chôto\nE não chega aonde vae\nE só levanta poeira\nNa occasião que cae.\n\nC—O senhor se orgulha tanto\nQuando falla em mocidade\nEu nmnca tive esse orgulho\nQuando tinha sua edade,\nTem mais moços do que velhos\nNo chão da eternidade.\n\nB—A velhice nesse mundo\nPode ser equiparada\nCom uma fructa na feira\nDepois de estar bem passada,",
+   "Que no fim da feira o dono\nDá por pouco mais ou nada.\n\nC—Baptista eu sou cantador\nQue não aggravo a ninguem\nCanto com todos os collegas,\nPorem, os tratando bem,\nNunca gostei de notar\nDefeitos que os outros têm.\n\nB—Eu vi o senhor chegar\nFallando um pouco imprudente,\nContando muitas bravuras\nDando signal de valente,\nEu disse: esse velho acode\nLa vae madeira p'ra frente.\n\nC—Você é moço, eu sou velho\nMas, não estou desanimado,\nBarco só deve perder-se\nDepois de bem carregado,\nO risco que corre o páo\nCorre tambem o machado.\n\nB—Meu machado é de aço puro\nPode a tudo resistir\nSó Nicrando em Pajeú\nFoi quem poude o construir\nNicandro não faz machado\nPara qualquer páo partir.",
+   "C—Essas obras de Nicandro\nA mim jamais admira\nEu tenho uma fouce d'elle\nQue não corta nem embira\nElle me fez um machado\nQue até em sêbo se vira.\n\nB—Vossa mercê olvidou-se\nOu quer fallar por paixão\nNão vê mais aonde bate\nE' essa toda a razão.\nPensa que corta a madeira\nEstá enganado, é o chão.\n\nC—Você tem toda razão\nDe o exaltar, é parente\nQuem gaba o noivo é a noiva\nIsso é cousa differente\nNão ha quem taxe o que é seu\nSendo desgraçadamente.\n\nB—Cabeceira vamos ver\nDe nós quem mais força tem\nDesgraça não quer conselho\nPobresa não quer vintem\nEm pilão que eu pisar milho\nPinto não come xerem.\n\nC—Baptista já estou cançado\nE não sei mais o que diga",
+   "Cantador nas suas unhas\nE' mesmo que ter bexigas\nO senhor é raciado\nCom onça ou gallo de briga.\n\nB—Meu velho eu sou raciado\nCom homens de intelligencia\nHomens que não estudaram,\nPorem tiveram sciencia\nTiveram por mestre os livros\nNas aulas da Providencia\n\nB—E eu fiquei no lugar\nDe Romano no Teixeira\nDe Ugulino conhecido\nPor cantador de primeira\nSou inspector dessas zonas\nGoverno qualquer ribeira\n\nB—Si ainda eu tiver um filho\nEsse fica em meu lugar\nPara onde eu governei\nOutro não ir governar\nA onde existir meu nome\nCantador não pode entrar."
+  ],
+  "audioFile": "audio/peleja-de-antonio-baptista-e-manoel-cabeceira.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 57.648
+   },
+   {
+    "title": "Parte 2",
+    "start": 57.648,
+    "duration": 66.216
+   },
+   {
+    "title": "Parte 3",
+    "start": 123.864,
+    "duration": 66.936
+   },
+   {
+    "title": "Parte 4",
+    "start": 190.8,
+    "duration": 67.824
+   },
+   {
+    "title": "Parte 5",
+    "start": 258.624,
+    "duration": 68.832
+   },
+   {
+    "title": "Parte 6",
+    "start": 327.456,
+    "duration": 70.464
+   },
+   {
+    "title": "Parte 7",
+    "start": 397.92,
+    "duration": 69.384
+   },
+   {
+    "title": "Parte 8",
+    "start": 467.304,
+    "duration": 57.504
+   }
+  ]
  }
 ];
