@@ -4849,5 +4849,117 @@ window.CORDELS = [
     "duration": 59.232
    }
   ]
+ },
+ {
+  "id": "a-guerra-de-canudos",
+  "title": "A Guerra de Canudos",
+  "author": "João Melquíades Ferreira da Silva",
+  "category": "Cordel",
+  "cover": "cover-a-guerra-de-canudos.jpg",
+  "description": "Cordel em 80 sextilhas sobre a Guerra de Canudos (1896-1897): o poeta-soldado João Melquíades Ferreira da Silva, veterano que serviu no 27º Batalhão, narra as expedições de Pires Ferreira, Febrônio de Brito e Moreira César e a campanha final de Artur Oscar até a tomada de Canudos em 5 de outubro. Texto integral do folheto, ortografia de época mantida. O folheto circulou anônimo; a autoria é atribuição erudita de José Calasans, a partir dos dados biográficos dos próprios versos.",
+  "source": "Domínio público — transcrição integral de José Calasans do folheto de João Melquíades Ferreira da Silva (1869–1933), no item 'bibliografiacanudense' do Internet Archive (Bibliografia Canudense / Canudos na Literatura de Cordel); folheto original de 16 páginas, 80 sextilhas, s.l., s.d.",
+  "sourceUrl": "https://dn790001.ca.archive.org/0/items/bibliografiacanudense/a_guerra_de_canudos.pdf",
+  "pages": [
+   "No ano noventa e sete\nO exército brasileiro\nAchou-se comandado\nPelo general guerreiro\nDe nome Artur Oscar\nContra um chefe cangaceiro.\n\nErgueu-se contra a República\nO bandido mais cruel\nIludindo um grande povo\nCom a doutrina infiel\nSeu nome era Antonio\nVicente Mendes Maciel.\n\nPor causa dêste bandido\nTer a mãe assassinado\nFugiu do Aracati\nDo Ceará seu Estado\nVestia-se como frade\nSe conservando barbado.\n\nDe alpercatas, um cajado\nArmado de valentia\nSeu pensamento era o crime\nOutra causa não queria\nAgradou-se de Canudos\nQue é sertão da Bahia.\n\nPara iludir ao povo\nIgnorante do sertão\nInventou fazer milagre\nDizia em seu sermão\nQue virava a água em leite\nConvertia as pedras em pão.",
+   "Criou-se logo em Canudos\nUm batalhão quadrilheiro\nPara exercitar os crimes\nDe um chefe cangaceiro\nEntão lhe deram três nomes\nDe Bom Jesus Conselheiro.\n\nOs homens mais perversos\nDe instinto desordeiro\nDesertor, ladrão de cavalo,\nCriminoso e feiticeiro,\nVieram engrossar as tropas\nDo fanático Conselheiro.\n\nDispondo o Conselheiro\nDe gente a sua vontade\nLevantou duas Igrejas\nE construiu uma cidade\nSe fêz govêrno dela\nCom muita ferocidade.\n\nTomou vinte léguas em roda\nCom as fazendas de gado\nMatando os fazendeiros\nDeixando prédios arrasados\nE muitos para escapar\nForam os seus recrutados.\n\nConfiado no cangaço\nE nos crimes que fazia\nAcabou com os impostos\nPelo centro da Bahia\nDizendo que mais tarde\nRestaurava a monarquia.",
+   "Foi acabar com Canudos\nA primeira expedição\nDo tenente Pires Ferreira\nQue chegando ao sertão\nFoi ferido com as praças\nVoltou sem ganhar ação.\n\nNa guarnição da Bahia\nO comando do distrito\nBaixou em ordem do dia\nDo telegrama transcrito\nPara nova expedição\no Major Febrônio de Brito.\n\nPartiu o Major Febrônio\nComandando um batalhão\nDe quatrocentos soldados\nCom dois Krups e munição\nOs jagunços no Cambaio\nCortando-lhe a direção.\n\nPor oito mil jagunços\nFoi o Major atacado\nO Major para o combate\nMandou formar um quadrado,\nNa luta o bravo Major\nFicou muito admirado.\n\nConheceu o major Febrônio\nQue a guerra não vencia\nMorreram dez soldados\nDe sua infantaria\nMatou noventa jagunços\nE voltou para a Bahia.",
+   "Foi tirado Moreira César\nCom o 7.° de Infantaria\nUm contingente de engenheiro\nUm esquadrão de cavalaria\nVeio engrossar as tropas\nDa guarnição da Bahia.\n\nO govêrno da Bahia\nCom histórias traiçoeiras\nDisse a Moreira César\nCanudos é uma asneira\nLá só tem duzentos homens\nE umas velhas rezadeiras.\n\nMoreira César enganado\nSubiu para o alto sertão\nCom mil e duzentos homens\nQuatro peças e munição\nMarcharam três coronéis\nCom esta expedição.\n\nSabendo o Conselheiro\nNotícia por seu espia\nQue o Moreira César\nSôbre o Canudo investia\nEstava com três léguas\nChegava no outro dia.\n\nInformado o Conselheiro\nQue só vinha uma brigada\nRetirou logo os piquetes\nDe sua guarda avançada\nPara derrotar o César\nLhe confiou a entrada.",
+   "Avançou Moreira César\nEm ala de batedores\nSem encontrar resistência\nPara seus franqueadores\nAssim entrou em Canudos\nEm linha de atiradores.\n\nLevantou-se o Canudos\nQual marimbondo assanhado\nCom grande fuzilaria\nEntrou a morrer soldado\nFoi logo Moreira César\nGravemente baleado.\n\nMoreira César afastando\nNa Favela acampou\nDeu parte aos companheiros\nDo balaço que tomou\nE o comando das fôrças\nAo Tamarindo entregou.\n\nMorreu Moreira César\nPerdeu-se um homem guerreiro\nEsmoreceu Tamarindo\nSeu intento derradeiro\nMandou tocar retirar\nCom mêdo do Conselheiro.\n\nDeu coragem aos jagunços\nQue ao ouvir tocar retirada\nCorreram pelas veredas\nEmpiquetando a vanguarda\nAbondonaram os feridos\nDisparou tôda brigada.",
+   "No Angico Tamarindo\nTerminou sua partida\nFoi varado de um bala\nDizendo: \"pela ferida\nDou quatro contos de réis\nA quem salvar minha vida\".\n\nSenhor Major Cunha Mattos\nTome conta da brigada\nSustente o fogo de costa\nCom a mesma retirada\nE não me deixe morrer\nAs mãos desta jagunçada.\n\nEscapa, escapa, soldado\nQuem tiver perna que corra\nQuem quiser ficar que fique\nQuem quiser morrer que morra\nHá de nascer duas vêzes\nQuem sair desta gangorra.\n\nA artilharia de pesada\nFicou sem proteção\nCoitados dos artilheiros\nQue foram pegado a mão\nTomada as bôcas de fogo\nMorta sua guarnição.\n\nO capitão Vilarins\nBatalhou como um leão\nRecebeu muitas feridas\nAbraçou-se com o canhão\nMorreu assim abraçado\nCom as armas da Nação.",
+   "O cabo Daniel\nCom outro seu companheiro\nForam presos com as peças\nA presença do Conselheiro\nEntão ficou o Canudos\nCom peça e chefe artilheiro.\n\nOs cadáveres dos militares\nForam todos encoivarados\nO Coronel Moreira César\nNa coivara foi queimado\nO Coronel Tamarindo\nMorreu num pau amarrado.\n\nTeve um dr. engenheiro\nQue se vendo perseguido\nSubiu a uma montanha\nE lá ficou esquecido\nSofrendo de fome e sêde\nMorreu no bosque perdido.\n\nQueimadas telegrafou\nPara o Rio de Janeiro\nMorto Moreira César\nVítima do Conselheiro\nEsta notícia assustou\nTodo exército brasileiro.\n\nO senhor ministro da guerra\nTratou de telegrafar\nPara todos os comandos\nDe distrito militar\nQue reunisse os batalhões\nUrgente para embarcar.",
+   "Então do Norte e do Sul\nO exército se movia\nVindo tudo se ajuntar\nNo Estado da Bahia\nQueimadas era o ponto\nQue as fôrças se reunia.\n\nO 27.°, não tendo\nVapor para embarcar\nSeguiu em trem expresso\nda Paraíba ao Pilar\nFêz a viagem por terra\nPor ordem de Artur Oscar.\n\nO General Artur Oscar\nNesta operação\nOfereceu-se para ir\nComandar a expedição\nDe acôrdo com o ministro\nE o govêrno da Nação.\n\nAchando-se no Recife\nNum largo da Capital\nO 14.° e o 27º\nFormaram linha lateral\nFêz um pequeno discurso\nNosso bravo general.\n\n“Aqui, disse o general,\nSoldados nossa viagem\nÉ marchar para o inimigo\nDá o passo de coragem\nE voltar no fim da guerra\nGozar da nossa vantagem.”",
+   "O 14 batalhão\nNa guerra é veterano\nNunca recuou combate\nNo mais arriscado plano\nChora sua partida\nO povo pernambucano.\n\nO 27º é batalhão nôvo\nInda não deu campanha\nÉ um batalhão garboso\nTambém quer contar façanha\nQuer seu nome na história\nDas vitórias que se ganha.\n\nForam oito coronéis\nE também três generais\nQuatro tenentes-coronéis\nCom bravos oficiais\nComandando oito brigadas\nDas nossas fôrças legais.\n\nO General Savaget\nPelo Sergipe seguia\nCom a segunda divisão\nQue para Canudos ia\nArtur Oscar e o Barbosa\nSubiram pela Bahia.\n\nA 25 de junho\nNós dormimos no Rosário\nChegamos a 26\nNo tal Rancho do Vigário\nCom mais três léguas dávamos\nNo Canudos sanguinário.",
+   "Amanheceu o domingo\nSeguimos marcha pesada\nEmídio Dantas Barreto\nIa levando a vanguarda\nO 25º e o 27º\nIam dar numa emboscada.\n\nNos marchávamos no silêncio\nA divisão se assustou\nVendo a cinza dos defuntos\nQue o Conselheiro queimou\nEntre a Serra do Angico\nO fogo arrebentou.\n\nO major Severiano\nGritou como mais guerreiro\nDizendo viva a República\nE o exército brasileiro\nJá se botando os feridos\nNa sombra de um umbuzeiro.\n\nNós chegamos em Canudos\nÀs 5 e meia da tarde\nEm uma chuva de bala\nCausando uma mortandade\nCessou fogo com a noite\nJá pela obscuridade.\n\nO coronel Olímpio\nEstendeu artilharia\nNo alto da Favela\nEm ordem de bateria\nComeçou o bombardeio\nNa manhã do outro dia.",
+   "O Conselheiro mandou\nCercar nossa divisão\nFazer melhor pontaria\nSôbre os homens de galão\nPois não temia ao govêrno\nNem a sua expedição.\n\nEntão travou um combate\nRibombava a artilharia\nDo exército e jagunços\nQueimavam a fuzilaria\nTomou-se uma trovoada\nEm todo correr do dia.\n\nAmanheceu 29\nTodo campo ensanguentado\nO general Savaget\nJá estava baleado\nSe enterrando os mortos\nE o hospital medicado.\n\nNove carros de farinha\nOs jagunços havia queimado\nMataram quatro marchantes\nQue vinham fornecer gado\nVi morrer gente de fome\nPorque não houve cuidado.\n\nMorreu o Coronel Flores\nNos combates da entrada\nDantas Barreto assumiu\nO comando da brigada\nLevando o 25º\nBatalhão de sua guarda.",
+   "Um marchante de Vila Nova\nOdiava ao Conselheiro\nChegou a 13 de julho\nCom o coronel Medeiros\nCom a boiada em Canudos\nPara o exército brasileiro.\n\nA 18 do mês de julho\nCom tôda atividade\nDeu-se um ataque em Canudos\nE tomou-se pela metade\nOs mortos foram demais\nContristou nossa vontade.\n\nO nosso comando em chefe\nVendo a tropa num destrôço\nTelegrafou ao govêrno\nMandou pedir um refôrço\nQue para vencer Canudos\nOcupava um grande esfôrço.\n\nO coronel Olímpio\nNesta luta não dormia\nBombardeando Canudos\nOcupado noite e dia\nNão cessava o tiroteio\nDa nossa fuzilaria.\n\nPegou a descer doente\nManquejando pelo pé\nPara a Bahia os feridos\nCom o general Savaget\nO 27º era quem vinha\nDeixá-los nos Jueté.",
+   "Morreram muitos oficiais\nE baixaram para a Bahia\nTanto que um alferes\nDo 15º de Infantaria\nServia como fiscal\nE comando de companhia.\n\nChegou até Monte Santo\nNosso grande Marechal\nBittencourt ministro da Guerra\nCom o refôrço federal\nDo Pará, Manaus e S. Paulo\nVeio a fôrça estadual.\n\nO coronel Olímpio\nCom o 27º batalhão\nTomou a Fazenda Velha\nOnde assestou seu canhão\nEntão daí tôdas as fôrças\nMelhoraram de posição.\n\nChegou o refôrço em Canudos\nPara a luta melhorar\nO general Carlos Eugênio\nIrmão de Artur Oscar\nEntão correu a notícia\nCanudos vai se acabar.\n\nSeguiu-se a linha de fogo\nCirculando o arraial\nFêz-se cêrca dos soldados\nA espécie dum curral\nFicou Canudos cercado\nPela fôrça federal.",
+   "Incendiou-se Canudos\nMuitos morreram queimados\nNas labaredas do fogo\nFicaram carbonizados\nAchou-se as mães em carvão\nCom os filhinhos abraçados.\n\nNosso pavilhão de guerra\nHasteado tremulando\nOs comandos de brigada\nForam o combate apertando\nA vitória da batalha\nNos montes nos procurando.\n\nOs jagunços encurralados\nBrigando sem garantia\nErgueram bandeira branca\nComo quem a paz pedia\nSaiu fora um beatinho\nUma embaixada trazia.\n\nChegou-se ao comando em chefe\nDeu logo a sua embaixada\nOs jagunços mandaram dizer\nA guerra estava acabada\nDeixando êles irem embora\nCom as armas de caçada.\n\nO general respondeu\nNão tinha acôrdo a fazer\nPorque não cuidaram antes\nDêste primeiro dever\nPois êles foram culpados\nDe tanta gente morrer.",
+   "Derramaram muito sangue\nLevaram a vida em matar\nLhe concedo duas horas\nQue venham se apresentar\nÊles ficaram e mandaram\nAs mulheres se entregar.\n\nNo dia 5 de outubro\nA cidade foi tomada\nAs cornetas avisaram\nPelo toque de alvorada\nQue a vitória chegou\nA guerra estava acabada.\n\nFomos chorar pelos mortos\nCompanheiros veterano\nMorreu cinco comandantes\nE o major Severiano\nMais de 5 mil homens\nPisou no solo baiano.\n\nFoi desmanchada a cidade\nTôda telha se quebrou\nDerrubamos as Igrejas\nA madeira se queimou\nA cidade criminosa\nComo tapera ficou.\n\nNa cova do Severiano\nComandante Tupi Calda\nEscreveu-se lembrança fúnebre\nPelos soldados chorada\nSentindo os oficiais\nPerder tão valente espada.",
+   "Conselheiro estava morto\nFoi de seu túmulo arrancado\nLargando barba e cabelo\nHá dias foi enterrado\nEntão viemos embora\nQue tudo estava acabado.\n\nOs oficiais telegrafaram\nDe Queimadas em seguida\nEu também telegrafei\nA minha família querida\nDizendo atravessei\nO tal Canudos com vida.\n\nO Cabo Daniel\nPreso pelo Conselheiro\nEncontrei-o na guerra do Acre\nServindo de artilheiro\nDepois deixei-o em Minas\nVim para o Rio de Janeiro.\n\nBrasileiro é povo mau\nA inveja o crime encerra\nA política é quem impesta\nMais o crime em nossa terra\nPois nos braços da política\nMorreu o ministro da Guerra.\n\nTerminei duas revoltas\nMais fiquei aposentado\nMe lembro do tempo velho\nDo serviço de soldado\nQuando sonho com a guerra\nAcordo entusiasmado."
+  ],
+  "audioFile": "audio/a-guerra-de-canudos.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 75.96
+   },
+   {
+    "title": "Parte 2",
+    "start": 75.96,
+    "duration": 78.792
+   },
+   {
+    "title": "Parte 3",
+    "start": 154.752,
+    "duration": 76.512
+   },
+   {
+    "title": "Parte 4",
+    "start": 231.264,
+    "duration": 76.92
+   },
+   {
+    "title": "Parte 5",
+    "start": 308.184,
+    "duration": 76.248
+   },
+   {
+    "title": "Parte 6",
+    "start": 384.432,
+    "duration": 78.216
+   },
+   {
+    "title": "Parte 7",
+    "start": 462.648,
+    "duration": 76.032
+   },
+   {
+    "title": "Parte 8",
+    "start": 538.68,
+    "duration": 76.896
+   },
+   {
+    "title": "Parte 9",
+    "start": 615.576,
+    "duration": 76.776
+   },
+   {
+    "title": "Parte 10",
+    "start": 692.352,
+    "duration": 76.416
+   },
+   {
+    "title": "Parte 11",
+    "start": 768.768,
+    "duration": 76.752
+   },
+   {
+    "title": "Parte 12",
+    "start": 845.52,
+    "duration": 77.088
+   },
+   {
+    "title": "Parte 13",
+    "start": 922.608,
+    "duration": 78.48
+   },
+   {
+    "title": "Parte 14",
+    "start": 1001.088,
+    "duration": 77.304
+   },
+   {
+    "title": "Parte 15",
+    "start": 1078.392,
+    "duration": 76.104
+   },
+   {
+    "title": "Parte 16",
+    "start": 1154.496,
+    "duration": 76.704
+   }
+  ],
+  "audioDuration": 1231.2
  }
 ];

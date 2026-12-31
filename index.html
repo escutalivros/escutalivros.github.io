@@ -6,7 +6,7 @@
 <title>ZEUS</title>
 <meta name="description" content="ZEUS — audiobooks e ebooks. Ouça e leia onde parou.">
 <meta name="theme-color" content="#0d0a0f">
-<meta name="build" content="20261218.42">
+<meta name="build" content="20261218.43">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -112,7 +112,7 @@ header.app .row{display:flex;align-items:center;justify-content:space-between}
 .pTitle{font-size:19px;font-weight:800;margin:16px 0 2px}
 .pChap{color:var(--muted);font-size:14px}
 input[type=range]{width:100%;accent-color:var(--gold);margin:16px 0 4px}
-/* ===== Barra de progresso do player (build 20261218.42): progresso + buffer ===== */
+/* ===== Barra de progresso do player (build 20261218.43): progresso + buffer ===== */
 .seekBar{position:relative;width:100%;height:22px;margin:16px 0 4px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent}
 .seekBar::before{content:"";position:absolute;left:0;right:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.14)}
 .seekBuf{position:absolute;left:0;top:50%;height:6px;transform:translateY(-50%);border-radius:3px;background:rgba(255,255,255,.38);width:0%}
@@ -160,6 +160,14 @@ select.coverPick{width:100%}
 .comicWrap{margin:0 0 14px}
 .comicImg{width:100%;height:auto;display:block;border-radius:10px;background:#f5edd8;box-shadow:0 8px 28px rgba(0,0,0,.45)}
 .comicImg.remaster{filter:contrast(1.09) saturate(1.14) brightness(1.04) sepia(.12)}
+.illusWrap{margin:0 0 10px}
+.illusImg{width:100%;height:auto;display:block;border-radius:10px;background:#f5edd8;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.illusCap{text-align:center;font-style:italic;color:#d8cdb4;margin-top:10px;font-size:15px;line-height:1.5}
+.illusGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:6px}
+.illusThumb{position:relative;padding:0;border:2px solid rgba(216,205,180,.25);border-radius:8px;overflow:hidden;background:#1a1a22;cursor:pointer}
+.illusThumb.on{border-color:#d4af37}
+.illusThumb img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/4}
+.illusThumb span{position:absolute;right:4px;bottom:3px;background:rgba(0,0,0,.65);color:#f2e7c9;font-size:11px;padding:1px 6px;border-radius:8px}
 .comicTools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
 .comicText{line-height:1.7;color:#e8e0d2;white-space:pre-wrap}
 .readerFig figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.4}
@@ -258,7 +266,7 @@ select.coverPick{width:100%}
   <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" placeholder="Sua senha"></div>
   <button class="btn" id="btnLocalEnter">Entrar / Criar conta</button>
   <p class="small" style="margin-top:14px">Sua conta, seu histórico e seu progresso ficam salvos neste aparelho.</p>
-  <footer class="build">ZEUS · build 20261218.42</footer>
+  <footer class="build">ZEUS · build 20261218.43</footer>
 </section>
 
 <!-- APP -->
@@ -371,7 +379,7 @@ select.coverPick{width:100%}
         <p class="small" style="margin-top:12px">Nesta versão publicada, a nuvem de cada usuário fica guardada neste aparelho, separada por conta. A sincronização entre aparelhos entra com o banco de dados online, na próxima etapa. Exporte o backup para não perder nada ao trocar de aparelho.</p>
       </div>
       <button class="btn ghost" id="btnLogout">Sair da conta</button>
-      <footer class="build">ZEUS · build 20261218.42</footer>
+      <footer class="build">ZEUS · build 20261218.43</footer>
     </section>
 
     <!-- DETAIL -->
@@ -447,7 +455,7 @@ select.coverPick{width:100%}
 <script src="livros.js"></script>
 <script>
 "use strict";
-const BUILD = "20261218.42";
+const BUILD = "20261218.43";
 const ADMIN_EMAIL = "olourenco1m@gmail.com";
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem("ab_" + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
@@ -489,7 +497,8 @@ function extraBooks(){
     pageImages: (c.pageImages && typeof c.pageImages === "object") ? c.pageImages : {},
     illustrations: Array.isArray(c.illustrations) ? c.illustrations : [],
     comicPages: Array.isArray(c.comicPages) ? c.comicPages : [],
-    pageTexts: Array.isArray(c.pageTexts) ? c.pageTexts : []
+    pageTexts: Array.isArray(c.pageTexts) ? c.pageTexts : [],
+    illustratedPages: Array.isArray(c.illustratedPages) ? c.illustratedPages : []
   }));
 }
 let session = LS.get("session", null);
@@ -1079,6 +1088,7 @@ function openDetail(id){
     '<p style="line-height:1.65;margin:16px 0;color:#e8e0d2">' + esc(b.description || "") + '</p>' +
     (hasAudio ? '<button class="btn gold" id="dPlay">' + (b.personal ? "Ouvir" : "Ouvir com voz de IA") + '</button>' + (b.personal ? '<p class="small" style="text-align:center;margin-top:6px">Áudio enviado por você, guardado neste aparelho</p>' : '<p class="small" style="text-align:center;margin-top:6px">Áudio com voz de IA · voz neural gerada por computador, fluente e pausada</p>') : "") +
     (hasEbook ? '<button class="btn" id="dRead" style="margin-top:10px">' + (hasComic ? "Ler quadrinhos" : "Ler ebook") + '</button>' : "") +
+    ((b.illustratedPages && b.illustratedPages.length) ? '<button class="btn gold" id="dIllus" style="margin-top:10px">🖼 Páginas ilustradas</button><p class="small" style="text-align:center;margin-top:6px">' + b.illustratedPages.length + ' páginas ilustradas para abrir e folhear</p>' : "") +
     '<button class="btn ghost" id="dFav" style="margin-top:10px">' + (isFav ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos") + '</button>' +
     (b.personal ? '<button class="btn ghost" id="dDeleteUpload" style="margin-top:10px">Excluir da minha biblioteca</button>' : "") +
     (b.emPreparacao ? '<div class="card"><p class="small" style="font-size:14px">Texto em preparação. Este clássico de domínio público já está no catálogo e o texto completo entra em breve.</p></div>' : "") +
@@ -1087,6 +1097,7 @@ function openDetail(id){
     (hasAudio ? '<h3 class="sectTitle">Capítulos</h3>' + b.chapters.map((c, i) => { const done = isChapterDone(b.id, i); return '<button class="chapRow" data-chap="' + i + '"><b>' + esc(c.title) + '</b><span' + (done ? ' class="done"' : '') + '>' + (done ? '✓ ok · ' : '') + 'Ouvir ›</span></button>'; }).join("") : "");
   const play = document.getElementById("dPlay"); if (play) play.onclick = async () => { await ensurePersonalMedia(b); openPlayer(b.id, (getProgress()[b.id] || {}).chapter || 0); };
   const read = document.getElementById("dRead"); if (read) read.onclick = async () => { await ensurePersonalMedia(b); openReader(b.id); };
+  const illus = document.getElementById("dIllus"); if (illus) illus.onclick = () => openIllustrated(b.id);
   const delUp = document.getElementById("dDeleteUpload"); if (delUp) delUp.onclick = () => deleteUpload(b.id);
   const fav = document.getElementById("dFav"); if (fav) fav.onclick = () => { const on = toggleFavorite(b.id); fav.textContent = on ? "★ Nos meus favoritos" : "☆ Adicionar aos favoritos"; toast(on ? "Adicionado aos seus favoritos." : "Removido dos favoritos."); };
   document.querySelectorAll("#detailSlot [data-chap]").forEach(el => el.onclick = async () => { await ensurePersonalMedia(b); openPlayer(b.id, parseInt(el.dataset.chap, 10)); });
@@ -1140,7 +1151,7 @@ function renderPlayerHead(){
   document.querySelectorAll("#playerChapters [data-pchap]").forEach(el => el.onclick = () => loadChapter(parseInt(el.dataset.pchap, 10), 0));
   updateMediaSession();
 }
-/* Áudio no Internet Archive (build 20261218.42 — DESENHO-IA §2.3):
+/* Áudio no Internet Archive (build 20261218.43 — DESENHO-IA §2.3):
    capítulos com iaUrl tocam do IA; IA_AUDIO_OFF = true é a trava de
    rollback que volta tudo ao caminho local audio/… */
 const IA_AUDIO_OFF = false;
@@ -1209,7 +1220,7 @@ audio.addEventListener("ended", () => {
     else { setProgress(currentBook.id, { chapter: currentChapter, seconds: audio.duration || 0, duration: audio.duration || 0, pct: 100, type: "audio" }); renderPlayerHead(); }
   }
 });
-/* Barra de progresso do player (build 20261218.42): mostra o trecho já
+/* Barra de progresso do player (build 20261218.43): mostra o trecho já
    reproduzido (dourado) e o trecho já carregado/buffer (claro) do capítulo,
    e busca pela barra com toque/arrastar (pointer events). */
 function bufferedEnd(){
@@ -1297,7 +1308,7 @@ function updateMediaSession(){
     });
   }catch(e){}
 }
-/* POSITION STATE (build 20261218.42 — A CORREÇÃO do cartão de mídia):
+/* POSITION STATE (build 20261218.43 — A CORREÇÃO do cartão de mídia):
    a build .15 registrou os handlers seekbackward/seekforward, mas NUNCA
    chamou navigator.mediaSession.setPositionState. Sem um position state
    válido, o Chrome/Android ignora os botões de seek no cartão da tela de
@@ -1343,16 +1354,42 @@ if ("mediaSession" in navigator){
     audio.addEventListener(ev, () => { updatePositionState(); }));
 }
 /* ---------- READER ---------- */
+let readerMode = "ebook"; // "ebook" | "illus" — páginas ilustradas usam a mesma tela do leitor
 function openReader(id){
   currentBook = books.find(b => b.id === id); if (!currentBook) return;
   if (currentBook.ebookUrl && !(currentBook.ebookPages && currentBook.ebookPages.length)){ window.open(currentBook.ebookUrl, "_blank"); return; }
+  readerMode = "ebook";
   currentPage = (getProgress()[id] || {}).page || 0; renderPage(); showTab("reader");
+}
+/* Páginas ilustradas: função especial que abre TODAS as páginas ilustradas
+   do livro — uma grande por vez, com legenda, setas para folhear e a grade
+   completa de miniaturas no fim de cada página para pular direto a qualquer uma. */
+function openIllustrated(id){
+  currentBook = books.find(b => b.id === id); if (!currentBook) return;
+  if (!(currentBook.illustratedPages && currentBook.illustratedPages.length)) return;
+  readerMode = "illus"; currentPage = 0; renderPage(); showTab("reader");
+  window.scrollTo(0, 0);
+}
+function renderIllustrated(b, el){
+  const list = b.illustratedPages; const p = list[currentPage];
+  el.style.fontSize = "";
+  el.innerHTML =
+    '<figure class="illusWrap"><img class="illusImg" src="' + esc(p.img) + '" alt="' + esc(p.caption || ("Página ilustrada " + (currentPage + 1))) + '">' +
+    (p.caption ? '<figcaption class="illusCap">' + esc(p.caption) + '</figcaption>' : '') + '</figure>' +
+    '<h3 class="sectTitle" style="margin-top:18px">Todas as páginas ilustradas</h3>' +
+    '<div class="illusGrid">' + list.map((q, i) => '<button class="illusThumb' + (i === currentPage ? " on" : "") + '" data-illus="' + i + '"><img loading="lazy" src="' + esc(q.img) + '" alt=""><span>' + (i + 1) + '</span></button>').join("") + '</div>';
+  el.querySelectorAll("[data-illus]").forEach(t => t.onclick = () => { currentPage = parseInt(t.dataset.illus, 10); renderPage(); window.scrollTo(0, 0); });
+  document.getElementById("rPageInfo").textContent = "Página ilustrada " + (currentPage + 1) + " de " + list.length;
 }
 let comicRemaster = true;
 function renderPage(){
   const b = currentBook; const comic = (b.comicPages && b.comicPages.length) ? b.comicPages : null;
   const pages = comic || b.ebookPages || [];
   document.getElementById("rTitle").textContent = b.title;
+  if (readerMode === "illus" && b.illustratedPages && b.illustratedPages.length){
+    currentPage = Math.max(0, Math.min(currentPage, b.illustratedPages.length - 1));
+    renderIllustrated(b, document.getElementById("readerText")); return;
+  }
   if (!pages.length){ document.getElementById("readerText").textContent = "Conteúdo será adicionado pelo administrador."; document.getElementById("rPageInfo").textContent = ""; return; }
   currentPage = Math.max(0, Math.min(currentPage, pages.length - 1));
   const el = document.getElementById("readerText"); el.style.fontSize = fontSize + "px";
