@@ -4675,5 +4675,179 @@ window.CORDELS = [
     "duration": 57.504
    }
   ]
+ },
+ {
+  "id": "o-povo-na-cruz",
+  "title": "O Povo na Cruz",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-o-povo-na-cruz.png",
+  "description": "Sátira social em sextilhas de Leandro Gomes de Barros (folheto de 1907): o brasileiro espremido entre peste, fome e guerra, com a fome comendo-lhe a carne, o trabalho gastando-lhe o braço e o governo partindo-o a compasso — Alfândega, Estado e Intendência, cada um tira um pedaço. Primeiro poema do folheto 'Mosca, Pulga e Persevejo; Se Algum Dia Eu Morrer; A Intriga da Aguardente' (os demais poemas entram como títulos próprios). Texto integral da edição de 1907, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1907 (Recife; à venda no Beco do Souza n. 3); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Leandro_Gomes_de_Barros_-_O_povo_na_cruz%3B_Mosca%2C_pulga_e_persevejo%3B_Se_algum_dia_eu_morrer%3B_A_intriga_da_aguardente_%281907%29.pdf",
+  "pages": [
+   "O POVO NA CRUZ\n\nAlerta, Brazil, alerta!\nDisperta o somno pezado\nAbre os olhos que verás\nTeu povo sacrificado\nEntre peste, fome e guerra\nDe tudo sobresaltado.\n\nO brasileiro hoje em dia\nLuta até para morrer,\nPorque depois delle morto\nTudo nelle quer roer,\nDe fórma que até a terra\nNão acha mais que comer.\n\nA fome come-lhe a carne\nO trabalho gasta o braço\nDepois o governo pega-o\nHa de o partir a compasso\nAlfandega, Estado, Intendencia\nCada um tira um pedaço.\n\nO medico cobra a receita\nO boticario a meizinha",
+   "O juiz confisca logo\nAlguns bens se acaso tinha\nInda ficando uma parte\nDiz a Intendencia, é minha.\n\nAssim morre o brazileiro\nComo o bode exposto á chuva,\nTem por direito o imposto\nE palmatoria por luva,\nFamilia só herda delle\nNome de orphão e viuva.\n\nMorrendo um pobre diabo\nSe acaso deixar dinheiro\nAinda deixando um filho\nEste não é seu herdeiro\nSó herda delle o juiz\nO escrivão, o coveiro.\n\nE o governo bem vê\nNossos martyrios crueis\nSó faz é nos botar selo\nDa cabeça até os pés,\nDiz de manhã morre um\nAo meio-dia nasce dez.\n\nE grita vá o imposto\nMorra quem estiver doente\nMorrem cem nascem dez mil,\nO Brazil tem muita gente",
+   "O tempo vai muito bom\nToca o banquete p'ra frente.\n\nO governo estraga o pão\nDizendo não custou nada\nDinheiro nasce no matto,\nAcha-se em qualquer estrada\nVendo o mendigo morrer\nComo fosse ao pé da escada.\n\nPorque o pobre infeliz\nA quem a fome deu cabo\nDiz o prefeito morreu\nPode levar o diabo\nDiz o coveiro: de graça\nA sepultura não abro.\n\nSão essas as garantias\nQue competem ao brazileiro\nTer fome em cima do pão\nSer pobre tendo dinheiro\nSer mandado pelos servos\nIsto causa desespero.\n\nComo vive o brasileiro\nCom tres impostos a pagar\nUm corpo com tres feridas\nComo assim pode escapar?\nUm ser escravo de tres\nSe acaba de trabalhar.",
+   "São tantas as perseguições\nDos impostos que se paga\nQue um fiscal p'ra nação\nNão póde haver maior praga\nE' como bala de rifle\nOnde vai fura ou esmaga.\n\nNão ha mesmo quem resista,\nEstes impostos d'agora\nDiz o governo que tem\nQuer morra tudo em u'a hora?\nQuando o norte se acabar\nEu boto bagaço fóra.\n\nE se não houver inverno,\nComo o povo todo espera,\nDe Pernambuco não fica\nNem os esteios da trapera,\nParahyba fica em nada\nRio Grande desespera.\n\nO Río de Janeiro, hoje\nParece um grande condado,\nRi-se e rico, chora o pobre\nLamentando o seu estado\nDiz o governo eu vou bem,\nTudo vai do meu agrado.\n\nSão Paulo para o governo\nE' primor da creação,",
+   "Eu acho parecido\nCom sitio da maldição,\nAquelle que Judas comprou\nCom o ouro da traição.\n\nFilho de chefe politico\nInda bem não é gerado\nDiz o pai minha mulher\nJá tem no ventre um soldado\nMas antes de sentar praça\nEu o quero reformado.\n\nAssim antes de ser casa,\nJá podia ser tapéra,\nOu cajú que antes da fructa,\nJá a semente prospera,\nOu é raça de pescada\nQue antes de ser já era.\n\nNosso Pernambuco velho\nHa annos anda caipora,\nVendo-se a hora e a instante\nQue a capital vai embora\nO governo está marcando\nEm botar-lhe o bagaço fóra.\n\nParahyba, coitadinha!\nJá perdeu toda esperança,\nE' mesmo que uma boneca\nNas unhas d'uma creança,",
+   "Faz toda supplica ao governo\nMas supplíca e nada alcança.\n\nEm que hoje está tornado\nO paiz da Santa Cruz!\nEstá igual á mariposa\nNo calor do fogo ou luz,\nO brazileiro é um verme,\nO estrangeiro é mastruz.\n\nO Brazil hoje só presta,\nPara inglez, padre e soldado,\nMedicos, feiticeiros e brabos,\nO mais vive acabrunhado,\nDe fórma que fica o mundo,\nPor estes só situado.\n\nO rico matando o pobre,\nNem se recolhe a prisão,\nDiz logo o advogado,\nMatou com muita razão\nSe passa um mez na cadeia,\nTem a gratificação."
+  ],
+  "audioFile": "audio/o-povo-na-cruz.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 55.224
+   },
+   {
+    "title": "Parte 2",
+    "start": 55.224,
+    "duration": 68.328
+   },
+   {
+    "title": "Parte 3",
+    "start": 123.552,
+    "duration": 67.32
+   },
+   {
+    "title": "Parte 4",
+    "start": 190.872,
+    "duration": 68.256
+   },
+   {
+    "title": "Parte 5",
+    "start": 259.128,
+    "duration": 66.696
+   },
+   {
+    "title": "Parte 6",
+    "start": 325.824,
+    "duration": 53.424
+   }
+  ]
+ },
+ {
+  "id": "mosca-pulga-e-persevejo",
+  "title": "Mosca, Pulga e Persevejo",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-mosca-pulga-e-persevejo.png",
+  "description": "Décimas humorísticas de Leandro Gomes de Barros (folheto de 1907) com o refrão 'Mosca, pulga e persevejo': o narrador, aperreado pelos insetos, muda-se de Vitória para Jaboatão e de lá para Afogados, e em toda parte piolho, muriçoca, maruim, grilo, lacrau e carrapato já o esperam — até a chegada de um nova-seita espantar a bicharada. Segundo poema do folheto 'O Povo na Cruz' (os demais poemas entram como títulos próprios). Texto integral da edição de 1907, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1907 (Recife; à venda no Beco do Souza n. 3); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Leandro_Gomes_de_Barros_-_O_povo_na_cruz%3B_Mosca%2C_pulga_e_persevejo%3B_Se_algum_dia_eu_morrer%3B_A_intriga_da_aguardente_%281907%29.pdf",
+  "pages": [
+   "Mosca, Pulga e Persevejo\n\nVivo tão aperriado\nNeste lugar onde moro",
+   "Que diversas vezes choro,\nComtudo vivo zangado,\nVejo piolho de um lado\nMoriçosa com gracejo,\nUm maruim da-me um beijo,\nGrillo nos cantos chiando,\nTudo na casa empurrando,\nMosca, pulga e persevejo.\n\nDias depois d'eu casado,\nMoravamos em Victoria,\nUm dia ouvi uma historia\nQue fiquei admirado\nAchei um lacrau deitado\nNa caixa de um realejo,\nOuvi no quarto um trovejo\nComo quem fazia critica\nAchei tratando em politica,\nMosca, pulga e persevejo.\n\nD'ahi sahi de Victoria\nDevido a lá dar sezão,\nCheguei em Jaboatão\nAchei quasi a mesma historia,\nDei com uma raça finoria,\nEm olhal-a tive pejo\nQuando o velho sertanejo,\nDa calçada foi gritando:\nOlha, aqui estão esperando,\nMosca, pulga e persevejo.",
+   "Mudei-me para Afogados,\nNão quiz saber mais do matto,\nJá achei tres carrapatos\nQue me esperavam vexados,\nDizendo: estamos cançados\nPor causa de seu traquejo,\nDesde hontem é um desejo,\nDe ver vosmecê chegar,\nAqui tambem vem morar,\nMosca, pulga e persevejo.\n\nEntão um nova-seita,\nPerto de mim veio morar,\nVi a mosca se queixar,\nE a pulga mal satisfeita,\nO persevejo em suspeita\nDisse logo: eu não desejo,\nGraças ao céo, que esse ensejo,\nSempre no fim me serviu,\nDesde ahi ninguem mais viu,\nMosca, pulga e persevejo."
+  ],
+  "audioFile": "audio/mosca-pulga-e-persevejo.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 7.848
+   },
+   {
+    "title": "Parte 2",
+    "start": 7.848,
+    "duration": 73.104
+   },
+   {
+    "title": "Parte 3",
+    "start": 80.952,
+    "duration": 54.96
+   }
+  ]
+ },
+ {
+  "id": "se-algum-dia-eu-morrer",
+  "title": "Se Algum Dia Eu Morrer",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-se-algum-dia-eu-morrer.png",
+  "description": "Quadras de Leandro Gomes de Barros (folheto de 1907): o testamento jocoso de um beberrão — ataúde feito das tábuas da vasilha da aguardente Imaculada, nada de ladainhas nem água benta, uma freira moça cantando o Mangerico, mortalha dispensada e um botijão de cana dentro do caixão, porque no céu não existe um barracão. Terceiro poema do folheto 'O Povo na Cruz' (os demais poemas entram como títulos próprios). Texto integral da edição de 1907, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1907 (Recife; à venda no Beco do Souza n. 3); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Leandro_Gomes_de_Barros_-_O_povo_na_cruz%3B_Mosca%2C_pulga_e_persevejo%3B_Se_algum_dia_eu_morrer%3B_A_intriga_da_aguardente_%281907%29.pdf",
+  "pages": [
+   "Se algum dia eu morrer\n\nPreveni a todos meus parentes\nSe por acaso um dia eu fallecer\nNão quero bocarra de ninguem\nE' caipora com zuada se morrer.",
+   "O ataúde se alguem quizer fazer,\nNão precisa madeira delicada,\nEu prefiro as taboas da vasilha,\nOnde botam aguardente Immaculada.\n\nLadainhas e officios eu dispenso,\nAgua benta não me botem nem um tico\nSó desejo uma freira ainda moça,\nQue me exhorte cantando o Mangerico.\n\nPadre velho não quero ver nem perto,\nQue vá azuar com o seu bemdito\nDe livro de oração eu só desejo,\nO Bezouro, A Pimenta e O Periquito.\n\nDepois que eu morrer procure um frade\nQue saiba cançoneta executar,\nIsto é, eu não quero frade velho\nQue não possa com cangalha e caçuá.\n\nMortalha para mim tambem dispenso,\nQue mortalha de defunto é uma asneira,\nAntes quero descer á sepultura,\nEmbrulhado na saia de uma freira.\n\nSe puderem botar no ataúde\nAguardente de canna um botijão,\nE' esmola ou favor que alguem me faz,\nPois no céo não existe um barracão.",
+   "E' apenas o que quero que me faça,\nPor mim ninguem seja incommodado,\nSe puderem deem um banho em minha cova,\nCom aguardente em dias de finado.\n\nNão convide para o enterro nova-seita\nQue me vá incutir o Evangelho,\nIsto é, eu recommendo tudo agora,\nEstou contricto assim, porque estou velho."
+  ],
+  "audioFile": "audio/se-algum-dia-eu-morrer.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 14.352
+   },
+   {
+    "title": "Parte 2",
+    "start": 14.352,
+    "duration": 74.976
+   },
+   {
+    "title": "Parte 3",
+    "start": 89.328,
+    "duration": 25.968
+   }
+  ]
+ },
+ {
+  "id": "a-intriga-da-aguardente",
+  "title": "A Intriga da Aguardente",
+  "author": "Leandro Gomes de Barros",
+  "category": "Cordel",
+  "cover": "cover-a-intriga-da-aguardente.png",
+  "description": "Poema em sextilhas e décimas de Leandro Gomes de Barros (folheto de 1907): o narrador conta por que ficou 'intrigado' com a aguardente personificada — a bebedeira da Sexta-feira da Paixão, a confissão em que o padre lhe nega a cana, o vinho da consagração bebido no altar, as brigas com a mulher — entre o adeus jurado e a recaída de sempre. Quarto poema do folheto 'O Povo na Cruz' (os demais poemas entram como títulos próprios). Texto integral da edição de 1907, ortografia original mantida.",
+  "source": "Domínio público — scan da Fundação Casa de Rui Barbosa (FCRB/RUBI) via Wikimedia Commons: folheto de Leandro Gomes de Barros (1865–1918), edição de 1907 (Recife; à venda no Beco do Souza n. 3); transcrição visual integral página a página do scan",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Leandro_Gomes_de_Barros_-_O_povo_na_cruz%3B_Mosca%2C_pulga_e_persevejo%3B_Se_algum_dia_eu_morrer%3B_A_intriga_da_aguardente_%281907%29.pdf",
+  "pages": [
+   "A intriga da aguardente\n\nMe intriguei com aguardente\nE direi qual a razão\nPor muita imprudencia della\nCapricho e malcreação\nPorque queria obrigar-me\nA fazer cama no chão.\n\nElla tinha um luxo,\nDe pôr-se a bulir,\nFazendo eu cahir,\nMe dando repucho\nRolando-me o bucho,\nFicando zangada\nTomando chegada\nAo pé da guélla,\nEu gritava a ella\nVocê está damnada?",
+   "Sexta-feira da Paixão,\nNesse tempo eu inda bebia,\nElla um dia me atacou\nE fez tão grande arrelia,\nQue consuei o jejum\nAntes de dar meio-dia.\n\nEntão nesse dia\nElla veio damnada,\nCom uma caçoada,\nQue eu desconhecia,\nBabava e cuspia,\nNo chão me esfregando\nO povo passando,\nEu dizia: amigo,\nNão bulla commigo,\nQue estou jejuando.\n\nUm dia fui confessar-me.\nEra no fim da semana,\nA tres dias não bebia,\nPois a crise era tyranna,\nVi um calix na igreja\nPerguntei ali tem canna?\n\nDisse o padre, então\nFallando zangado:\nVocê está damnado,\nBruto, beberrão!\nTirou um garrafão,",
+   "E desarrolhou,\nBem alto gritou:\nPuxe por alli!\nTenho canna aqui\nPorém não lhe dou.\n\nEu disse: Deus permitta\nQue inda morras de sêde,\nEu te veja com os dentes\nCravados n'uma parede,\nOs bicos dos urubús,\nTe sirvam de cama ou rede.\n\nDisse finalmente,\nO diabo carrega\nAquelle que nega\nA outro aguardente,\nMorre cruelmente,\nSe enterra até nú,\nE um como tu,\nQue quando se damna\nBebe tanta canna,\nQue só um timbú.\n\nHoje somos intrigados,\nMas eu não fallo mal d'ella,\nQuando vejo-a cumprimento-a,\nDizendo: adeus minha bella!\nVem-me o cheiro ao nariz,\nE o gosto na guella.",
+   "Porque eu deixei-a,\nNão toquei mais n'ella,\nMas saudades d'ella,\nA mim contrareia,\nHoje desprezei-a,\nJá estou conservado,\nAinda massado,\nDigo em segredo,\nUm porre bem cedo,\nE' bom que é damnado.\n\nNo dia que carregava,\nA mão na Immaculada,\nFicava surdo de tudo,\nE a vista embaraçada,\nNão comia cousa alguma,\nTomava canna e mais nada.\n\nA mulher dizia\nEstá prompto o almoço,\nMas, eu estava grosso\nNem lhe respondia,\nElla repetia,\nAhi eu me armava,\nElla me puxava,\nE eu sem demora,\nIa para fóra,\nO páo trovejava.\n\nEu estava anigreja,\nQuando era sachristão,",
+   "E bem no acto da missa,\nPalpitou-me o coração,\nNo altar mesmo bebi\nO vinho da consagração.\nQuando o padre olhou,\nEu beber o vinho,\nE nem um restinho,\nNo calix ficou,\nO padre voou\nEm cima de mim,\nE disse por fim,\nAmaldiçoado\nNão sejas damnado,\nNão bebas assim.\n\nComtudo, assim mesmo,\nNunca fallei da aguardente,\nAguardente alegra os tristes,\nMelhora quem está doente,\nFaz aleijado correr,\nFaz cego ver claramente.\n\nEu sei que ella tem,\nBôa qualidade,\nTem propriedade,\nQue até nos faz bem,\nMas, quando ella vem,\nDe aljofre assanhado,\nDeixando cançado,\nA quem bebe de mais,",
+   "Tudo que ella faz,\nEu acho damnado.\n\nA mulher fica zangada,\nQuando eu começo a beber,\nEu digo deixe de asneira,\nQuer tambem? eu mando ver,\nIsto serve de remedio\nE livra de adoecer.\n\nE ella damnada,\nDa-me um empurrão,\nDiz: oh profissão!\nAmaldiçoada\nQue vida damnada,\nSó é esta sua\nA familia núa,\nE nós não comemos,\nAhi nos peguemos\nE rolemos na rua.\n\nDeitemos a jogar murro,\nChega uma autoridade,\nEu digo: isto é um brinquedo\nDe familiaridade,\nNós estamos brigando agora,\nFicaremos bem mais tarde.\n\nElla o páo passa,\nQuebra o botijão,",
+   "Entorna-o no chão,\nDerrama a cachaça,\nGrita: oh! que desgraça!\nE' do cachaceiro,\nBruto, desordeiro,\nQue bebe a semana\nEu lhe digo a canna,\nCustou meu dinheiro.\n\nMas estas mesmas questões,\nEm nada vem se acabar,\nEu bebo tres, quatro dias,\nPrometto a ella deixar,\nDepois eu pego de novo,\nAhi custa a se brigar.\n\nEu fiquei massado,\nJurei deixal-a,\nPorém desprezal-a,\nAssim está damnado,\nPois estou costumado\nA dizer-lhe adeus\nPois os dias meus\nSão dias vexados\nDizem os quilotados\nSão abusos seus."
+  ],
+  "audioFile": "audio/a-intriga-da-aguardente.mp3",
+  "audioChapters": [
+   {
+    "title": "Parte 1",
+    "start": 0,
+    "duration": 39.096
+   },
+   {
+    "title": "Parte 2",
+    "start": 39.096,
+    "duration": 65.016
+   },
+   {
+    "title": "Parte 3",
+    "start": 104.112,
+    "duration": 64.416
+   },
+   {
+    "title": "Parte 4",
+    "start": 168.528,
+    "duration": 64.536
+   },
+   {
+    "title": "Parte 5",
+    "start": 233.064,
+    "duration": 65.808
+   },
+   {
+    "title": "Parte 6",
+    "start": 298.872,
+    "duration": 62.112
+   },
+   {
+    "title": "Parte 7",
+    "start": 360.984,
+    "duration": 59.232
+   }
+  ]
  }
 ];
